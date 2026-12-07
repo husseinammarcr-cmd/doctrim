@@ -166,6 +166,24 @@
   ],
   "posts": [
     {
+      "slug": "splitting-a-pdf-for-uploads",
+      "title": "When the form wants five files, not one: splitting a PDF properly",
+      "desc": "Applying for a job, a visa or a university place usually means one attachment per document. Splitting a bundle is easy — doing it without losing the text layer, the page numbers or the signature is not.",
+      "category": "How-to"
+    },
+    {
+      "slug": "photo-to-id-document-pdf",
+      "title": "From phone photo to an ID photo PDF that gets accepted",
+      "desc": "Photo booths and offices check the millimetres, the dpi and the head size — not how flattering the picture is. A practical guide to shooting and exporting an ID photo on a phone.",
+      "category": "How-to"
+    },
+    {
+      "slug": "pdf-under-two-megabytes",
+      "title": "The 2 MB upload limit: getting a PDF under it without wrecking it",
+      "desc": "Every portal has a size cap and no guidance beyond it. Here is the order of fixes that actually works — and the ones that quietly destroy your document.",
+      "category": "How-to"
+    },
+    {
       "slug": "edit-text-in-a-pdf",
       "title": "Editing text inside a PDF: what actually changes (and what doesn't)",
       "desc": "A PDF is a page description, not a paragraph. Here is what happens when you retype a line in a PDF editor, and the cases where a clean edit is not possible.",
@@ -447,6 +465,21 @@
       }
     ],
     "posts": [
+      {
+        "slug": "splitting-a-pdf-for-uploads",
+        "title": "حين تطلب الاستمارة خمسة ملفات لا ملفًا واحدًا: تقسيم PDF كما يجب",
+        "desc": "التقديم على وظيفة أو تأشيرة أو مقعد جامعي يعني عادةً مرفقًا لكل مستند. التقسيم سهل — لكن دون فقدان طبقة النص أو أرقام الصفحات أو التوقيع، ليس كذلك."
+      },
+      {
+        "slug": "photo-to-id-document-pdf",
+        "title": "من صورة هاتف إلى ملف PDF لصورة هوية تُقبل من أول مرة",
+        "desc": "دوائر الهوية وكشّافو الصور يتحققون من المليمترات والدقة وحجم الرأس، لا من جمال الصورة. دليل عملي لتصوير صورة هوية وتصديرها من الهاتف."
+      },
+      {
+        "slug": "pdf-under-two-megabytes",
+        "title": "حد الـ 2 MB: كيف تُنزل حجم ملف PDF دونه من دون أن تُخرّب المستند",
+        "desc": "كل بوابة تقديم تضع حدًّا للحجم ولا تشرح شيئًا بعده. هذا هو ترتيب الحلول الذي ينجح فعلًا — وتلك التي تُتلف مستندك بهدوء."
+      },
       {
         "slug": "edit-text-in-a-pdf",
         "title": "تحرير النص داخل ملف PDF: ما يتغيّر فعلاً (وما لا يتغيّر)",
