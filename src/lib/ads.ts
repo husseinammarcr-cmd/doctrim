@@ -12,6 +12,8 @@
  * empty boxes, no layout shift. That is the default for local dev.
  */
 
+import { consent } from './consent'
+
 const clean = (v: unknown) => (typeof v === 'string' ? v.trim() : '')
 
 export const ADSENSE_CLIENT = clean(import.meta.env.VITE_ADSENSE_CLIENT)
@@ -28,15 +30,26 @@ declare global {
 
 let installed = false
 
-/** Loads the AdSense library once, after the page is interactive. */
+/**
+ * Loads the AdSense library once, after the page is interactive.
+ *
+ * Gated on advertising consent: the script is not created — so no request is
+ * made and no cookie can be set — until the visitor allows ads. Granting after
+ * the page is already open installs it immediately.
+ */
 export function installAds() {
   if (installed || !adsEnabled() || typeof document === 'undefined') return
+  if (consent() !== 'granted') {
+    window.addEventListener('dt:consent', () => installAds(), { once: true })
+    return
+  }
   installed = true
   const s = document.createElement('script')
   s.async = true
   s.crossOrigin = 'anonymous'
   s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`
   document.head.appendChild(s)
+  document.dispatchEvent(new CustomEvent('dt:ads-ready'))
 }
 
 /** Queues a single ad unit. Safe to call twice; Google ignores repeat pushes. */

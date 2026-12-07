@@ -1,5 +1,6 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { adsEnabled, pushAd } from '../lib/ads'
+import { consent } from '../lib/consent'
 
 type Props = {
   /** AdSense slot id (the numeric id from the ad unit). */
@@ -11,20 +12,36 @@ type Props = {
 }
 
 /**
- * One AdSense unit. Renders nothing at all when ads are not configured, so the
- * page keeps its layout and no empty frame appears.
+ * One AdSense unit.
+ *
+ * Renders nothing at all when ads are not configured or not yet consented —
+ * an <ins> with no library behind it is just an empty frame, and the policy
+ * promise is that no ad request happens before the visitor agrees.
  */
 export default function AdSlot({ slot, format = 'auto', className = '', label = 'Advertisement' }: Props) {
   const ref = useRef<HTMLModElement | null>(null)
   const pushed = useRef(false)
+  const [live, setLive] = useState(() => adsEnabled() && consent() === 'granted')
 
   useEffect(() => {
-    if (!adsEnabled() || !slot || pushed.current) return
+    if (!adsEnabled()) return
+    const sync = () => setLive(consent() === 'granted')
+    window.addEventListener('dt:ads-ready', sync)
+    window.addEventListener('dt:consent', sync)
+    sync()
+    return () => {
+      window.removeEventListener('dt:ads-ready', sync)
+      window.removeEventListener('dt:consent', sync)
+    }
+  }, [])
+
+  useEffect(() => {
+    if (!live || !slot || pushed.current) return
     pushed.current = true
     pushAd()
-  }, [slot])
+  }, [live, slot])
 
-  if (!adsEnabled() || !slot) return null
+  if (!live || !slot) return null
 
   return (
     <div className={`w-full ${className}`} aria-label={label} role="complementary">

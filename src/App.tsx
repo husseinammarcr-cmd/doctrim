@@ -3,6 +3,7 @@ import { Routes, Route, useLocation } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import ConsentBanner from './components/ConsentBanner'
 import PageTransition from './components/motion/PageTransition'
 import { pageview } from './lib/analytics'
 import { installAds } from './lib/ads'
@@ -82,6 +83,7 @@ export default function App() {
             </PageTransition>
           </main>
           <Footer />
+          <ConsentBanner />
         </div>
       </MotionConfig>
     </LocaleProvider>
