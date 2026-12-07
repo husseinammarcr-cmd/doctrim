@@ -65,6 +65,14 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://doctrim.com/pdf-to-word</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-word" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-word" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-word" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://doctrim.com/merge-pdf</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/merge-pdf" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/merge-pdf" />
@@ -117,6 +125,54 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-png" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-png" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-png" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/pdf-to-excel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-excel" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-excel" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-excel" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/pdf-to-ppt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-ppt" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-ppt" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-ppt" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/pdf-ocr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-ocr" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-ocr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-ocr" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/word-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/word-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/word-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/word-to-pdf" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/excel-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/excel-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/excel-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/excel-to-pdf" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ppt-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/ppt-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/ppt-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/ppt-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -197,6 +253,30 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-reader" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-reader" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-reader" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/protect-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/protect-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/protect-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/protect-pdf" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/unlock-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/unlock-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/unlock-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/unlock-pdf" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/flatten-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/flatten-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/flatten-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/flatten-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -355,6 +435,14 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://doctrim.com/ar/pdf-to-word</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-word" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-word" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-word" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://doctrim.com/ar/merge-pdf</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/merge-pdf" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/merge-pdf" />
@@ -407,6 +495,54 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-png" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-png" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-png" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ar/pdf-to-excel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-excel" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-excel" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-excel" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ar/pdf-to-ppt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-ppt" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-ppt" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-ppt" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ar/pdf-ocr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-ocr" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-ocr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-ocr" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ar/word-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/word-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/word-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/word-to-pdf" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ar/excel-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/excel-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/excel-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/excel-to-pdf" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ar/ppt-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/ppt-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/ppt-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/ppt-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -487,6 +623,30 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-reader" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-reader" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-reader" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ar/protect-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/protect-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/protect-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/protect-pdf" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ar/unlock-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/unlock-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/unlock-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/unlock-pdf" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doctrim.com/ar/flatten-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/flatten-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/flatten-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/flatten-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

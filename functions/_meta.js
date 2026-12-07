@@ -1420,7 +1420,6 @@ export default {
     "image": "/og/ar-excel-to-pdf.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -1590,7 +1589,6 @@ export default {
     "image": "/og/ar-flatten-pdf.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -2116,7 +2114,6 @@ export default {
     "image": "/og/ar-pdf-ocr.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -2286,7 +2283,6 @@ export default {
     "image": "/og/ar-pdf-to-excel.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -2560,7 +2556,6 @@ export default {
     "image": "/og/ar-pdf-to-ppt.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -2626,7 +2621,6 @@ export default {
     "image": "/og/ar-pdf-to-word.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -2840,7 +2834,6 @@ export default {
     "image": "/og/ar-ppt-to-pdf.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -2950,7 +2943,6 @@ export default {
     "image": "/og/ar-protect-pdf.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -3372,7 +3364,6 @@ export default {
     "image": "/og/ar-unlock-pdf.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -3542,7 +3533,6 @@ export default {
     "image": "/og/ar-word-to-pdf.png",
     "type": "website",
     "locale": "ar_AR",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -4773,7 +4763,6 @@ export default {
     "description": "Convert Excel spreadsheets to PDF",
     "image": "/og/excel-to-pdf.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -4941,7 +4930,6 @@ export default {
     "description": "Merge layers and annotations into one",
     "image": "/og/flatten-pdf.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -5460,7 +5448,6 @@ export default {
     "description": "Make scanned PDFs searchable and selectable",
     "image": "/og/pdf-ocr.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -5628,7 +5615,6 @@ export default {
     "description": "Extract tables from PDFs into Excel spreadsheets",
     "image": "/og/pdf-to-excel.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -5899,7 +5885,6 @@ export default {
     "description": "Turn PDF pages into PowerPoint slides",
     "image": "/og/pdf-to-ppt.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -5964,7 +5949,6 @@ export default {
     "description": "Convert PDFs to editable Word documents",
     "image": "/og/pdf-to-word.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -6174,7 +6158,6 @@ export default {
     "description": "Convert PowerPoint presentations to PDF",
     "image": "/og/ppt-to-pdf.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -6281,7 +6264,6 @@ export default {
     "description": "Add a password and encrypt your PDF",
     "image": "/og/protect-pdf.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -6697,7 +6679,6 @@ export default {
     "description": "Remove a password from a PDF",
     "image": "/og/unlock-pdf.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -6865,7 +6846,6 @@ export default {
     "description": "Convert Word documents to PDF",
     "image": "/og/word-to-pdf.png",
     "type": "website",
-    "noindex": true,
     "jsonld": [
       {
         "@context": "https://schema.org",

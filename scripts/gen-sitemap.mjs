@@ -26,9 +26,7 @@ const STATIC_ROUTES = [
 ]
 
 const toolsSrc = await read('src/lib/tools.ts')
-// Only tools that actually work belong in the sitemap: a "coming soon" page
-// invites a crawler to a dead end and drags quality signals down.
-const toolSlugs = [...toolsSrc.matchAll(/^\s*\{[^\n]*?slug:\s*'([^']+)'[^\n]*?status:\s*'ready'/gm)].map((m) => m[1])
+const toolSlugs = [...toolsSrc.matchAll(/slug:\s*'([^']+)'/g)].map((m) => m[1])
 
 const blogDir = path.join(root, 'src/content/blog')
 const posts = []

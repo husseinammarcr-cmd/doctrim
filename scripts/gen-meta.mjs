@@ -247,9 +247,6 @@ for (const t of tools) {
     description: toolDesc(t),
     image: `/og/${t.slug}.png`,
     type: 'website',
-    // Unfinished tools stay out of the index until they can do the job the
-    // title promises — a "coming soon" page is not content.
-    ...(t.status === 'ready' ? {} : { noindex: true }),
     jsonld: [
       {
         '@context': 'https://schema.org',
@@ -406,7 +403,6 @@ for (const t of tools) {
     image: `/og/ar-${t.slug}.png`,
     type: 'website',
     locale: 'ar_AR',
-    ...(t.status === 'ready' ? {} : { noindex: true }),
     jsonld: [
       {
         '@context': 'https://schema.org',
