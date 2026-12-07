@@ -2,22 +2,23 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { adsEnabled } from '../lib/ads'
-import { consent, setConsent } from '../lib/consent'
+import { consent, inConsentRegion, setConsent } from '../lib/consent'
 
 /**
  * Shown once, before any ad script exists in the document.
  *
- * Only rendered when a publisher id is configured — on an ad-free build there
- * is no banner because there is nothing to consent to. "Essential only" is a
- * real decision here: it keeps the ad library off the page entirely rather
- * than pretending to disable personalisation.
+ * Only rendered in the EEA, the UK and Switzerland, and only when an ad is
+ * actually configured. Everywhere else ads load without a prompt, which is what
+ * the privacy policy now says. "Essential only" is a real decision here: it
+ * keeps the ad library off the page entirely rather than pretending to disable
+ * personalisation.
  */
 export default function ConsentBanner() {
   const { t, href } = useI18n()
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
-    if (!adsEnabled()) return
+    if (!adsEnabled() || !inConsentRegion()) return
     if (consent() === null) setOpen(true)
   }, [])
 

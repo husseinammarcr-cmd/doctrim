@@ -142,9 +142,13 @@ const SECTIONS: LegalSection[] = [
             .
           </li>
           <li>
-            If you are in the European Economic Area, the United Kingdom, or Switzerland, you will be
-            asked for consent before personalised advertising cookies are set, and you can change or
-            withdraw that choice at any time.
+            Outside those regions, advertising cookies may be set when an ad loads, and you can turn
+            off personalised advertising at any time using the links above.
+          </li>
+          <li>
+            If you are in the European Economic Area, the United Kingdom, or Switzerland, you are
+            asked for consent before any advertising cookie is set, and you can change or withdraw
+            that choice at any time; if you decline, no ad is requested at all.
           </li>
           <li>
             Ad providers may set their own cookies when an ad loads. We do not control those cookies

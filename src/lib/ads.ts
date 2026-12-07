@@ -12,7 +12,7 @@
  * empty boxes, no layout shift. That is the default for local dev.
  */
 
-import { consent } from './consent'
+import { consent, inConsentRegion } from './consent'
 
 const clean = (v: unknown) => (typeof v === 'string' ? v.trim() : '')
 
@@ -21,6 +21,15 @@ export const SLOT_TOOL = clean(import.meta.env.VITE_ADSENSE_SLOT_TOOL)
 export const SLOT_ARTICLE = clean(import.meta.env.VITE_ADSENSE_SLOT_ARTICLE)
 
 export const adsEnabled = () => /^ca-pub-\d{10,}$/.test(ADSENSE_CLIENT)
+
+/**
+ * Whether an ad may load right now.
+ *
+ * Outside the consent region ads load straight away — that is how nearly every
+ * publisher works, and the privacy policy says so. Inside the EEA, UK and
+ * Switzerland nothing is requested until the visitor allows it.
+ */
+export const adsAllowed = () => adsEnabled() && (!inConsentRegion() || consent() === 'granted')
 
 declare global {
   interface Window {
@@ -39,7 +48,7 @@ let installed = false
  */
 export function installAds() {
   if (installed || !adsEnabled() || typeof document === 'undefined') return
-  if (consent() !== 'granted') {
+  if (!adsAllowed()) {
     window.addEventListener('dt:consent', () => installAds(), { once: true })
     return
   }

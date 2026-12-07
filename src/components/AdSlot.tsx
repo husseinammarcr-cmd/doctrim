@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { adsEnabled, pushAd } from '../lib/ads'
-import { consent } from '../lib/consent'
+import { adsAllowed, pushAd } from '../lib/ads'
 
 type Props = {
   /** AdSense slot id (the numeric id from the ad unit). */
@@ -14,18 +13,17 @@ type Props = {
 /**
  * One AdSense unit.
  *
- * Renders nothing at all when ads are not configured or not yet consented —
- * an <ins> with no library behind it is just an empty frame, and the policy
- * promise is that no ad request happens before the visitor agrees.
+ * Renders nothing at all when ads are not configured, or when the visitor is
+ * in a region that requires consent and has not given it — an <ins> with no
+ * library behind it is just an empty frame.
  */
 export default function AdSlot({ slot, format = 'auto', className = '', label = 'Advertisement' }: Props) {
   const ref = useRef<HTMLModElement | null>(null)
   const pushed = useRef(false)
-  const [live, setLive] = useState(() => adsEnabled() && consent() === 'granted')
+  const [live, setLive] = useState(() => adsAllowed())
 
   useEffect(() => {
-    if (!adsEnabled()) return
-    const sync = () => setLive(consent() === 'granted')
+    const sync = () => setLive(adsAllowed())
     window.addEventListener('dt:ads-ready', sync)
     window.addEventListener('dt:consent', sync)
     sync()
