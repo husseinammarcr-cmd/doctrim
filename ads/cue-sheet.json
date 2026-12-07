@@ -1,0 +1,113 @@
+{
+  "duration": 44.0,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "overrun_s": 0.0,
+  "lines": [
+    {
+      "i": 1,
+      "cue": 0.5,
+      "dur": 0.762,
+      "ends": 1.262,
+      "text": "Too big to send."
+    },
+    {
+      "i": 2,
+      "cue": 2.55,
+      "dur": 0.645,
+      "ends": 3.195,
+      "text": "An account wall."
+    },
+    {
+      "i": 3,
+      "cue": 4.35,
+      "dur": 0.772,
+      "ends": 5.122,
+      "text": "And a watermark."
+    },
+    {
+      "i": 4,
+      "cue": 6.3,
+      "dur": 0.469,
+      "ends": 6.769,
+      "text": "DocTrim."
+    },
+    {
+      "i": 5,
+      "cue": 7.15,
+      "dur": 1.272,
+      "ends": 8.422,
+      "text": "We make PDF easy."
+    },
+    {
+      "i": 6,
+      "cue": 9.3,
+      "dur": 1.713,
+      "ends": 11.013,
+      "text": "Drop in a forty-eight megabyte report."
+    },
+    {
+      "i": 7,
+      "cue": 12.1,
+      "dur": 1.582,
+      "ends": 13.682,
+      "text": "It comes out under two, in your browser."
+    },
+    {
+      "i": 8,
+      "cue": 15.3,
+      "dur": 1.835,
+      "ends": 17.135,
+      "text": "Nothing to install. No sign-up."
+    },
+    {
+      "i": 9,
+      "cue": 17.7,
+      "dur": 3.671,
+      "ends": 21.371,
+      "text": "Merge, split, sign, or turn a scan into text you can select."
+    },
+    {
+      "i": 10,
+      "cue": 22.6,
+      "dur": 1.756,
+      "ends": 24.356,
+      "text": "Every tool you need, one click away."
+    },
+    {
+      "i": 11,
+      "cue": 27.3,
+      "dur": 2.157,
+      "ends": 29.457,
+      "text": "Twenty-seven tools. One clean page."
+    },
+    {
+      "i": 12,
+      "cue": 30.7,
+      "dur": 2.108,
+      "ends": 32.808,
+      "text": "No account, no email, no watermark."
+    },
+    {
+      "i": 13,
+      "cue": 33.4,
+      "dur": 1.695,
+      "ends": 35.095,
+      "text": "Files are deleted the moment they are done."
+    },
+    {
+      "i": 14,
+      "cue": 35.8,
+      "dur": 2.544,
+      "ends": 38.344,
+      "text": "DocTrim. Free PDF tools that just work."
+    },
+    {
+      "i": 15,
+      "cue": 39.6,
+      "dur": 0.62,
+      "ends": 40.22,
+      "text": "In your browser."
+    }
+  ]
+}

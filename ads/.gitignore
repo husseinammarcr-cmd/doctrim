@@ -1,0 +1,7 @@
+frames/
+vo-stems/
+qa*/
+qa_frames/
+test_frames/
+*.wav
+vo/

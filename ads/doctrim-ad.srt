@@ -1,0 +1,59 @@
+1
+00:00:00,500 --> 00:00:01,262
+Too big to send.
+
+2
+00:00:02,550 --> 00:00:03,195
+An account wall.
+
+3
+00:00:04,350 --> 00:00:05,122
+And a watermark.
+
+4
+00:00:06,300 --> 00:00:06,769
+DocTrim.
+
+5
+00:00:07,150 --> 00:00:08,422
+We make PDF easy.
+
+6
+00:00:09,300 --> 00:00:11,013
+Drop in a forty-eight megabyte report.
+
+7
+00:00:12,100 --> 00:00:13,682
+It comes out under two, in your browser.
+
+8
+00:00:15,300 --> 00:00:17,135
+Nothing to install. No sign-up.
+
+9
+00:00:17,700 --> 00:00:21,371
+Merge, split, sign, or turn a scan into text you can select.
+
+10
+00:00:22,600 --> 00:00:24,356
+Every tool you need, one click away.
+
+11
+00:00:27,300 --> 00:00:29,457
+Twenty-seven tools. One clean page.
+
+12
+00:00:30,700 --> 00:00:32,808
+No account, no email, no watermark.
+
+13
+00:00:33,400 --> 00:00:35,095
+Files are deleted the moment they are done.
+
+14
+00:00:35,800 --> 00:00:38,344
+DocTrim. Free PDF tools that just work.
+
+15
+00:00:39,600 --> 00:00:40,220
+In your browser.
