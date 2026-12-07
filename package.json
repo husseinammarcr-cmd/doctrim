@@ -9,7 +9,9 @@
     "meta": "node scripts/gen-meta.mjs",
     "og": "python3 scripts/gen_og.py",
     "preview": "vite preview",
-    "ads": "node scripts/gen-ads.mjs"
+    "ads": "node scripts/gen-ads.mjs",
+    "prerender": "python3 scripts/prerender.py",
+    "build:full": "npm run build && npm run prerender && npm run build"
   },
   "dependencies": {
     "file-saver": "^2.0.5",
