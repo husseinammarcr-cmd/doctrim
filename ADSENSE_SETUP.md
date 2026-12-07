@@ -1,6 +1,15 @@
 # تشغيل AdSense على DocTrim — شنو جاهز وشنو أحتاج منك
 
-الحالة: **الكود جاهز ومبني ومُختبَر**. المتبقي: دومين + معرّفات حسابك.
+الحالة: **الدومين `doctrim.com` حي، والكود منشور عليه. المتبقي: معرّفات حساب AdSense.**
+
+### حقائق مقاسة (بعد الربط)
+- `https://doctrim.com/` و`/compress-pdf` و`/blog` → `<link rel="canonical">` على `doctrim.com` (فحص curl).
+- `www.doctrim.com` → 301 إلى الـapex بقاعدة Cloudflare (مع الحفاظ على الـquery).
+- `robots.txt` يعلن `Sitemap: https://doctrim.com/sitemap.xml`، والـsitemap فيه **82** عنوان.
+- 82 عنوان أُرسلت لـ**IndexNow** (Bing/Yandex/Seznam) → رد `202 Accepted`.
+- `test-meta`: **82 routes clean** (title/description/canonical/hreflang/json-ld لكل مسار).
+- `ads.txt` **غير منشور** — ينتظر `ADSENSE_PUB`.
+
 
 ---
 
