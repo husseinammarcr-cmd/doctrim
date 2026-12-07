@@ -1,0 +1,167 @@
+{
+  "excel-to-pdf": {
+    "intro": "Excel to PDF prints a workbook to a document that never reflows. Wide sheets, column widths, header rows and page setup are rendered once, on the server, and frozen into pages — which is exactly what you want when a spreadsheet is going to someone who should read it, not recalculate it.",
+    "how": [
+      "Drop an .xlsx workbook.",
+      "The server opens it, applies the sheet's print settings, and paginates the used range rather than the entire grid.",
+      "Download the PDF and check where the columns break — a sheet wider than the page is split across pages, not shrunk."
+    ],
+    "good": [
+      "Sending a price list or budget that must look identical to what you see.",
+      "An invoice or statement built in Excel and delivered as a document.",
+      "Reports where formulas should not travel with the file.",
+      "Printing a sheet whose page setup you already tuned."
+    ],
+    "limits": "Hidden sheets and their contents depend on the workbook's print settings; the conversion follows the file, not your intent. Very wide sheets get split across pages, which can put a column header on page 1 and its data on page 2 — set print area and fit-to-width in Excel before converting. Charts render as images, and pivot tables print only their current state.",
+    "faq": [
+      {
+        "q": "Why is my sheet cut across several pages?",
+        "a": "Because it is wider than the paper. The conversion respects page size rather than shrinking text. Fix it in Excel with Page Layout → Fit to width, then convert again."
+      },
+      {
+        "q": "Are formulas visible in the PDF?",
+        "a": "Only values are printed, as they would be on paper. The PDF carries no calculation engine, so nobody can read your formulas from it."
+      },
+      {
+        "q": "Do hidden sheets print?",
+        "a": "No. Printing follows the workbook: hidden sheets are skipped, and the print area is respected when one is defined."
+      },
+      {
+        "q": "Is the file uploaded?",
+        "a": "Yes — office formats need a layout engine, which runs on our server. The upload is deleted when the job ends."
+      }
+    ]
+  },
+  "ppt-to-pdf": {
+    "intro": "PowerPoint to PDF freezes a deck into pages that open anywhere: one slide per page, fonts embedded, no missing-animation warnings, no \"repair\" dialog. It is the format to send when the deck must look the same on a projector, a phone and a printer.",
+    "how": [
+      "Drop a .pptx file.",
+      "The server renders each slide at page size, embedding images and fonts as it goes.",
+      "Download the PDF and flip through it: check the slides with video, unusual fonts and transparency first."
+    ],
+    "good": [
+      "Sending a deck to someone who will present it from a machine you do not control.",
+      "Handouts: printing slides for a meeting.",
+      "Archiving an old presentation in a stable format.",
+      "Submitting slides to a portal that accepts PDF only."
+    ],
+    "limits": "A PDF has no timeline, so animations, transitions, embedded video and audio are lost — each slide appears in its final state. Speaker notes are not printed unless you export them as notes pages in PowerPoint first. Fonts missing on the server are substituted, which can shift a headline by a few points, and very large images may be downsampled.",
+    "faq": [
+      {
+        "q": "What happens to my animations?",
+        "a": "They disappear. The PDF shows the slide at rest, which is normally what you want for sharing; present from the .pptx when motion matters."
+      },
+      {
+        "q": "Can I include speaker notes?",
+        "a": "Not in the slide pages. In PowerPoint, export a notes-pages version first, then convert that file."
+      },
+      {
+        "q": "Why does a slide look slightly different?",
+        "a": "Font substitution. If the deck uses a font the server does not have, a similar one is used and the spacing changes. Embedding fonts in the .pptx avoids this."
+      },
+      {
+        "q": "Is my deck uploaded?",
+        "a": "Yes, for server-side rendering. The file and its output are removed when the conversion finishes."
+      }
+    ]
+  },
+  "protect-pdf": {
+    "intro": "Protect PDF encrypts the file with a password you choose. Without that password the document cannot be opened at all — not by another viewer, not by renaming the extension, not by the person who intercepts the email.",
+    "how": [
+      "Drop the PDF and type the password twice. Longer matters more than complicated: four random words beat one word with a symbol.",
+      "The server encrypts the file with strong PDF encryption and writes a new copy; the unencrypted original never leaves your device unless you send it.",
+      "Download and test it — open the file and confirm it asks for the password before you delete anything."
+    ],
+    "good": [
+      "A bank statement or medical report sent by email.",
+      "A contract for a client, where the password travels by a separate channel.",
+      "A backup of sensitive scans stored in cloud storage.",
+      "A file you must hand over without letting it be read on the way."
+    ],
+    "limits": "Encryption protects the file, not your habits: if you send the password in the same email, the lock is decoration. There is no recovery — losing the password means losing the document, since we keep no copy and cannot crack our own output. Encrypted PDFs cannot be indexed, OCR'd or previewed by most tools, and some portals refuse them. Old PDF readers may not support modern encryption, so test with the viewer your recipient actually uses.",
+    "faq": [
+      {
+        "q": "Can DocTrim recover a forgotten password?",
+        "a": "No. We delete the file after conversion and the encryption key is derived from your password. This is the point of the tool; keep the password somewhere safe."
+      },
+      {
+        "q": "How strong is the encryption?",
+        "a": "The server uses standard PDF security with AES, the strongest option the format supports. Strength then depends entirely on your password — a short one is guessable no matter the cipher."
+      },
+      {
+        "q": "Can I still print or copy from a protected PDF?",
+        "a": "After opening it with the password, yes, unless the file also restricts permissions. Restricting copying is a speed bump, not a guarantee: anything that can be displayed can be photographed."
+      },
+      {
+        "q": "Is the file uploaded?",
+        "a": "Yes — encryption needs a real PDF engine. The job is short-lived and both input and output are deleted when it ends."
+      }
+    ]
+  },
+  "unlock-pdf": {
+    "intro": "Unlock PDF removes the password from a document you are entitled to open, so you can read, print, sign or archive it without typing it every time — and so other tools can process it at all.",
+    "how": [
+      "Drop the protected PDF and type the password you use to open it.",
+      "The server decrypts the file and writes a clean copy with the same pages and content.",
+      "Download it and confirm it opens without a prompt, then store it somewhere that deserves an unencrypted sensitive file."
+    ],
+    "good": [
+      "A statement or invoice you must import into software that refuses password-protected PDFs.",
+      "A document you sign regularly and would rather not unlock by hand each time.",
+      "Archives of your own scans that were saved with a password years ago.",
+      "Files that must go through OCR, which cannot read an encrypted file."
+    ],
+    "limits": "This removes protection from a file you can already open — it is not a cracking tool, and it will fail on a document whose password you do not know. Removing encryption makes the content readable by anyone who gets the file, so think about where you save it. Owner-password restrictions (no copying, no printing) may still be enforced by the file's permission flags even after the user password is gone.",
+    "faq": [
+      {
+        "q": "Can it open a PDF whose password I do not know?",
+        "a": "No. The password is required to decrypt; there is no bypass. If you have lost it, ask the sender for an unprotected copy."
+      },
+      {
+        "q": "Is it legal to remove a password?",
+        "a": "For a document you own or are authorised to access, normally yes. Removing protection from someone else's file without permission is a different matter — use your judgement and the law where you live."
+      },
+      {
+        "q": "Are restrictions on copying and printing removed too?",
+        "a": "The password is removed; permission flags may still be present in the file. Most viewers honour them, so a document that refused copying may keep refusing."
+      },
+      {
+        "q": "Is my file uploaded?",
+        "a": "Yes, decryption runs on the server. Input and output are deleted when the job finishes."
+      }
+    ]
+  },
+  "flatten-pdf": {
+    "intro": "Flatten PDF merges a document's layers into its pages: form fields, annotations, comments, stamps and signatures stop being separate objects and become part of the page itself. The file looks the same and can no longer be edited field by field.",
+    "how": [
+      "Drop the PDF — typically a filled form or a document with sticky notes and highlights.",
+      "The server writes the current appearance of every annotation and field into the page content and rebuilds the file cleanly.",
+      "Download and inspect: fields should look identical but no longer respond to clicks, which is the point."
+    ],
+    "good": [
+      "Finalising a filled form before sending it, so nobody changes a value.",
+      "Locking a signed document so the signature cannot be moved.",
+      "Removing hundreds of comments and highlights from a reviewed draft while keeping them visible.",
+      "Flattening a design export so transparency and layers print the same everywhere."
+    ],
+    "limits": "Flattening is one-way: the form logic, the list of comments and the ability to edit are gone from the output, so keep the original. Text stays text and stays searchable, but interactive fields cannot be refilled — send a fresh copy if someone must fill it again. Flattening does not compress, so the file size barely changes, and it does not add protection: a flattened page can still be edited as a picture or covered with a box.",
+    "faq": [
+      {
+        "q": "Does flattening make the PDF read-only?",
+        "a": "It removes the form fields, so values cannot be typed over. It is not encryption or a permission lock — someone with an editor could still draw on the page."
+      },
+      {
+        "q": "Will my comments still be visible?",
+        "a": "Yes, they are drawn into the page as they appear now, but they are no longer a list you can navigate, reply to or hide."
+      },
+      {
+        "q": "Is the text still selectable?",
+        "a": "For digital PDFs, yes — flattening merges objects, it does not turn pages into images. A scanned PDF was already an image."
+      },
+      {
+        "q": "Can I unflatten it later?",
+        "a": "No. The interactive structure is not recoverable from the output. Keep the unfrozen file if you may need to edit fields again."
+      }
+    ]
+  }
+}

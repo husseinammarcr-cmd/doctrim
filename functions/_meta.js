@@ -1472,6 +1472,45 @@ export default {
             "item": "https://doctrim.com/ar/excel-to-pdf"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "لماذا قُطعت ورقتي على عدة صفحات؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لأنها أعرض من الورق. التحويل يحترم مقاس الصفحة ولا يصغّر النص. أصلحها في Excel من تخطيط الصفحة ← ملاءمة العرض، ثم حوّل مجددًا."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "أتبان المعادلات في الـPDF؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "تُطبع القيم فقط كما تُطبع على ورق. والـPDF لا يحمل محرّك حساب، فلا أحد يقرأ معادلاتك منه."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل تُطبع الأوراق المخفية؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. الطباعة تتبع المصنّف: الأوراق المخفية تُتجاوز، ونطاق الطباعة يُحترم حين يكون محددًا."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل يُرفع الملف؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم — صيغ المكاتب تحتاج محرّك تخطيط يجري على سيرفرنا. ويُحذف المرفوع عند انتهاء المهمة."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -1639,6 +1678,45 @@ export default {
             "position": 3,
             "name": "تثبيت PDF",
             "item": "https://doctrim.com/ar/flatten-pdf"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "هل يجعل التثبيت الملف للقراءة فقط؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "يزيل حقول النموذج فلا يمكن كتابة قيم فوقها. وهو ليس تشفيرًا ولا قفل صلاحيات — من يملك محرّرًا قد يرسم على الصفحة."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل تبقى تعليقاتي مرئية؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، تُرسم في الصفحة كما تظهر الآن، لكنها لم تعد قائمة تتنقّل فيها أو ترد عليها أو تخفيها."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل يبقى النص قابلًا للتحديد؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "في ملفات PDF الرقمية، نعم — التثبيت يدمج كائنات ولا يحوّل الصفحات صورًا. أما الملف الممسوح فكان صورة أصلًا."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "أيمكن إلغاء التثبيت لاحقًا؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. البنية التفاعلية لا تُستعاد من الناتج. احفظ الملف غير المثبّت إن كنت قد تحتاج تحرير الحقول مرة أخرى."
+            }
           }
         ]
       }
@@ -2166,6 +2244,45 @@ export default {
             "item": "https://doctrim.com/ar/pdf-ocr"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "هل تتغيّر الصفحة بعدها؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. الصورة تبقى في مكانها والنص المتعرّف عليه يوضع خلفها غير مرئي، فلا يتغيّر شيء منظور — البحث والتحديد فقط يبدآن بالعمل."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ما دقة OCR العربي؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "جيدة على نص مطبوع نظيف، وأضعف مع الخط اليدوي والمسح منخفض الدقة والخطوط الزخرفية. وحزم العربية تخلط بين حروف متشابهة وأرقام؛ تحقّق من كل رقم ستعتمد عليه."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "أستخدم OCR أم التحويل إلى Word؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OCR يجعل الـPDF قابلًا للبحث ويبقيه PDF. والتحويل إلى Word يعطيك مستندًا قابلًا للتحرير. للملف الممسوح: OCR أولًا ثم حوّل النسخة القابلة للبحث."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "أي دقة مسح مناسبة؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "300 DPI هو التوازن الأفضل. تحت 200 تذوب الطباعة الصغيرة؛ وفوق 300 كثيرًا يضيف وقتًا بلا دقة."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -2333,6 +2450,45 @@ export default {
             "position": 3,
             "name": "PDF إلى Excel",
             "item": "https://doctrim.com/ar/pdf-to-excel"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "هل تبقى المعادلات؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. PDF يخزّن النتائج لا المعادلات، فتحتوي الخلايا قيمًا. وكل حساب يجب إعادة بنائه في الجدول."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "لماذا يخرج الناتج غير مرتّب في بعض الملفات؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لأن الـPDF بلا بنية جدول — نص موضوع بإحداثيات فقط. الأداة تستنتج الأعمدة من الموضع، والصفحات المكتوبة نثرًا أو بأعمدة متراكبة تشوّش ذلك الاستنتاج."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "أيتعامل مع كشوف ممسوحة؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بعد OCR فقط. شغّل OCR بلغة المستند أولًا ثم حوّل النسخة النصية."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل تُرفع بياناتي؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم لهذه الأداة — التحويل يجري على سيرفرنا، والملف المرفوع يُحذف عند انتهاء المهمة."
+            }
           }
         ]
       }
@@ -2608,6 +2764,45 @@ export default {
             "item": "https://doctrim.com/ar/pdf-to-ppt"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "هل تبقى الحركات؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. الـPDF صفحة منتهية لا خط زمني — لا شيء يُستعاد. تعيد إضافة الحركة في PowerPoint."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "لماذا تغيّرت الخطوط؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "قد لا يكون الخط الأصلي مركّبًا على سيرفر التحويل، فيُستخدم بديل قريب. عيّن خطوطك بعد فتح العرض."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل النص قابل للتحرير أم صورة نص؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "النص الموجود على الصفحة يبقى نصًا فتحرّره. أما الصفحات الممسوحة فهي صور — شغّل OCR أولًا إن كان الملف مسحًا."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "كيف تُعالج الملفات المتعددة الصفحات؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "شريحة لكل صفحة بالترتيب. ملف من 40 صفحة ينتج عرضًا من 40 شريحة؛ احذف ما لا تحتاجه بعدها."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -2671,6 +2866,45 @@ export default {
             "position": 3,
             "name": "PDF إلى Word",
             "item": "https://doctrim.com/ar/pdf-to-word"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "هل يبقى التخطيط مطابقًا؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. Word وPDF يصفان الصفحة بطريقتين مختلفتين؛ توقّع الكلمات بالترتيب الصحيح مع تنسيق أبسط. وكل ما كان موضوعًا بإحداثيات — ترويسات وأعمدة جانبية ونص متراكب — يُعاد بناؤه كما يستطيع."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "لماذا ملف Word مليء بالصور؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لأن ملف PDF مسح ضوئي. لا نص يُستخرج، فتُضمّن الصفحات صورًا. شغّل OCR على الملف أولًا لإنشاء طبقة نص حقيقية."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل المستندات العربية مدعومة؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم. يُستخرج النص بحروفه سليمة ويُحفظ اتجاه اليمين إلى اليسار؛ والوصلات العربية المعقّدة قد تتغيّر خطوطها عند التحرير، وهذه مشكلة محرّر لا نص مفقود."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ما مصير ملفي على سيرفركم؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "يُحوّل في مهمة قصيرة العمر ويُحذف عند انتهائها؛ ولا يُحفظ ولا يُفهرس ولا يراجعه إنسان."
+            }
           }
         ]
       }
@@ -2886,6 +3120,45 @@ export default {
             "item": "https://doctrim.com/ar/ppt-to-pdf"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ما مصير حركاتي؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "تختفي. الـPDF يعرض الشريحة ساكنة، وهذا غالبًا ما تريده للمشاركة؛ قدّم من ملف .pptx حين تهمّ الحركة."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "أيمكن تضمين ملاحظات المتحدث؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ليس في صفحات الشرائح. صدّر نسخة صفحات الملاحظات من PowerPoint أولًا ثم حوّل ذلك الملف."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "لماذا تبدو شريحة ما مختلفة قليلًا؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "استبدال خطوط. إن استخدم العرض خطًا غير موجود على السيرفر يُستعمل خط قريب ويتغيّر التباعد. تضمين الخطوط في .pptx يتجنّب هذا."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل يُرفع عرضي؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم للرسم على السيرفر. ويُزال الملف وناتجه عند انتهاء التحويل."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -2993,6 +3266,45 @@ export default {
             "position": 3,
             "name": "حماية PDF",
             "item": "https://doctrim.com/ar/protect-pdf"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "أيمكن لـDocTrim استعادة كلمة مرور منسية؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. نحذف الملف بعد التحويل ومفتاح التشفير مشتق من كلمتك. هذا هو معنى الأداة؛ احفظ كلمة المرور في مكان آمن."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ما قوة التشفير؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "يستخدم السيرفر أمان PDF القياسي بـAES، أقوى ما تدعمه الصيغة. والقوة بعدها تعتمد كليًا على كلمتك — كلمة قصيرة تُخمّن مهما كان التشفير."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "أيمكنني الطباعة أو النسخ من ملف محمي؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بعد فتحه بكلمة المرور، نعم، إلا إذا كان الملف يقيّد الصلاحيات أيضًا. وتقييد النسخ عائق لا ضمان: كل ما يُعرض يمكن تصويره."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل يُرفع الملف؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم — التشفير يحتاج محرّك PDF حقيقيًا. والمهمة قصيرة العمر ويُحذف المدخل والناتج عند انتهائها."
+            }
           }
         ]
       }
@@ -3416,6 +3728,45 @@ export default {
             "item": "https://doctrim.com/ar/unlock-pdf"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "أيمكن فتح ملف لا أعرف كلمة مروره؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. كلمة المرور لازمة لفكّ التشفير ولا يوجد تجاوز. إن فقدتها فاطلب من المرسل نسخة غير محمية."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل إزالة كلمة المرور قانونية؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لمستند تملكه أو مصرّح لك بالوصول إليه، عادةً نعم. أما نزع الحماية عن ملف غيرك بلا إذن فمسألة أخرى — احكم بحسب القانون حيث تعيش."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل تُزال قيود النسخ والطباعة أيضًا؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "كلمة المرور تُزال؛ أما أعلام الصلاحيات فقد تبقى في الملف. ومعظم القارئات تحترمها، فمستند رفض النسخ قد يظل رافضًا."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل يُرفع الملف؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، فكّ التشفير يجري على السيرفر. ويُحذف المدخل والناتج عند انتهاء المهمة."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -3583,6 +3934,45 @@ export default {
             "position": 3,
             "name": "Word إلى PDF",
             "item": "https://doctrim.com/ar/word-to-pdf"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "لماذا تغيّرت فواصل الصفحات؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لأن الخط البديل أعراضه مختلفة قليلًا. افتح الملف وقارن عدد الصفحات، واضبط التباعد في المصدر إن تجاوز محتوى صفحته."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل تُضمّن التعليقات والتغييرات المتعقّبة؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. الذي يُحوّل هو المستند كما سيُطبع: التغييرات مقبولة، والتعليقات غير مطبوعة، والحقول مسطّحة."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "أيمكن تحويل ملفات .doc أو .odt؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "الرفع يقبل .docx. إن كان ملفك .doc قديمًا أو .odt فاحفظه .docx أولًا — وهذا يمنحك فرصة لإصلاح التخطيط."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل يُرفع مستندي؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، هذا التحويل يجري على السيرفر لأن صيغ المكاتب تحتاج محرّك تخطيط حقيقيًا. ويُحذف الملف عند انتهاء المهمة."
+            }
           }
         ]
       }
@@ -4815,6 +5205,45 @@ export default {
             "item": "https://doctrim.com/excel-to-pdf"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why is my sheet cut across several pages?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because it is wider than the paper. The conversion respects page size rather than shrinking text. Fix it in Excel with Page Layout → Fit to width, then convert again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are formulas visible in the PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only values are printed, as they would be on paper. The PDF carries no calculation engine, so nobody can read your formulas from it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do hidden sheets print?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Printing follows the workbook: hidden sheets are skipped, and the print area is respected when one is defined."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the file uploaded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — office formats need a layout engine, which runs on our server. The upload is deleted when the job ends."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -4980,6 +5409,45 @@ export default {
             "position": 3,
             "name": "Flatten PDF",
             "item": "https://doctrim.com/flatten-pdf"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does flattening make the PDF read-only?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It removes the form fields, so values cannot be typed over. It is not encryption or a permission lock — someone with an editor could still draw on the page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will my comments still be visible?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, they are drawn into the page as they appear now, but they are no longer a list you can navigate, reply to or hide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the text still selectable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For digital PDFs, yes — flattening merges objects, it does not turn pages into images. A scanned PDF was already an image."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I unflatten it later?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The interactive structure is not recoverable from the output. Keep the unfrozen file if you may need to edit fields again."
+            }
           }
         ]
       }
@@ -5500,6 +5968,45 @@ export default {
             "item": "https://doctrim.com/pdf-ocr"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will the page look different afterwards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The image stays in place and the recognised text is placed invisibly behind it, so nothing visible changes — only search and selection start working."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is Arabic OCR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Good on clean printed text, weaker on handwriting, low-resolution scans and decorative fonts. Arabic packs also confuse similar letter forms and digits; verify every number you plan to rely on."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I use OCR or PDF to Word?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OCR makes the PDF searchable and keeps it a PDF. PDF to Word gives you an editable document. For a scanned file, OCR first, then convert the searchable version."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What resolution should the scan be?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "300 dpi is the sweet spot. Below 200 dpi small text dissolves; far above 300 dpi adds time without accuracy."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -5665,6 +6172,45 @@ export default {
             "position": 3,
             "name": "PDF to Excel",
             "item": "https://doctrim.com/pdf-to-excel"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are formulas preserved?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A PDF stores results, not formulas, so cells contain values. Anything calculated has to be rebuilt in the spreadsheet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is the output messy on some files?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because the PDF has no table structure — only text placed at coordinates. The tool infers columns from position; pages designed as prose or with overlapping columns confuse that guess."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it handle scanned statements?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only after OCR. Run PDF OCR with the document language first, then convert the text version."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my data uploaded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, for this tool — the conversion runs on our server. The upload is deleted when the job ends."
+            }
           }
         ]
       }
@@ -5937,6 +6483,45 @@ export default {
             "item": "https://doctrim.com/pdf-to-ppt"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will my animations survive?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A PDF is a finished page, not a timeline — there is nothing to recover. You re-add motion in PowerPoint."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did the fonts change?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The original font may not be installed on the conversion server, so a close substitute is used. Set your own fonts once the deck is open."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is text editable or just a picture of text?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Text on the page stays text, so you can edit it. Scanned pages are images — run OCR first if the PDF was a scan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are multi-page PDFs handled?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One slide per page, in order. A 40-page PDF produces a 40-slide deck; delete what you do not need afterwards."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -5999,6 +6584,45 @@ export default {
             "position": 3,
             "name": "PDF to Word",
             "item": "https://doctrim.com/pdf-to-word"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will the layout be identical?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Word and PDF describe pages differently; expect the words in the right order with simpler formatting. Anything that was positioned by coordinates — headers, sidebars, overlapping text — is rebuilt as best it can be."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is my Word file full of pictures?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because the PDF is a scan. There is no text to extract, so the pages are embedded as images. Run PDF OCR on the file first to create a real text layer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are Arabic documents supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Text is extracted with its characters intact and the right-to-left direction is preserved; complex Arabic ligatures may change font when you edit, which is an editor issue, not lost text."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my file on your server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is converted in a short-lived job and deleted when the job ends; nothing is kept, indexed or reviewed by a person."
+            }
           }
         ]
       }
@@ -6210,6 +6834,45 @@ export default {
             "item": "https://doctrim.com/ppt-to-pdf"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What happens to my animations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They disappear. The PDF shows the slide at rest, which is normally what you want for sharing; present from the .pptx when motion matters."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I include speaker notes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not in the slide pages. In PowerPoint, export a notes-pages version first, then convert that file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a slide look slightly different?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Font substitution. If the deck uses a font the server does not have, a similar one is used and the spacing changes. Embedding fonts in the .pptx avoids this."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my deck uploaded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, for server-side rendering. The file and its output are removed when the conversion finishes."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -6314,6 +6977,45 @@ export default {
             "position": 3,
             "name": "Protect PDF",
             "item": "https://doctrim.com/protect-pdf"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can DocTrim recover a forgotten password?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We delete the file after conversion and the encryption key is derived from your password. This is the point of the tool; keep the password somewhere safe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How strong is the encryption?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The server uses standard PDF security with AES, the strongest option the format supports. Strength then depends entirely on your password — a short one is guessable no matter the cipher."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I still print or copy from a protected PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After opening it with the password, yes, unless the file also restricts permissions. Restricting copying is a speed bump, not a guarantee: anything that can be displayed can be photographed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the file uploaded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — encryption needs a real PDF engine. The job is short-lived and both input and output are deleted when it ends."
+            }
           }
         ]
       }
@@ -6731,6 +7433,45 @@ export default {
             "item": "https://doctrim.com/unlock-pdf"
           }
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can it open a PDF whose password I do not know?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The password is required to decrypt; there is no bypass. If you have lost it, ask the sender for an unprotected copy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it legal to remove a password?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For a document you own or are authorised to access, normally yes. Removing protection from someone else's file without permission is a different matter — use your judgement and the law where you live."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are restrictions on copying and printing removed too?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The password is removed; permission flags may still be present in the file. Most viewers honour them, so a document that refused copying may keep refusing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my file uploaded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, decryption runs on the server. Input and output are deleted when the job finishes."
+            }
+          }
+        ]
       }
     ],
     "alt": {
@@ -6896,6 +7637,45 @@ export default {
             "position": 3,
             "name": "Word to PDF",
             "item": "https://doctrim.com/word-to-pdf"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why did my page breaks change?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because the substitute font has slightly different character widths. Open the PDF, compare the page count, and adjust spacing in the source if a page overflowed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are comments and tracked changes included?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. What gets converted is the document as it would print: changes accepted, comments not printed, fields flattened."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I convert .doc or .odt files?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The uploader accepts .docx. If your file is older .doc or .odt, save it as .docx first — that also gives you a chance to fix the layout."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my document uploaded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, this conversion runs on the server because office formats need a real layout engine. The file is deleted when the job ends."
+            }
           }
         ]
       }
