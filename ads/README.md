@@ -81,9 +81,8 @@ frames, which `qa_blanks.py` catches.
 
 ## Changing the call to action
 
-The end card shows `doctrim.pages.dev`. After the domain is bought, edit the
-`#s6-pill` text in the four pages, re-render 1062–1319 (44 s) / 384–449 (15 s)
-and re-encode. The URL appears nowhere else.
+The end card shows `doctrim.com`. The URL lives only in `#s6-pill`; change it in
+the four pages, re-render 1062–1319 (44 s) / 387–449 (15 s) and re-encode.
 
 ## What the copy claims, and why it is safe to claim
 

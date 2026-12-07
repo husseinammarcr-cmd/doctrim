@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://doctrim.pages.dev/sitemap.xml
+Sitemap: https://doctrim.com/sitemap.xml

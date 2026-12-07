@@ -11,15 +11,15 @@ export default {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DocTrim",
-        "url": "https://doctrim.pages.dev/",
+        "url": "https://doctrim.com/",
         "description": "Free PDF tools with no account. Most run in your browser; files sent to our server are deleted immediately.",
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -29,7 +29,7 @@ export default {
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "DocTrim",
-        "url": "https://doctrim.pages.dev/",
+        "url": "https://doctrim.com/",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
@@ -71,10 +71,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -97,11 +97,11 @@ export default {
         "@type": "WebPage",
         "name": "About DocTrim — We make PDF easy",
         "description": "DocTrim is a small independent project building a free, privacy-friendly PDF toolkit where most tools run in your browser. No account, no installs, no paywalls.",
-        "url": "https://doctrim.pages.dev/about",
+        "url": "https://doctrim.com/about",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         }
       },
       {
@@ -112,13 +112,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "About DocTrim",
-            "item": "https://doctrim.pages.dev/about"
+            "item": "https://doctrim.com/about"
           }
         ]
       }
@@ -139,16 +139,16 @@ export default {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DocTrim",
-        "url": "https://doctrim.pages.dev/ar",
+        "url": "https://doctrim.com/ar",
         "inLanguage": "ar",
         "description": "27 أداة PDF مجانية بالعربية: دمج وضغط وتحويل وتوقيع وتعديل ملفات PDF بدون حساب. معظم الأدوات تعمل داخل متصفحك، والباقي على سيرفر DocTrim مع حذف الملف فوراً.",
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -158,7 +158,7 @@ export default {
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "DocTrim — أدوات PDF بالعربية",
-        "url": "https://doctrim.pages.dev/ar",
+        "url": "https://doctrim.com/ar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
@@ -171,10 +171,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -198,12 +198,12 @@ export default {
         "@type": "WebPage",
         "name": "من نحن — DocTrim",
         "description": "DocTrim مشروع صغير مستقل يبني أدوات PDF مجانية تحترم الخصوصية وتعمل داخل المتصفح — بدون حساب وبدون تثبيت وبدون اشتراك.",
-        "url": "https://doctrim.pages.dev/ar/about",
+        "url": "https://doctrim.com/ar/about",
         "inLanguage": "ar",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/ar"
+          "url": "https://doctrim.com/ar"
         }
       },
       {
@@ -214,13 +214,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "من نحن",
-            "item": "https://doctrim.pages.dev/ar/about"
+            "item": "https://doctrim.com/ar/about"
           }
         ]
       }
@@ -242,12 +242,12 @@ export default {
         "@type": "WebPage",
         "name": "مدونة DocTrim — أدلة PDF بالعربية",
         "description": "أدلة عملية بالعربية عن حجم ملفات PDF وحجم الصفحات وحدود التعديل والحجب والتوقيع الإلكتروني — مكتوبة من فريق DocTrim.",
-        "url": "https://doctrim.pages.dev/ar/blog",
+        "url": "https://doctrim.com/ar/blog",
         "inLanguage": "ar",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/ar"
+          "url": "https://doctrim.com/ar"
         }
       },
       {
@@ -258,13 +258,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "مدونة DocTrim",
-            "item": "https://doctrim.pages.dev/ar/blog"
+            "item": "https://doctrim.com/ar/blog"
           }
         ]
       }
@@ -290,23 +290,23 @@ export default {
         "datePublished": "2026-10-11",
         "dateModified": "2026-10-11",
         "inLanguage": "ar",
-        "image": "https://doctrim.pages.dev/og/ar-blog-a4-vs-letter-page-size.png",
+        "image": "https://doctrim.com/og/ar-blog-a4-vs-letter-page-size.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/ar/blog/a4-vs-letter-page-size"
+          "@id": "https://doctrim.com/ar/blog/a4-vs-letter-page-size"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -320,19 +320,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "المدونة",
-            "item": "https://doctrim.pages.dev/ar/blog"
+            "item": "https://doctrim.com/ar/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "A4 مقابل Letter: لماذا تُطبع صفحتك من PDF بحدود بيضاء",
-            "item": "https://doctrim.pages.dev/ar/blog/a4-vs-letter-page-size"
+            "item": "https://doctrim.com/ar/blog/a4-vs-letter-page-size"
           }
         ]
       }
@@ -358,23 +358,23 @@ export default {
         "datePublished": "2026-11-14",
         "dateModified": "2026-11-14",
         "inLanguage": "ar",
-        "image": "https://doctrim.pages.dev/og/ar-blog-black-boxes-are-not-redaction.png",
+        "image": "https://doctrim.com/og/ar-blog-black-boxes-are-not-redaction.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/ar/blog/black-boxes-are-not-redaction"
+          "@id": "https://doctrim.com/ar/blog/black-boxes-are-not-redaction"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -388,19 +388,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "المدونة",
-            "item": "https://doctrim.pages.dev/ar/blog"
+            "item": "https://doctrim.com/ar/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "المربعات السوداء ليست حجبًا: كيف تُسرّب ملفات PDF المحجوبة معلوماتها رغم ذلك",
-            "item": "https://doctrim.pages.dev/ar/blog/black-boxes-are-not-redaction"
+            "item": "https://doctrim.com/ar/blog/black-boxes-are-not-redaction"
           }
         ]
       }
@@ -426,23 +426,23 @@ export default {
         "datePublished": "2026-11-20",
         "dateModified": "2026-11-20",
         "inLanguage": "ar",
-        "image": "https://doctrim.pages.dev/og/ar-blog-edit-text-in-a-pdf.png",
+        "image": "https://doctrim.com/og/ar-blog-edit-text-in-a-pdf.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/ar/blog/edit-text-in-a-pdf"
+          "@id": "https://doctrim.com/ar/blog/edit-text-in-a-pdf"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -456,19 +456,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "المدونة",
-            "item": "https://doctrim.pages.dev/ar/blog"
+            "item": "https://doctrim.com/ar/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "تحرير النص داخل ملف PDF: ما يتغيّر فعلاً (وما لا يتغيّر)",
-            "item": "https://doctrim.pages.dev/ar/blog/edit-text-in-a-pdf"
+            "item": "https://doctrim.com/ar/blog/edit-text-in-a-pdf"
           }
         ]
       }
@@ -494,23 +494,23 @@ export default {
         "datePublished": "2026-10-27",
         "dateModified": "2026-10-27",
         "inLanguage": "ar",
-        "image": "https://doctrim.pages.dev/og/ar-blog-jpg-to-pdf-dpi-and-page-size.png",
+        "image": "https://doctrim.com/og/ar-blog-jpg-to-pdf-dpi-and-page-size.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/ar/blog/jpg-to-pdf-dpi-and-page-size"
+          "@id": "https://doctrim.com/ar/blog/jpg-to-pdf-dpi-and-page-size"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -524,19 +524,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "المدونة",
-            "item": "https://doctrim.pages.dev/ar/blog"
+            "item": "https://doctrim.com/ar/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "JPG إلى PDF: حجم الصفحة وDPI ولماذا تبدو المسحات غير حادة",
-            "item": "https://doctrim.pages.dev/ar/blog/jpg-to-pdf-dpi-and-page-size"
+            "item": "https://doctrim.com/ar/blog/jpg-to-pdf-dpi-and-page-size"
           }
         ]
       }
@@ -562,23 +562,23 @@ export default {
         "datePublished": "2026-11-03",
         "dateModified": "2026-11-03",
         "inLanguage": "ar",
-        "image": "https://doctrim.pages.dev/og/ar-blog-merging-pdfs-what-gets-lost.png",
+        "image": "https://doctrim.com/og/ar-blog-merging-pdfs-what-gets-lost.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/ar/blog/merging-pdfs-what-gets-lost"
+          "@id": "https://doctrim.com/ar/blog/merging-pdfs-what-gets-lost"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -592,19 +592,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "المدونة",
-            "item": "https://doctrim.pages.dev/ar/blog"
+            "item": "https://doctrim.com/ar/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "دمج ملفات PDF: ترتيب الصفحات واختلاف المقاسات وما يضيع دون أن تنتبه",
-            "item": "https://doctrim.pages.dev/ar/blog/merging-pdfs-what-gets-lost"
+            "item": "https://doctrim.com/ar/blog/merging-pdfs-what-gets-lost"
           }
         ]
       }
@@ -630,23 +630,23 @@ export default {
         "datePublished": "2026-10-19",
         "dateModified": "2026-10-19",
         "inLanguage": "ar",
-        "image": "https://doctrim.pages.dev/og/ar-blog-what-makes-an-e-signature-valid.png",
+        "image": "https://doctrim.com/og/ar-blog-what-makes-an-e-signature-valid.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/ar/blog/what-makes-an-e-signature-valid"
+          "@id": "https://doctrim.com/ar/blog/what-makes-an-e-signature-valid"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -660,19 +660,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "المدونة",
-            "item": "https://doctrim.pages.dev/ar/blog"
+            "item": "https://doctrim.com/ar/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "ما الذي يجعل التوقيع الإلكتروني معتبرًا فعلًا؟",
-            "item": "https://doctrim.pages.dev/ar/blog/what-makes-an-e-signature-valid"
+            "item": "https://doctrim.com/ar/blog/what-makes-an-e-signature-valid"
           }
         ]
       }
@@ -698,23 +698,23 @@ export default {
         "datePublished": "2026-11-09",
         "dateModified": "2026-11-09",
         "inLanguage": "ar",
-        "image": "https://doctrim.pages.dev/og/ar-blog-why-your-pdf-is-40mb.png",
+        "image": "https://doctrim.com/og/ar-blog-why-your-pdf-is-40mb.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/ar/blog/why-your-pdf-is-40mb"
+          "@id": "https://doctrim.com/ar/blog/why-your-pdf-is-40mb"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -728,19 +728,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "المدونة",
-            "item": "https://doctrim.pages.dev/ar/blog"
+            "item": "https://doctrim.com/ar/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "لماذا يصل ملف PDF لديك إلى 40 MB — وما الذي يزيله الضغط في الواقع",
-            "item": "https://doctrim.pages.dev/ar/blog/why-your-pdf-is-40mb"
+            "item": "https://doctrim.com/ar/blog/why-your-pdf-is-40mb"
           }
         ]
       }
@@ -765,7 +765,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/compress-pdf",
+        "url": "https://doctrim.com/ar/compress-pdf",
         "description": "قلّل حجم ملف PDF دون فقدان الجودة",
         "offers": {
           "@type": "Offer",
@@ -776,10 +776,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -793,19 +793,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "ضغط PDF",
-            "item": "https://doctrim.pages.dev/ar/compress-pdf"
+            "item": "https://doctrim.com/ar/compress-pdf"
           }
         ]
       }
@@ -830,7 +830,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/crop-pdf",
+        "url": "https://doctrim.com/ar/crop-pdf",
         "description": "اقتطع الهوامش الزائدة من صفحات PDF",
         "offers": {
           "@type": "Offer",
@@ -841,10 +841,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -858,19 +858,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "قص PDF",
-            "item": "https://doctrim.pages.dev/ar/crop-pdf"
+            "item": "https://doctrim.com/ar/crop-pdf"
           }
         ]
       }
@@ -895,7 +895,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/delete-pdf-pages",
+        "url": "https://doctrim.com/ar/delete-pdf-pages",
         "description": "احذف الصفحات غير المرغوبة من الملف",
         "offers": {
           "@type": "Offer",
@@ -906,10 +906,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -923,19 +923,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "حذف صفحات PDF",
-            "item": "https://doctrim.pages.dev/ar/delete-pdf-pages"
+            "item": "https://doctrim.com/ar/delete-pdf-pages"
           }
         ]
       }
@@ -960,7 +960,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/edit-pdf",
+        "url": "https://doctrim.com/ar/edit-pdf",
         "description": "عدّل النص الموجود، وأضف نصاً وصوراً وأشكالاً وتوقيعات وحجباً",
         "offers": {
           "@type": "Offer",
@@ -971,10 +971,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -988,19 +988,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "تعديل PDF",
-            "item": "https://doctrim.pages.dev/ar/edit-pdf"
+            "item": "https://doctrim.com/ar/edit-pdf"
           }
         ]
       }
@@ -1025,7 +1025,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/excel-to-pdf",
+        "url": "https://doctrim.com/ar/excel-to-pdf",
         "description": "حوّل جداول Excel إلى PDF",
         "offers": {
           "@type": "Offer",
@@ -1036,10 +1036,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1053,19 +1053,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Excel إلى PDF",
-            "item": "https://doctrim.pages.dev/ar/excel-to-pdf"
+            "item": "https://doctrim.com/ar/excel-to-pdf"
           }
         ]
       }
@@ -1090,7 +1090,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/extract-pdf-pages",
+        "url": "https://doctrim.com/ar/extract-pdf-pages",
         "description": "اسحب الصفحات المحددة إلى ملف جديد",
         "offers": {
           "@type": "Offer",
@@ -1101,10 +1101,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1118,19 +1118,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "استخراج صفحات PDF",
-            "item": "https://doctrim.pages.dev/ar/extract-pdf-pages"
+            "item": "https://doctrim.com/ar/extract-pdf-pages"
           }
         ]
       }
@@ -1155,7 +1155,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/flatten-pdf",
+        "url": "https://doctrim.com/ar/flatten-pdf",
         "description": "ادمج الطبقات والتعليقات في طبقة واحدة",
         "offers": {
           "@type": "Offer",
@@ -1166,10 +1166,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1183,19 +1183,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "تثبيت PDF",
-            "item": "https://doctrim.pages.dev/ar/flatten-pdf"
+            "item": "https://doctrim.com/ar/flatten-pdf"
           }
         ]
       }
@@ -1217,12 +1217,12 @@ export default {
         "@type": "WebPage",
         "name": "المساعدة — أسئلة شائعة عن DocTrim بالعربية",
         "description": "كيف تعمل أدوات DocTrim، هل تُرفع ملفاتك، حدود حجم الملفات، ولماذا كل شيء مجاني بدون حساب.",
-        "url": "https://doctrim.pages.dev/ar/help",
+        "url": "https://doctrim.com/ar/help",
         "inLanguage": "ar",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/ar"
+          "url": "https://doctrim.com/ar"
         }
       },
       {
@@ -1233,13 +1233,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "المساعدة",
-            "item": "https://doctrim.pages.dev/ar/help"
+            "item": "https://doctrim.com/ar/help"
           }
         ]
       }
@@ -1264,7 +1264,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/jpg-to-pdf",
+        "url": "https://doctrim.com/ar/jpg-to-pdf",
         "description": "حوّل صور JPG وPNG وBMP وGIF وTIFF إلى PDF",
         "offers": {
           "@type": "Offer",
@@ -1275,10 +1275,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1292,19 +1292,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "JPG إلى PDF",
-            "item": "https://doctrim.pages.dev/ar/jpg-to-pdf"
+            "item": "https://doctrim.com/ar/jpg-to-pdf"
           }
         ]
       }
@@ -1329,7 +1329,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/merge-pdf",
+        "url": "https://doctrim.com/ar/merge-pdf",
         "description": "اجمع عدة ملفات PDF في مستند واحد",
         "offers": {
           "@type": "Offer",
@@ -1340,10 +1340,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1357,19 +1357,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "دمج PDF",
-            "item": "https://doctrim.pages.dev/ar/merge-pdf"
+            "item": "https://doctrim.com/ar/merge-pdf"
           }
         ]
       }
@@ -1394,7 +1394,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/number-pages",
+        "url": "https://doctrim.com/ar/number-pages",
         "description": "أضف أرقام صفحات إلى ملف PDF",
         "offers": {
           "@type": "Offer",
@@ -1405,10 +1405,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1422,19 +1422,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "ترقيم الصفحات",
-            "item": "https://doctrim.pages.dev/ar/number-pages"
+            "item": "https://doctrim.com/ar/number-pages"
           }
         ]
       }
@@ -1459,7 +1459,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/organize-pdf",
+        "url": "https://doctrim.com/ar/organize-pdf",
         "description": "أعد ترتيب الصفحات ودوّرها واحذفها بصرياً",
         "offers": {
           "@type": "Offer",
@@ -1470,10 +1470,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1487,19 +1487,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "ترتيب PDF",
-            "item": "https://doctrim.pages.dev/ar/organize-pdf"
+            "item": "https://doctrim.com/ar/organize-pdf"
           }
         ]
       }
@@ -1524,7 +1524,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/pdf-ocr",
+        "url": "https://doctrim.com/ar/pdf-ocr",
         "description": "اجعل ملفات PDF الممسوحة قابلة للبحث والتحديد",
         "offers": {
           "@type": "Offer",
@@ -1535,10 +1535,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1552,19 +1552,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "التعرّف على النص OCR",
-            "item": "https://doctrim.pages.dev/ar/pdf-ocr"
+            "item": "https://doctrim.com/ar/pdf-ocr"
           }
         ]
       }
@@ -1589,7 +1589,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/pdf-reader",
+        "url": "https://doctrim.com/ar/pdf-reader",
         "description": "اقرأ ملف PDF واعرضه في المتصفح",
         "offers": {
           "@type": "Offer",
@@ -1600,10 +1600,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1617,19 +1617,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "قارئ PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-reader"
+            "item": "https://doctrim.com/ar/pdf-reader"
           }
         ]
       }
@@ -1654,7 +1654,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/pdf-to-excel",
+        "url": "https://doctrim.com/ar/pdf-to-excel",
         "description": "استخرج الجداول من ملفات PDF إلى Excel",
         "offers": {
           "@type": "Offer",
@@ -1665,10 +1665,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1682,19 +1682,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF إلى Excel",
-            "item": "https://doctrim.pages.dev/ar/pdf-to-excel"
+            "item": "https://doctrim.com/ar/pdf-to-excel"
           }
         ]
       }
@@ -1719,7 +1719,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/pdf-to-jpg",
+        "url": "https://doctrim.com/ar/pdf-to-jpg",
         "description": "حوّل كل صفحة PDF إلى صورة JPG",
         "offers": {
           "@type": "Offer",
@@ -1730,10 +1730,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1747,19 +1747,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF إلى JPG",
-            "item": "https://doctrim.pages.dev/ar/pdf-to-jpg"
+            "item": "https://doctrim.com/ar/pdf-to-jpg"
           }
         ]
       }
@@ -1784,7 +1784,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/pdf-to-png",
+        "url": "https://doctrim.com/ar/pdf-to-png",
         "description": "حوّل كل صفحة PDF إلى صورة PNG",
         "offers": {
           "@type": "Offer",
@@ -1795,10 +1795,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1812,19 +1812,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF إلى PNG",
-            "item": "https://doctrim.pages.dev/ar/pdf-to-png"
+            "item": "https://doctrim.com/ar/pdf-to-png"
           }
         ]
       }
@@ -1849,7 +1849,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/pdf-to-ppt",
+        "url": "https://doctrim.com/ar/pdf-to-ppt",
         "description": "حوّل صفحات PDF إلى شرائح عرض",
         "offers": {
           "@type": "Offer",
@@ -1860,10 +1860,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1877,19 +1877,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF إلى PowerPoint",
-            "item": "https://doctrim.pages.dev/ar/pdf-to-ppt"
+            "item": "https://doctrim.com/ar/pdf-to-ppt"
           }
         ]
       }
@@ -1914,7 +1914,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/pdf-to-word",
+        "url": "https://doctrim.com/ar/pdf-to-word",
         "description": "حوّل ملفات PDF إلى مستندات Word قابلة للتعديل",
         "offers": {
           "@type": "Offer",
@@ -1925,10 +1925,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -1942,19 +1942,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF إلى Word",
-            "item": "https://doctrim.pages.dev/ar/pdf-to-word"
+            "item": "https://doctrim.com/ar/pdf-to-word"
           }
         ]
       }
@@ -1976,12 +1976,12 @@ export default {
         "@type": "WebPage",
         "name": "كل أدوات PDF المجانية بالعربية | DocTrim",
         "description": "تصفّح 27 أداة PDF مجانية بالعربية: تحويل، ضغط، ترتيب صفحات، تعديل، توقيع وحماية — بدون تسجيل وبدون علامة مائية.",
-        "url": "https://doctrim.pages.dev/ar/pdf-tools",
+        "url": "https://doctrim.com/ar/pdf-tools",
         "inLanguage": "ar",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/ar"
+          "url": "https://doctrim.com/ar"
         }
       },
       {
@@ -1992,13 +1992,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF المجانية بالعربية | DocTrim",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           }
         ]
       }
@@ -2023,7 +2023,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/png-to-pdf",
+        "url": "https://doctrim.com/ar/png-to-pdf",
         "description": "حوّل صور PNG إلى مستند PDF",
         "offers": {
           "@type": "Offer",
@@ -2034,10 +2034,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2051,19 +2051,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PNG إلى PDF",
-            "item": "https://doctrim.pages.dev/ar/png-to-pdf"
+            "item": "https://doctrim.com/ar/png-to-pdf"
           }
         ]
       }
@@ -2088,7 +2088,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/ppt-to-pdf",
+        "url": "https://doctrim.com/ar/ppt-to-pdf",
         "description": "حوّل عروض PowerPoint إلى PDF",
         "offers": {
           "@type": "Offer",
@@ -2099,10 +2099,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2116,19 +2116,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PowerPoint إلى PDF",
-            "item": "https://doctrim.pages.dev/ar/ppt-to-pdf"
+            "item": "https://doctrim.com/ar/ppt-to-pdf"
           }
         ]
       }
@@ -2150,12 +2150,12 @@ export default {
         "@type": "WebPage",
         "name": "سياسة الخصوصية — DocTrim",
         "description": "كيف يتعامل DocTrim مع ملفاتك: معالجة داخل المتصفح أو على سيرفرنا مع حذف فوري، إحصاءات بدون كوكيز، وحساب بدون تسجيل.",
-        "url": "https://doctrim.pages.dev/ar/privacy",
+        "url": "https://doctrim.com/ar/privacy",
         "inLanguage": "ar",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/ar"
+          "url": "https://doctrim.com/ar"
         }
       },
       {
@@ -2166,13 +2166,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "سياسة الخصوصية",
-            "item": "https://doctrim.pages.dev/ar/privacy"
+            "item": "https://doctrim.com/ar/privacy"
           }
         ]
       }
@@ -2197,7 +2197,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/protect-pdf",
+        "url": "https://doctrim.com/ar/protect-pdf",
         "description": "أضف كلمة مرور وشفّر ملفك",
         "offers": {
           "@type": "Offer",
@@ -2208,10 +2208,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2225,19 +2225,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "حماية PDF",
-            "item": "https://doctrim.pages.dev/ar/protect-pdf"
+            "item": "https://doctrim.com/ar/protect-pdf"
           }
         ]
       }
@@ -2262,7 +2262,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/rotate-pdf",
+        "url": "https://doctrim.com/ar/rotate-pdf",
         "description": "دوّر صفحات PDF بمقدار 90° أو 180° أو 270°",
         "offers": {
           "@type": "Offer",
@@ -2273,10 +2273,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2290,19 +2290,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "تدوير PDF",
-            "item": "https://doctrim.pages.dev/ar/rotate-pdf"
+            "item": "https://doctrim.com/ar/rotate-pdf"
           }
         ]
       }
@@ -2327,7 +2327,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/sign-pdf",
+        "url": "https://doctrim.com/ar/sign-pdf",
         "description": "أنشئ توقيعاً إلكترونياً ووقّع مستنداتك",
         "offers": {
           "@type": "Offer",
@@ -2338,10 +2338,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2355,19 +2355,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "توقيع PDF",
-            "item": "https://doctrim.pages.dev/ar/sign-pdf"
+            "item": "https://doctrim.com/ar/sign-pdf"
           }
         ]
       }
@@ -2392,7 +2392,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/split-pdf",
+        "url": "https://doctrim.com/ar/split-pdf",
         "description": "استخرج الصفحات أو قسّم الملف إلى ملفات منفصلة",
         "offers": {
           "@type": "Offer",
@@ -2403,10 +2403,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2420,19 +2420,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "تقسيم PDF",
-            "item": "https://doctrim.pages.dev/ar/split-pdf"
+            "item": "https://doctrim.com/ar/split-pdf"
           }
         ]
       }
@@ -2454,12 +2454,12 @@ export default {
         "@type": "WebPage",
         "name": "شروط الاستخدام — DocTrim",
         "description": "الشروط التي تنطبق عند استخدام DocTrim: طبيعة الخدمة، حقوقك على ملفاتك، الاستخدام المقبول، وحدود المسؤولية.",
-        "url": "https://doctrim.pages.dev/ar/terms",
+        "url": "https://doctrim.com/ar/terms",
         "inLanguage": "ar",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/ar"
+          "url": "https://doctrim.com/ar"
         }
       },
       {
@@ -2470,13 +2470,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "شروط الاستخدام",
-            "item": "https://doctrim.pages.dev/ar/terms"
+            "item": "https://doctrim.com/ar/terms"
           }
         ]
       }
@@ -2501,7 +2501,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/unlock-pdf",
+        "url": "https://doctrim.com/ar/unlock-pdf",
         "description": "أزل كلمة المرور من ملف PDF",
         "offers": {
           "@type": "Offer",
@@ -2512,10 +2512,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2529,19 +2529,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "إزالة حماية PDF",
-            "item": "https://doctrim.pages.dev/ar/unlock-pdf"
+            "item": "https://doctrim.com/ar/unlock-pdf"
           }
         ]
       }
@@ -2566,7 +2566,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/watermark-pdf",
+        "url": "https://doctrim.com/ar/watermark-pdf",
         "description": "اطبع نصاً فوق صفحات PDF",
         "offers": {
           "@type": "Offer",
@@ -2577,10 +2577,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2594,19 +2594,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "علامة مائية",
-            "item": "https://doctrim.pages.dev/ar/watermark-pdf"
+            "item": "https://doctrim.com/ar/watermark-pdf"
           }
         ]
       }
@@ -2631,7 +2631,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "inLanguage": "ar",
-        "url": "https://doctrim.pages.dev/ar/word-to-pdf",
+        "url": "https://doctrim.com/ar/word-to-pdf",
         "description": "حوّل مستندات Word إلى PDF",
         "offers": {
           "@type": "Offer",
@@ -2642,10 +2642,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2659,19 +2659,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية",
-            "item": "https://doctrim.pages.dev/ar"
+            "item": "https://doctrim.com/ar"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "كل أدوات PDF",
-            "item": "https://doctrim.pages.dev/ar/pdf-tools"
+            "item": "https://doctrim.com/ar/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Word إلى PDF",
-            "item": "https://doctrim.pages.dev/ar/word-to-pdf"
+            "item": "https://doctrim.com/ar/word-to-pdf"
           }
         ]
       }
@@ -2692,11 +2692,11 @@ export default {
         "@type": "WebPage",
         "name": "PDF guides and how-tos — DocTrim Blog",
         "description": "Practical guides to PDF file sizes, page sizes, editing limits, redaction and e-signatures — written by the team building DocTrim’s free PDF tools.",
-        "url": "https://doctrim.pages.dev/blog",
+        "url": "https://doctrim.com/blog",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         }
       },
       {
@@ -2707,13 +2707,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "PDF guides and how-tos",
-            "item": "https://doctrim.pages.dev/blog"
+            "item": "https://doctrim.com/blog"
           }
         ]
       }
@@ -2738,23 +2738,23 @@ export default {
         "datePublished": "2026-10-11",
         "dateModified": "2026-10-11",
         "articleSection": "Standards",
-        "image": "https://doctrim.pages.dev/og/blog-a4-vs-letter-page-size.png",
+        "image": "https://doctrim.com/og/blog-a4-vs-letter-page-size.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/blog/a4-vs-letter-page-size"
+          "@id": "https://doctrim.com/blog/a4-vs-letter-page-size"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2768,19 +2768,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Blog",
-            "item": "https://doctrim.pages.dev/blog"
+            "item": "https://doctrim.com/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "A4 vs Letter: why your PDF prints with white edges",
-            "item": "https://doctrim.pages.dev/blog/a4-vs-letter-page-size"
+            "item": "https://doctrim.com/blog/a4-vs-letter-page-size"
           }
         ]
       }
@@ -2805,23 +2805,23 @@ export default {
         "datePublished": "2026-11-14",
         "dateModified": "2026-11-14",
         "articleSection": "Privacy",
-        "image": "https://doctrim.pages.dev/og/blog-black-boxes-are-not-redaction.png",
+        "image": "https://doctrim.com/og/blog-black-boxes-are-not-redaction.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/blog/black-boxes-are-not-redaction"
+          "@id": "https://doctrim.com/blog/black-boxes-are-not-redaction"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2835,19 +2835,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Blog",
-            "item": "https://doctrim.pages.dev/blog"
+            "item": "https://doctrim.com/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Black boxes aren't redaction: how redacted PDFs still leak",
-            "item": "https://doctrim.pages.dev/blog/black-boxes-are-not-redaction"
+            "item": "https://doctrim.com/blog/black-boxes-are-not-redaction"
           }
         ]
       }
@@ -2872,23 +2872,23 @@ export default {
         "datePublished": "2026-11-20",
         "dateModified": "2026-11-20",
         "articleSection": "How-to",
-        "image": "https://doctrim.pages.dev/og/blog-edit-text-in-a-pdf.png",
+        "image": "https://doctrim.com/og/blog-edit-text-in-a-pdf.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/blog/edit-text-in-a-pdf"
+          "@id": "https://doctrim.com/blog/edit-text-in-a-pdf"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2902,19 +2902,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Blog",
-            "item": "https://doctrim.pages.dev/blog"
+            "item": "https://doctrim.com/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Editing text inside a PDF: what actually changes (and what doesn't)",
-            "item": "https://doctrim.pages.dev/blog/edit-text-in-a-pdf"
+            "item": "https://doctrim.com/blog/edit-text-in-a-pdf"
           }
         ]
       }
@@ -2939,23 +2939,23 @@ export default {
         "datePublished": "2026-10-27",
         "dateModified": "2026-10-27",
         "articleSection": "How-to",
-        "image": "https://doctrim.pages.dev/og/blog-jpg-to-pdf-dpi-and-page-size.png",
+        "image": "https://doctrim.com/og/blog-jpg-to-pdf-dpi-and-page-size.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/blog/jpg-to-pdf-dpi-and-page-size"
+          "@id": "https://doctrim.com/blog/jpg-to-pdf-dpi-and-page-size"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -2969,19 +2969,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Blog",
-            "item": "https://doctrim.pages.dev/blog"
+            "item": "https://doctrim.com/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "JPG to PDF: page size, DPI, and why your scans look soft",
-            "item": "https://doctrim.pages.dev/blog/jpg-to-pdf-dpi-and-page-size"
+            "item": "https://doctrim.com/blog/jpg-to-pdf-dpi-and-page-size"
           }
         ]
       }
@@ -3006,23 +3006,23 @@ export default {
         "datePublished": "2026-11-03",
         "dateModified": "2026-11-03",
         "articleSection": "How-to",
-        "image": "https://doctrim.pages.dev/og/blog-merging-pdfs-what-gets-lost.png",
+        "image": "https://doctrim.com/og/blog-merging-pdfs-what-gets-lost.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/blog/merging-pdfs-what-gets-lost"
+          "@id": "https://doctrim.com/blog/merging-pdfs-what-gets-lost"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3036,19 +3036,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Blog",
-            "item": "https://doctrim.pages.dev/blog"
+            "item": "https://doctrim.com/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Merging PDFs: page order, mixed page sizes, and what quietly gets lost",
-            "item": "https://doctrim.pages.dev/blog/merging-pdfs-what-gets-lost"
+            "item": "https://doctrim.com/blog/merging-pdfs-what-gets-lost"
           }
         ]
       }
@@ -3073,23 +3073,23 @@ export default {
         "datePublished": "2026-10-19",
         "dateModified": "2026-10-19",
         "articleSection": "Guides",
-        "image": "https://doctrim.pages.dev/og/blog-what-makes-an-e-signature-valid.png",
+        "image": "https://doctrim.com/og/blog-what-makes-an-e-signature-valid.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/blog/what-makes-an-e-signature-valid"
+          "@id": "https://doctrim.com/blog/what-makes-an-e-signature-valid"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3103,19 +3103,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Blog",
-            "item": "https://doctrim.pages.dev/blog"
+            "item": "https://doctrim.com/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "What actually makes an electronic signature valid?",
-            "item": "https://doctrim.pages.dev/blog/what-makes-an-e-signature-valid"
+            "item": "https://doctrim.com/blog/what-makes-an-e-signature-valid"
           }
         ]
       }
@@ -3140,23 +3140,23 @@ export default {
         "datePublished": "2026-11-09",
         "dateModified": "2026-11-09",
         "articleSection": "Guides",
-        "image": "https://doctrim.pages.dev/og/blog-why-your-pdf-is-40mb.png",
+        "image": "https://doctrim.com/og/blog-why-your-pdf-is-40mb.png",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://doctrim.pages.dev/blog/why-your-pdf-is-40mb"
+          "@id": "https://doctrim.com/blog/why-your-pdf-is-40mb"
         },
         "author": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         },
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3170,19 +3170,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Blog",
-            "item": "https://doctrim.pages.dev/blog"
+            "item": "https://doctrim.com/blog"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Why your PDF is 40 MB — and what compression actually removes",
-            "item": "https://doctrim.pages.dev/blog/why-your-pdf-is-40mb"
+            "item": "https://doctrim.com/blog/why-your-pdf-is-40mb"
           }
         ]
       }
@@ -3206,7 +3206,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/compress-pdf",
+        "url": "https://doctrim.com/compress-pdf",
         "description": "Reduce the size of your PDF without losing quality",
         "offers": {
           "@type": "Offer",
@@ -3217,10 +3217,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3234,19 +3234,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Compress PDF",
-            "item": "https://doctrim.pages.dev/compress-pdf"
+            "item": "https://doctrim.com/compress-pdf"
           }
         ]
       }
@@ -3270,7 +3270,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/crop-pdf",
+        "url": "https://doctrim.com/crop-pdf",
         "description": "Trim unwanted margins from your PDF pages",
         "offers": {
           "@type": "Offer",
@@ -3281,10 +3281,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3298,19 +3298,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Crop PDF",
-            "item": "https://doctrim.pages.dev/crop-pdf"
+            "item": "https://doctrim.com/crop-pdf"
           }
         ]
       }
@@ -3334,7 +3334,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/delete-pdf-pages",
+        "url": "https://doctrim.com/delete-pdf-pages",
         "description": "Remove unwanted pages from a PDF",
         "offers": {
           "@type": "Offer",
@@ -3345,10 +3345,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3362,19 +3362,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Delete PDF Pages",
-            "item": "https://doctrim.pages.dev/delete-pdf-pages"
+            "item": "https://doctrim.com/delete-pdf-pages"
           }
         ]
       }
@@ -3398,7 +3398,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/edit-pdf",
+        "url": "https://doctrim.com/edit-pdf",
         "description": "A full PDF editor: rewrite existing text, add text, images, shapes and signatures, highlight or redact, then download. Text rewrites run on our server; everything else stays in your browser.",
         "offers": {
           "@type": "Offer",
@@ -3409,10 +3409,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3426,19 +3426,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Edit PDF",
-            "item": "https://doctrim.pages.dev/edit-pdf"
+            "item": "https://doctrim.com/edit-pdf"
           }
         ]
       }
@@ -3462,7 +3462,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/excel-to-pdf",
+        "url": "https://doctrim.com/excel-to-pdf",
         "description": "Convert Excel spreadsheets to PDF",
         "offers": {
           "@type": "Offer",
@@ -3473,10 +3473,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3490,19 +3490,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Excel to PDF",
-            "item": "https://doctrim.pages.dev/excel-to-pdf"
+            "item": "https://doctrim.com/excel-to-pdf"
           }
         ]
       }
@@ -3526,7 +3526,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/extract-pdf-pages",
+        "url": "https://doctrim.com/extract-pdf-pages",
         "description": "Pull selected pages into a new PDF",
         "offers": {
           "@type": "Offer",
@@ -3537,10 +3537,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3554,19 +3554,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Extract PDF Pages",
-            "item": "https://doctrim.pages.dev/extract-pdf-pages"
+            "item": "https://doctrim.com/extract-pdf-pages"
           }
         ]
       }
@@ -3590,7 +3590,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/flatten-pdf",
+        "url": "https://doctrim.com/flatten-pdf",
         "description": "Merge layers and annotations into one",
         "offers": {
           "@type": "Offer",
@@ -3601,10 +3601,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3618,19 +3618,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Flatten PDF",
-            "item": "https://doctrim.pages.dev/flatten-pdf"
+            "item": "https://doctrim.com/flatten-pdf"
           }
         ]
       }
@@ -3651,11 +3651,11 @@ export default {
         "@type": "WebPage",
         "name": "Help Center — DocTrim",
         "description": "Answers to common questions about DocTrim: how tools work, which ones use our server, where your files are processed, file limits, privacy and analytics, troubleshooting, and how the site stays free.",
-        "url": "https://doctrim.pages.dev/help",
+        "url": "https://doctrim.com/help",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         }
       },
       {
@@ -3666,13 +3666,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Help Center",
-            "item": "https://doctrim.pages.dev/help"
+            "item": "https://doctrim.com/help"
           }
         ]
       }
@@ -3696,7 +3696,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/jpg-to-pdf",
+        "url": "https://doctrim.com/jpg-to-pdf",
         "description": "Transform JPG, PNG, BMP, GIF, and TIFF images to PDF",
         "offers": {
           "@type": "Offer",
@@ -3707,10 +3707,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3724,19 +3724,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "JPG to PDF",
-            "item": "https://doctrim.pages.dev/jpg-to-pdf"
+            "item": "https://doctrim.com/jpg-to-pdf"
           }
         ]
       }
@@ -3760,7 +3760,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/merge-pdf",
+        "url": "https://doctrim.com/merge-pdf",
         "description": "Combine multiple PDFs into one unified document",
         "offers": {
           "@type": "Offer",
@@ -3771,10 +3771,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3788,19 +3788,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Merge PDF",
-            "item": "https://doctrim.pages.dev/merge-pdf"
+            "item": "https://doctrim.com/merge-pdf"
           }
         ]
       }
@@ -3824,7 +3824,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/number-pages",
+        "url": "https://doctrim.com/number-pages",
         "description": "Add page numbers to a PDF",
         "offers": {
           "@type": "Offer",
@@ -3835,10 +3835,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3852,19 +3852,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Number Pages",
-            "item": "https://doctrim.pages.dev/number-pages"
+            "item": "https://doctrim.com/number-pages"
           }
         ]
       }
@@ -3888,7 +3888,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/organize-pdf",
+        "url": "https://doctrim.com/organize-pdf",
         "description": "Reorder, rotate and delete pages visually",
         "offers": {
           "@type": "Offer",
@@ -3899,10 +3899,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3916,19 +3916,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Organize PDF",
-            "item": "https://doctrim.pages.dev/organize-pdf"
+            "item": "https://doctrim.com/organize-pdf"
           }
         ]
       }
@@ -3952,7 +3952,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/pdf-ocr",
+        "url": "https://doctrim.com/pdf-ocr",
         "description": "Make scanned PDFs searchable and selectable",
         "offers": {
           "@type": "Offer",
@@ -3963,10 +3963,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -3980,19 +3980,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF OCR",
-            "item": "https://doctrim.pages.dev/pdf-ocr"
+            "item": "https://doctrim.com/pdf-ocr"
           }
         ]
       }
@@ -4016,7 +4016,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/pdf-reader",
+        "url": "https://doctrim.com/pdf-reader",
         "description": "Read and view your PDF in the browser",
         "offers": {
           "@type": "Offer",
@@ -4027,10 +4027,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4044,19 +4044,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF Reader",
-            "item": "https://doctrim.pages.dev/pdf-reader"
+            "item": "https://doctrim.com/pdf-reader"
           }
         ]
       }
@@ -4080,7 +4080,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/pdf-to-excel",
+        "url": "https://doctrim.com/pdf-to-excel",
         "description": "Extract tables from PDFs into Excel spreadsheets",
         "offers": {
           "@type": "Offer",
@@ -4091,10 +4091,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4108,19 +4108,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF to Excel",
-            "item": "https://doctrim.pages.dev/pdf-to-excel"
+            "item": "https://doctrim.com/pdf-to-excel"
           }
         ]
       }
@@ -4144,7 +4144,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/pdf-to-jpg",
+        "url": "https://doctrim.com/pdf-to-jpg",
         "description": "Convert each PDF page into a JPG image",
         "offers": {
           "@type": "Offer",
@@ -4155,10 +4155,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4172,19 +4172,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF to JPG",
-            "item": "https://doctrim.pages.dev/pdf-to-jpg"
+            "item": "https://doctrim.com/pdf-to-jpg"
           }
         ]
       }
@@ -4208,7 +4208,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/pdf-to-png",
+        "url": "https://doctrim.com/pdf-to-png",
         "description": "Convert each PDF page into a PNG image",
         "offers": {
           "@type": "Offer",
@@ -4219,10 +4219,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4236,19 +4236,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF to PNG",
-            "item": "https://doctrim.pages.dev/pdf-to-png"
+            "item": "https://doctrim.com/pdf-to-png"
           }
         ]
       }
@@ -4272,7 +4272,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/pdf-to-ppt",
+        "url": "https://doctrim.com/pdf-to-ppt",
         "description": "Turn PDF pages into PowerPoint slides",
         "offers": {
           "@type": "Offer",
@@ -4283,10 +4283,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4300,19 +4300,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF to PPT",
-            "item": "https://doctrim.pages.dev/pdf-to-ppt"
+            "item": "https://doctrim.com/pdf-to-ppt"
           }
         ]
       }
@@ -4336,7 +4336,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/pdf-to-word",
+        "url": "https://doctrim.com/pdf-to-word",
         "description": "Convert PDFs to editable Word documents",
         "offers": {
           "@type": "Offer",
@@ -4347,10 +4347,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4364,19 +4364,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PDF to Word",
-            "item": "https://doctrim.pages.dev/pdf-to-word"
+            "item": "https://doctrim.com/pdf-to-word"
           }
         ]
       }
@@ -4397,11 +4397,11 @@ export default {
         "@type": "WebPage",
         "name": "All PDF Tools — 27 free PDF tools | DocTrim",
         "description": "Every DocTrim tool in one place: 27 free tools to convert, compress, organize, edit and protect PDFs. No sign-up, no watermarks, no subscription.",
-        "url": "https://doctrim.pages.dev/pdf-tools",
+        "url": "https://doctrim.com/pdf-tools",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         }
       },
       {
@@ -4412,13 +4412,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF Tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           }
         ]
       }
@@ -4442,7 +4442,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/png-to-pdf",
+        "url": "https://doctrim.com/png-to-pdf",
         "description": "Convert PNG images to a PDF document",
         "offers": {
           "@type": "Offer",
@@ -4453,10 +4453,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4470,19 +4470,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PNG to PDF",
-            "item": "https://doctrim.pages.dev/png-to-pdf"
+            "item": "https://doctrim.com/png-to-pdf"
           }
         ]
       }
@@ -4506,7 +4506,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/ppt-to-pdf",
+        "url": "https://doctrim.com/ppt-to-pdf",
         "description": "Convert PowerPoint presentations to PDF",
         "offers": {
           "@type": "Offer",
@@ -4517,10 +4517,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4534,19 +4534,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "PPT to PDF",
-            "item": "https://doctrim.pages.dev/ppt-to-pdf"
+            "item": "https://doctrim.com/ppt-to-pdf"
           }
         ]
       }
@@ -4567,11 +4567,11 @@ export default {
         "@type": "WebPage",
         "name": "Privacy Policy — DocTrim",
         "description": "How DocTrim handles your files and data: browser-side processing, short-lived server jobs, first-party analytics without cookies, and the cookies used by advertising.",
-        "url": "https://doctrim.pages.dev/privacy",
+        "url": "https://doctrim.com/privacy",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         }
       },
       {
@@ -4582,13 +4582,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Privacy Policy",
-            "item": "https://doctrim.pages.dev/privacy"
+            "item": "https://doctrim.com/privacy"
           }
         ]
       }
@@ -4612,7 +4612,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/protect-pdf",
+        "url": "https://doctrim.com/protect-pdf",
         "description": "Add a password and encrypt your PDF",
         "offers": {
           "@type": "Offer",
@@ -4623,10 +4623,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4640,19 +4640,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Protect PDF",
-            "item": "https://doctrim.pages.dev/protect-pdf"
+            "item": "https://doctrim.com/protect-pdf"
           }
         ]
       }
@@ -4676,7 +4676,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/rotate-pdf",
+        "url": "https://doctrim.com/rotate-pdf",
         "description": "Rotate PDF pages 90°, 180° or 270°",
         "offers": {
           "@type": "Offer",
@@ -4687,10 +4687,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4704,19 +4704,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Rotate PDF",
-            "item": "https://doctrim.pages.dev/rotate-pdf"
+            "item": "https://doctrim.com/rotate-pdf"
           }
         ]
       }
@@ -4740,7 +4740,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/sign-pdf",
+        "url": "https://doctrim.com/sign-pdf",
         "description": "Create an electronic signature and sign your documents",
         "offers": {
           "@type": "Offer",
@@ -4751,10 +4751,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4768,19 +4768,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Sign PDF",
-            "item": "https://doctrim.pages.dev/sign-pdf"
+            "item": "https://doctrim.com/sign-pdf"
           }
         ]
       }
@@ -4804,7 +4804,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/split-pdf",
+        "url": "https://doctrim.com/split-pdf",
         "description": "Extract pages or split a PDF into separate files",
         "offers": {
           "@type": "Offer",
@@ -4815,10 +4815,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4832,19 +4832,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Split PDF",
-            "item": "https://doctrim.pages.dev/split-pdf"
+            "item": "https://doctrim.com/split-pdf"
           }
         ]
       }
@@ -4865,11 +4865,11 @@ export default {
         "@type": "WebPage",
         "name": "Terms of Service — DocTrim",
         "description": "The terms that apply when you use DocTrim: what the service is, your rights over your files, acceptable use, fair-use limits, and the limits of our liability.",
-        "url": "https://doctrim.pages.dev/terms",
+        "url": "https://doctrim.com/terms",
         "isPartOf": {
           "@type": "WebSite",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/"
+          "url": "https://doctrim.com/"
         }
       },
       {
@@ -4880,13 +4880,13 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Terms of Service",
-            "item": "https://doctrim.pages.dev/terms"
+            "item": "https://doctrim.com/terms"
           }
         ]
       }
@@ -4910,7 +4910,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/unlock-pdf",
+        "url": "https://doctrim.com/unlock-pdf",
         "description": "Remove a password from a PDF",
         "offers": {
           "@type": "Offer",
@@ -4921,10 +4921,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -4938,19 +4938,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Unlock PDF",
-            "item": "https://doctrim.pages.dev/unlock-pdf"
+            "item": "https://doctrim.com/unlock-pdf"
           }
         ]
       }
@@ -4974,7 +4974,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/watermark-pdf",
+        "url": "https://doctrim.com/watermark-pdf",
         "description": "Stamp text over your PDF pages",
         "offers": {
           "@type": "Offer",
@@ -4985,10 +4985,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -5002,19 +5002,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Watermark PDF",
-            "item": "https://doctrim.pages.dev/watermark-pdf"
+            "item": "https://doctrim.com/watermark-pdf"
           }
         ]
       }
@@ -5038,7 +5038,7 @@ export default {
         "applicationSubCategory": "PDF tool",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
-        "url": "https://doctrim.pages.dev/word-to-pdf",
+        "url": "https://doctrim.com/word-to-pdf",
         "description": "Convert Word documents to PDF",
         "offers": {
           "@type": "Offer",
@@ -5049,10 +5049,10 @@ export default {
         "publisher": {
           "@type": "Organization",
           "name": "DocTrim",
-          "url": "https://doctrim.pages.dev/",
+          "url": "https://doctrim.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://doctrim.pages.dev/og/logo.png",
+            "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
           }
@@ -5066,19 +5066,19 @@ export default {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://doctrim.pages.dev/"
+            "item": "https://doctrim.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "All PDF tools",
-            "item": "https://doctrim.pages.dev/pdf-tools"
+            "item": "https://doctrim.com/pdf-tools"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Word to PDF",
-            "item": "https://doctrim.pages.dev/word-to-pdf"
+            "item": "https://doctrim.com/word-to-pdf"
           }
         ]
       }

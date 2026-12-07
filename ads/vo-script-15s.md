@@ -31,7 +31,7 @@ push the following lines and the edit will feel rushed.
 - **03** — the 48.2 MB file card drops into the dashed zone.
 - **04** — progress bar finishes, `1.8 MB` slams in green at 8.6s (chime), note appears.
 - **05** — 27-tool grid flashes, the four promises tick on one by one.
-- **06** — end card: logo, wordmark, `doctrim.pages.dev`, hold to 15.0s.
+- **06** — end card: logo, wordmark, `doctrim.com`, hold to 15.0s.
 
 ## Delivery notes
 

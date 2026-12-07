@@ -1,672 +1,672 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://doctrim.pages.dev/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/" />
+    <loc>https://doctrim.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/pdf-tools</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-tools" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-tools" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-tools" />
+    <loc>https://doctrim.com/pdf-tools</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-tools" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-tools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-tools" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/blog</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog" />
+    <loc>https://doctrim.com/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/about</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/about" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/about" />
+    <loc>https://doctrim.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/about" />
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/help</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/help" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/help" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/help" />
+    <loc>https://doctrim.com/help</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/help" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/help" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/help" />
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/privacy" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/privacy" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/privacy" />
+    <loc>https://doctrim.com/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/privacy" />
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/terms</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/terms" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/terms" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/terms" />
+    <loc>https://doctrim.com/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/terms" />
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/pdf-to-word</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-word" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-word" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-word" />
+    <loc>https://doctrim.com/pdf-to-word</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-word" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-word" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-word" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/merge-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/merge-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/merge-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/merge-pdf" />
+    <loc>https://doctrim.com/merge-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/merge-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/merge-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/merge-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/jpg-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/jpg-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/jpg-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/jpg-to-pdf" />
+    <loc>https://doctrim.com/jpg-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/jpg-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/jpg-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/jpg-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/sign-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/sign-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/sign-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/sign-pdf" />
+    <loc>https://doctrim.com/sign-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/sign-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/sign-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/sign-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/edit-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/edit-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/edit-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/edit-pdf" />
+    <loc>https://doctrim.com/edit-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/edit-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/edit-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/edit-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/compress-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/compress-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/compress-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/compress-pdf" />
+    <loc>https://doctrim.com/compress-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/compress-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/compress-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/compress-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/pdf-to-jpg</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-jpg" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-jpg" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-jpg" />
+    <loc>https://doctrim.com/pdf-to-jpg</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-jpg" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-jpg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-jpg" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/pdf-to-png</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-png" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-png" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-png" />
+    <loc>https://doctrim.com/pdf-to-png</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-png" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-png" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-png" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/pdf-to-excel</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-excel" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-excel" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-excel" />
+    <loc>https://doctrim.com/pdf-to-excel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-excel" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-excel" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-excel" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/pdf-to-ppt</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-ppt" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-ppt" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-ppt" />
+    <loc>https://doctrim.com/pdf-to-ppt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-ppt" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-ppt" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-ppt" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/pdf-ocr</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-ocr" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-ocr" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-ocr" />
+    <loc>https://doctrim.com/pdf-ocr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-ocr" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-ocr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-ocr" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/word-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/word-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/word-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/word-to-pdf" />
+    <loc>https://doctrim.com/word-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/word-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/word-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/word-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/excel-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/excel-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/excel-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/excel-to-pdf" />
+    <loc>https://doctrim.com/excel-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/excel-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/excel-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/excel-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ppt-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/ppt-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/ppt-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/ppt-to-pdf" />
+    <loc>https://doctrim.com/ppt-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/ppt-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/ppt-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/ppt-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/png-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/png-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/png-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/png-to-pdf" />
+    <loc>https://doctrim.com/png-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/png-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/png-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/png-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/split-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/split-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/split-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/split-pdf" />
+    <loc>https://doctrim.com/split-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/split-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/split-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/split-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/rotate-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/rotate-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/rotate-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/rotate-pdf" />
+    <loc>https://doctrim.com/rotate-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/rotate-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/rotate-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/rotate-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/organize-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/organize-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/organize-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/organize-pdf" />
+    <loc>https://doctrim.com/organize-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/organize-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/organize-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/organize-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/delete-pdf-pages</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/delete-pdf-pages" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/delete-pdf-pages" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/delete-pdf-pages" />
+    <loc>https://doctrim.com/delete-pdf-pages</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/delete-pdf-pages" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/delete-pdf-pages" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/delete-pdf-pages" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/extract-pdf-pages</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/extract-pdf-pages" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/extract-pdf-pages" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/extract-pdf-pages" />
+    <loc>https://doctrim.com/extract-pdf-pages</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/extract-pdf-pages" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/extract-pdf-pages" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/extract-pdf-pages" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/watermark-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/watermark-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/watermark-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/watermark-pdf" />
+    <loc>https://doctrim.com/watermark-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/watermark-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/watermark-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/watermark-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/number-pages</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/number-pages" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/number-pages" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/number-pages" />
+    <loc>https://doctrim.com/number-pages</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/number-pages" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/number-pages" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/number-pages" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/crop-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/crop-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/crop-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/crop-pdf" />
+    <loc>https://doctrim.com/crop-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/crop-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/crop-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/crop-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/pdf-reader</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-reader" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-reader" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-reader" />
+    <loc>https://doctrim.com/pdf-reader</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-reader" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-reader" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-reader" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/protect-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/protect-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/protect-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/protect-pdf" />
+    <loc>https://doctrim.com/protect-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/protect-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/protect-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/protect-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/unlock-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/unlock-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/unlock-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/unlock-pdf" />
+    <loc>https://doctrim.com/unlock-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/unlock-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/unlock-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/unlock-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/flatten-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/flatten-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/flatten-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/flatten-pdf" />
+    <loc>https://doctrim.com/flatten-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/flatten-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/flatten-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/flatten-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/blog/edit-text-in-a-pdf</loc>
+    <loc>https://doctrim.com/blog/edit-text-in-a-pdf</loc>
     <lastmod>2026-11-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/edit-text-in-a-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/edit-text-in-a-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/edit-text-in-a-pdf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/edit-text-in-a-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/edit-text-in-a-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/edit-text-in-a-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/blog/black-boxes-are-not-redaction</loc>
+    <loc>https://doctrim.com/blog/black-boxes-are-not-redaction</loc>
     <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/black-boxes-are-not-redaction" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/black-boxes-are-not-redaction" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/black-boxes-are-not-redaction" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/black-boxes-are-not-redaction" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/black-boxes-are-not-redaction" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/black-boxes-are-not-redaction" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/blog/why-your-pdf-is-40mb</loc>
+    <loc>https://doctrim.com/blog/why-your-pdf-is-40mb</loc>
     <lastmod>2026-11-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/why-your-pdf-is-40mb" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/why-your-pdf-is-40mb" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/why-your-pdf-is-40mb" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/why-your-pdf-is-40mb" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/why-your-pdf-is-40mb" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/why-your-pdf-is-40mb" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/blog/merging-pdfs-what-gets-lost</loc>
+    <loc>https://doctrim.com/blog/merging-pdfs-what-gets-lost</loc>
     <lastmod>2026-11-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/merging-pdfs-what-gets-lost" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/merging-pdfs-what-gets-lost" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/merging-pdfs-what-gets-lost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/merging-pdfs-what-gets-lost" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/merging-pdfs-what-gets-lost" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/merging-pdfs-what-gets-lost" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/blog/jpg-to-pdf-dpi-and-page-size</loc>
+    <loc>https://doctrim.com/blog/jpg-to-pdf-dpi-and-page-size</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/jpg-to-pdf-dpi-and-page-size" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/jpg-to-pdf-dpi-and-page-size" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/jpg-to-pdf-dpi-and-page-size" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/jpg-to-pdf-dpi-and-page-size" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/jpg-to-pdf-dpi-and-page-size" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/jpg-to-pdf-dpi-and-page-size" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/blog/what-makes-an-e-signature-valid</loc>
+    <loc>https://doctrim.com/blog/what-makes-an-e-signature-valid</loc>
     <lastmod>2026-10-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/what-makes-an-e-signature-valid" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/what-makes-an-e-signature-valid" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/what-makes-an-e-signature-valid" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/what-makes-an-e-signature-valid" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/what-makes-an-e-signature-valid" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/what-makes-an-e-signature-valid" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/blog/a4-vs-letter-page-size</loc>
+    <loc>https://doctrim.com/blog/a4-vs-letter-page-size</loc>
     <lastmod>2026-10-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/a4-vs-letter-page-size" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/a4-vs-letter-page-size" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/a4-vs-letter-page-size" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/a4-vs-letter-page-size" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/a4-vs-letter-page-size" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/a4-vs-letter-page-size" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/" />
+    <loc>https://doctrim.com/ar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/pdf-tools</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-tools" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-tools" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-tools" />
+    <loc>https://doctrim.com/ar/pdf-tools</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-tools" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-tools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-tools" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/blog</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog" />
+    <loc>https://doctrim.com/ar/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/about</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/about" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/about" />
+    <loc>https://doctrim.com/ar/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/about" />
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/terms</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/terms" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/terms" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/terms" />
+    <loc>https://doctrim.com/ar/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/terms" />
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/help</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/help" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/help" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/help" />
+    <loc>https://doctrim.com/ar/help</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/help" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/help" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/help" />
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/privacy" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/privacy" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/privacy" />
+    <loc>https://doctrim.com/ar/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/privacy" />
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/pdf-to-word</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-word" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-word" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-word" />
+    <loc>https://doctrim.com/ar/pdf-to-word</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-word" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-word" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-word" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/merge-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/merge-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/merge-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/merge-pdf" />
+    <loc>https://doctrim.com/ar/merge-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/merge-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/merge-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/merge-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/jpg-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/jpg-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/jpg-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/jpg-to-pdf" />
+    <loc>https://doctrim.com/ar/jpg-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/jpg-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/jpg-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/jpg-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/sign-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/sign-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/sign-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/sign-pdf" />
+    <loc>https://doctrim.com/ar/sign-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/sign-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/sign-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/sign-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/edit-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/edit-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/edit-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/edit-pdf" />
+    <loc>https://doctrim.com/ar/edit-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/edit-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/edit-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/edit-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/compress-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/compress-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/compress-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/compress-pdf" />
+    <loc>https://doctrim.com/ar/compress-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/compress-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/compress-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/compress-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/pdf-to-jpg</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-jpg" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-jpg" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-jpg" />
+    <loc>https://doctrim.com/ar/pdf-to-jpg</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-jpg" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-jpg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-jpg" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/pdf-to-png</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-png" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-png" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-png" />
+    <loc>https://doctrim.com/ar/pdf-to-png</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-png" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-png" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-png" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/pdf-to-excel</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-excel" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-excel" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-excel" />
+    <loc>https://doctrim.com/ar/pdf-to-excel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-excel" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-excel" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-excel" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/pdf-to-ppt</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-to-ppt" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-to-ppt" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-to-ppt" />
+    <loc>https://doctrim.com/ar/pdf-to-ppt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-to-ppt" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-to-ppt" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-to-ppt" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/pdf-ocr</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-ocr" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-ocr" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-ocr" />
+    <loc>https://doctrim.com/ar/pdf-ocr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-ocr" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-ocr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-ocr" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/word-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/word-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/word-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/word-to-pdf" />
+    <loc>https://doctrim.com/ar/word-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/word-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/word-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/word-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/excel-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/excel-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/excel-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/excel-to-pdf" />
+    <loc>https://doctrim.com/ar/excel-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/excel-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/excel-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/excel-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/ppt-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/ppt-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/ppt-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/ppt-to-pdf" />
+    <loc>https://doctrim.com/ar/ppt-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/ppt-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/ppt-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/ppt-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/png-to-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/png-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/png-to-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/png-to-pdf" />
+    <loc>https://doctrim.com/ar/png-to-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/png-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/png-to-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/png-to-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/split-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/split-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/split-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/split-pdf" />
+    <loc>https://doctrim.com/ar/split-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/split-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/split-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/split-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/rotate-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/rotate-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/rotate-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/rotate-pdf" />
+    <loc>https://doctrim.com/ar/rotate-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/rotate-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/rotate-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/rotate-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/organize-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/organize-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/organize-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/organize-pdf" />
+    <loc>https://doctrim.com/ar/organize-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/organize-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/organize-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/organize-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/delete-pdf-pages</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/delete-pdf-pages" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/delete-pdf-pages" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/delete-pdf-pages" />
+    <loc>https://doctrim.com/ar/delete-pdf-pages</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/delete-pdf-pages" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/delete-pdf-pages" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/delete-pdf-pages" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/extract-pdf-pages</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/extract-pdf-pages" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/extract-pdf-pages" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/extract-pdf-pages" />
+    <loc>https://doctrim.com/ar/extract-pdf-pages</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/extract-pdf-pages" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/extract-pdf-pages" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/extract-pdf-pages" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/watermark-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/watermark-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/watermark-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/watermark-pdf" />
+    <loc>https://doctrim.com/ar/watermark-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/watermark-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/watermark-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/watermark-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/number-pages</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/number-pages" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/number-pages" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/number-pages" />
+    <loc>https://doctrim.com/ar/number-pages</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/number-pages" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/number-pages" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/number-pages" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/crop-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/crop-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/crop-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/crop-pdf" />
+    <loc>https://doctrim.com/ar/crop-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/crop-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/crop-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/crop-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/pdf-reader</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/pdf-reader" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/pdf-reader" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/pdf-reader" />
+    <loc>https://doctrim.com/ar/pdf-reader</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/pdf-reader" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/pdf-reader" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/pdf-reader" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/protect-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/protect-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/protect-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/protect-pdf" />
+    <loc>https://doctrim.com/ar/protect-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/protect-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/protect-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/protect-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/unlock-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/unlock-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/unlock-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/unlock-pdf" />
+    <loc>https://doctrim.com/ar/unlock-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/unlock-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/unlock-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/unlock-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/flatten-pdf</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/flatten-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/flatten-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/flatten-pdf" />
+    <loc>https://doctrim.com/ar/flatten-pdf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/flatten-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/flatten-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/flatten-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/blog/edit-text-in-a-pdf</loc>
+    <loc>https://doctrim.com/ar/blog/edit-text-in-a-pdf</loc>
     <lastmod>2026-11-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/edit-text-in-a-pdf" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/edit-text-in-a-pdf" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/edit-text-in-a-pdf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/edit-text-in-a-pdf" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/edit-text-in-a-pdf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/edit-text-in-a-pdf" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/blog/black-boxes-are-not-redaction</loc>
+    <loc>https://doctrim.com/ar/blog/black-boxes-are-not-redaction</loc>
     <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/black-boxes-are-not-redaction" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/black-boxes-are-not-redaction" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/black-boxes-are-not-redaction" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/black-boxes-are-not-redaction" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/black-boxes-are-not-redaction" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/black-boxes-are-not-redaction" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/blog/why-your-pdf-is-40mb</loc>
+    <loc>https://doctrim.com/ar/blog/why-your-pdf-is-40mb</loc>
     <lastmod>2026-11-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/why-your-pdf-is-40mb" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/why-your-pdf-is-40mb" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/why-your-pdf-is-40mb" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/why-your-pdf-is-40mb" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/why-your-pdf-is-40mb" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/why-your-pdf-is-40mb" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/blog/merging-pdfs-what-gets-lost</loc>
+    <loc>https://doctrim.com/ar/blog/merging-pdfs-what-gets-lost</loc>
     <lastmod>2026-11-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/merging-pdfs-what-gets-lost" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/merging-pdfs-what-gets-lost" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/merging-pdfs-what-gets-lost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/merging-pdfs-what-gets-lost" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/merging-pdfs-what-gets-lost" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/merging-pdfs-what-gets-lost" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/blog/jpg-to-pdf-dpi-and-page-size</loc>
+    <loc>https://doctrim.com/ar/blog/jpg-to-pdf-dpi-and-page-size</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/jpg-to-pdf-dpi-and-page-size" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/jpg-to-pdf-dpi-and-page-size" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/jpg-to-pdf-dpi-and-page-size" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/jpg-to-pdf-dpi-and-page-size" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/jpg-to-pdf-dpi-and-page-size" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/jpg-to-pdf-dpi-and-page-size" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/blog/what-makes-an-e-signature-valid</loc>
+    <loc>https://doctrim.com/ar/blog/what-makes-an-e-signature-valid</loc>
     <lastmod>2026-10-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/what-makes-an-e-signature-valid" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/what-makes-an-e-signature-valid" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/what-makes-an-e-signature-valid" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/what-makes-an-e-signature-valid" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/what-makes-an-e-signature-valid" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/what-makes-an-e-signature-valid" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://doctrim.pages.dev/ar/blog/a4-vs-letter-page-size</loc>
+    <loc>https://doctrim.com/ar/blog/a4-vs-letter-page-size</loc>
     <lastmod>2026-10-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.pages.dev/blog/a4-vs-letter-page-size" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.pages.dev/ar/blog/a4-vs-letter-page-size" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.pages.dev/blog/a4-vs-letter-page-size" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://doctrim.com/blog/a4-vs-letter-page-size" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://doctrim.com/ar/blog/a4-vs-letter-page-size" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doctrim.com/blog/a4-vs-letter-page-size" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
