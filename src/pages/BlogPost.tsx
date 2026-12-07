@@ -21,6 +21,8 @@ import { getTool } from '../lib/tools'
 import { usePageMeta } from '../lib/usePageMeta'
 import { SITE_URL, useCanonical, useJsonLd } from '../lib/seo'
 import { useI18n } from '../i18n'
+import AdSlot from '../components/AdSlot'
+import { SLOT_ARTICLE } from '../lib/ads'
 
 export default function BlogPost() {
   const { slug } = useParams()
@@ -211,6 +213,7 @@ function PostView({ post }: { post: Post }) {
 
       {/* Body */}
       <section className="container-x py-10 lg:py-14">
+        <AdSlot slot={SLOT_ARTICLE} className="mb-8" />
         <div className="grid gap-12 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-16">
           {/* TOC */}
           {toc.length > 1 && (

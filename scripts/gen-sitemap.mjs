@@ -10,7 +10,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const SITE = 'https://doctrim.pages.dev'
+const SITE = (process.env.SITE_URL || 'https://doctrim.pages.dev').replace(/\/$/, '')
 
 const read = (rel) => readFile(path.join(root, rel), 'utf8')
 

@@ -1,6 +1,9 @@
 import { useEffect } from 'react'
 
-export const SITE_URL = 'https://doctrim.pages.dev'
+const FALLBACK = 'https://doctrim.pages.dev'
+/** Set VITE_SITE_URL (or SITE_URL for the node scripts) when the site moves to a real domain. */
+export const SITE_URL =
+  ((import.meta.env.VITE_SITE_URL as string | undefined) || FALLBACK).replace(/\/$/, '')
 
 /** Points the canonical URL at this page for as long as it is mounted. */
 export function useCanonical(path: string) {

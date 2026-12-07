@@ -19,6 +19,8 @@ import * as E from '../lib/pdf/engine'
 import { saveBlob } from '../lib/download'
 import { track } from '../lib/analytics'
 import { useI18n } from '../i18n'
+import AdSlot from '../components/AdSlot'
+import { SLOT_TOOL } from '../lib/ads'
 
 type Result =
   | { kind: 'pdf'; bytes: Uint8Array; filename: string; before?: number; after?: number }
@@ -637,6 +639,7 @@ function Runner({ tool }: { tool: Tool }) {
               )}
             </motion.div>
           )}
+          <AdSlot slot={SLOT_TOOL} className="mt-10" />
         </div>
       </div>
     </div>

@@ -5,6 +5,7 @@ import Header from './components/Header'
 import Footer from './components/Footer'
 import PageTransition from './components/motion/PageTransition'
 import { pageview } from './lib/analytics'
+import { installAds } from './lib/ads'
 import { LocaleFrame, LocaleProvider, splitLocale, useAutoLocale } from './i18n'
 import Home from './pages/Home'
 import AllTools from './pages/AllTools'
@@ -33,6 +34,11 @@ export default function App() {
   useEffect(() => {
     pageview(location.pathname)
   }, [location.pathname])
+
+  // AdSense is opt-in: with no VITE_ADSENSE_CLIENT the library is never fetched.
+  useEffect(() => {
+    installAds()
+  }, [])
 
   return (
     <LocaleProvider locale={locale}>
