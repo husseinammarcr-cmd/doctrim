@@ -1,0 +1,50 @@
+{
+  "duration": 15.0,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "overrun_s": 0.0,
+  "lines": [
+    {
+      "i": 1,
+      "cue": 0.2,
+      "dur": 1.547,
+      "ends": 1.747,
+      "text": "Three problems, every time."
+    },
+    {
+      "i": 2,
+      "cue": 3.62,
+      "dur": 0.469,
+      "ends": 4.089,
+      "text": "DocTrim."
+    },
+    {
+      "i": 3,
+      "cue": 5.45,
+      "dur": 1.076,
+      "ends": 6.526,
+      "text": "Forty-eight megabytes in."
+    },
+    {
+      "i": 4,
+      "cue": 7.7,
+      "dur": 1.404,
+      "ends": 9.104,
+      "text": "Under two out, in your browser."
+    },
+    {
+      "i": 5,
+      "cue": 10.3,
+      "dur": 1.898,
+      "ends": 12.198,
+      "text": "Twenty-seven tools. No sign-up."
+    },
+    {
+      "i": 6,
+      "cue": 12.95,
+      "dur": 1.723,
+      "ends": 14.673,
+      "text": "Free PDF tools that just work."
+    }
+  ]
+}

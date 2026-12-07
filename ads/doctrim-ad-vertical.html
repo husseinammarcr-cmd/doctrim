@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>DocTrim — 44s ad (vertical)</title>
+<style>
+  :root{
+    --brand:#0055FF; --brand-hover:#0046D6; --brand-light:#E5EEFF; --brand-lighter:#F2F6FF;
+    --ink:#1A1A1A; --ink-soft:#3A3A3A; --ink-muted:#6B6B6B; --line:#E8E8EC; --surface:#F4F5F7;
+    --red:#FF5400; --orange:#FF8E00; --yellow:#FFD200; --cyan:#00C0FF; --green:#00D267;
+    --lime:#81E650; --purple:#8B48FE; --magenta:#CA41FC; --pink:#FF46FB;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{width:1080px; height:1920px; overflow:hidden; background:#fff;}
+  body{font-family:'Inter',system-ui,sans-serif; -webkit-font-smoothing:antialiased; color:var(--ink);}
+  #stage{position:relative; width:1080px; height:1920px; overflow:hidden; background:#fff;}
+  .sec{position:absolute; inset:0; display:none;}
+  .sec.on{display:block;}
+  .abs{position:absolute;}
+  .sub{font-size:34px; line-height:1.4; letter-spacing:-.01em; color:var(--ink-muted); font-weight:450;}
+  .card{position:absolute; background:#fff; border:1px solid var(--line); border-radius:30px;
+        box-shadow:0 18px 60px rgba(16,24,40,.10), 0 2px 6px rgba(16,24,40,.05);}
+  .mono{font-variant-numeric:tabular-nums; font-feature-settings:"tnum";}
+  #grid-bg{position:absolute; inset:-40px; opacity:.7;
+    background-image:linear-gradient(to right, rgba(26,26,26,.05) 1px, transparent 1px),
+                     linear-gradient(to bottom, rgba(26,26,26,.05) 1px, transparent 1px);
+    background-size:72px 72px;}
+  .pcard{padding:38px 42px;}
+  .pcard .fname{font-size:36px; font-weight:600; letter-spacing:-.02em;}
+  .pcard .fmeta{font-size:26px; color:var(--ink-muted); margin-top:10px;}
+  .pill{display:inline-block; border-radius:999px; padding:10px 22px; font-size:24px; font-weight:700;}
+  .strike{position:absolute; left:-18px; right:-18px; height:6px; background:var(--red); border-radius:3px;
+          transform-origin:left center; box-shadow:0 1px 0 rgba(255,84,0,.25);}
+  .field{margin-top:24px; height:82px; border:1px solid var(--line); border-radius:16px; background:var(--surface);
+         display:flex; align-items:center; padding:0 24px; font-size:26px; color:var(--ink-muted);}
+  .cursor{width:3px; height:34px; background:var(--brand); margin-left:2px;}
+  .wm{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none;}
+  .wm span{font-size:38px; font-weight:800; letter-spacing:.26em; color:rgba(26,26,26,.16);
+           transform:rotate(-16deg); border:5px solid rgba(26,26,26,.13); padding:14px 20px; border-radius:12px;}
+  .dash{border:4px dashed #C9CEDA; border-radius:36px; background:#fff;}
+  .check{width:44px; height:44px; border-radius:50%; background:var(--brand); position:relative; flex:0 0 auto;}
+  .check svg{position:absolute; inset:0; margin:auto;}
+  .rowline{display:flex; align-items:center; gap:22px;}
+  .tile{position:absolute; border-radius:24px; background:#fff; border:1px solid var(--line);
+        box-shadow:0 4px 16px rgba(16,24,40,.06);}
+  .cap{position:absolute; left:64px; right:64px; text-align:center; font-size:32px; font-weight:500;
+       letter-spacing:-.01em; color:var(--ink-muted);}
+  .logogrid{display:grid; grid-template-columns:repeat(3,1fr); gap:10px;}
+  .logogrid i{display:block; border-radius:9px;}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- ============ S1: the problem ============ -->
+  <section class="sec" id="s1">
+    <div id="grid-bg"></div>
+    <div class="abs" style="left:0; right:0; top:150px; text-align:center;">
+      <div id="s1-kicker" style="font-size:24px; letter-spacing:.18em; text-transform:uppercase; font-weight:700; color:var(--red);">The usual way</div>
+      <div id="s1-h" style="font-size:74px; font-weight:800; letter-spacing:-.04em; line-height:1.02; margin-top:16px;">Three problems.<br/>Every time.</div>
+    </div>
+
+    <div class="card pcard" id="c1" style="left:64px; top:500px; width:952px; height:290px;">
+      <div class="fname">Quarterly-Report-2026.pdf</div>
+      <div class="fmeta">128 pages · scanned</div>
+      <div style="margin-top:30px;"><span class="pill" style="background:#FFEDE6; color:var(--red);">48.2 MB — too large to send</span></div>
+      <div class="strike" id="st1" style="top:206px;"></div>
+    </div>
+
+    <div class="card pcard" id="c2" style="left:64px; top:830px; width:952px; height:290px;">
+      <div class="fname">Create an account to continue</div>
+      <div class="field">you@company.com<div class="cursor" id="cur"></div></div>
+      <div class="fmeta" style="margin-top:18px;">…then confirm your email</div>
+      <div class="strike" id="st2" style="top:206px;"></div>
+    </div>
+
+    <div class="card pcard" id="c3" style="left:64px; top:1160px; width:952px; height:290px;">
+      <div class="fname">your-file.pdf</div>
+      <div class="fmeta">1.8 MB — “free” version</div>
+      <div class="wm"><span>WATERMARK</span></div>
+      <div class="strike" id="st3" style="top:206px;"></div>
+    </div>
+
+    <div class="cap" id="s1-cap" style="bottom:150px;">Too big. Too many steps.<br/>Branded with someone else’s logo.</div>
+  </section>
+
+  <!-- ============ S2: logo reveal ============ -->
+  <section class="sec" id="s2">
+    <div class="abs" style="left:0; right:0; top:760px; text-align:center;">
+      <div id="s2-logo" style="width:156px; height:156px; margin:0 auto;"></div>
+      <div id="s2-word" style="font-size:88px; font-weight:800; letter-spacing:-.045em; margin-top:44px; opacity:0;">DocTrim</div>
+      <div id="s2-tag" class="sub" style="margin-top:14px; opacity:0;">We make PDF easy.</div>
+    </div>
+  </section>
+
+  <!-- ============ S3: compress ============ -->
+  <section class="sec" id="s3">
+    <div class="abs" style="left:0; right:0; top:170px; text-align:center;">
+      <div class="sub" id="s3-kicker" style="font-size:26px; letter-spacing:.16em; text-transform:uppercase; font-weight:700; color:var(--brand);">Compress PDF</div>
+      <div id="s3-h" style="font-size:76px; font-weight:800; letter-spacing:-.04em; line-height:1.04; margin-top:14px;">Drop it.<br/>Watch it shrink.</div>
+    </div>
+
+    <div class="dash abs" id="dz" style="left:64px; top:470px; width:952px; height:600px;"></div>
+    <div class="abs" id="dz-hint" style="left:64px; top:470px; width:952px; height:600px; display:flex; flex-direction:column;
+         align-items:center; justify-content:center; gap:20px; pointer-events:none;">
+      <svg width="84" height="84" viewBox="0 0 24 24" fill="none"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5" stroke="#B4BBCC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" stroke="#B4BBCC" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <div style="font-size:36px; font-weight:600; letter-spacing:-.02em; color:#9AA2B1;">Drop a PDF here</div>
+      <div style="font-size:26px; color:#B4BBCC;">or click to browse · up to 200 MB</div>
+    </div>
+
+    <div class="card" id="chip" style="left:104px; top:530px; width:872px; height:170px; border-radius:24px; display:flex; align-items:center; padding:0 30px; gap:24px;">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7l-5-5Z" stroke="#0055FF" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 2v5h5" stroke="#0055FF" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      <div style="flex:1; min-width:0;">
+        <div style="font-size:34px; font-weight:600; letter-spacing:-.02em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Annual-Report-2026.pdf</div>
+        <div class="mono" id="chip-size" style="font-size:28px; color:var(--ink-muted); margin-top:6px;">48.2 MB</div>
+      </div>
+      <div id="chip-state" style="font-size:26px; font-weight:600; color:var(--brand);">Compressing…</div>
+    </div>
+
+    <div class="abs" id="barwrap" style="left:104px; top:740px; width:872px; height:12px; background:#EEF0F4; border-radius:99px; overflow:hidden;">
+      <div id="bar" style="height:100%; width:0; background:var(--brand); border-radius:99px;"></div>
+    </div>
+
+    <div class="abs" id="res" style="left:0; right:0; top:900px; text-align:center; opacity:0;">
+      <div class="rowline" style="justify-content:center; align-items:baseline; gap:0;">
+        <div style="position:relative; display:inline-block;">
+          <div class="mono" style="font-size:62px; font-weight:700; letter-spacing:-.04em; color:#B4BBCC;">48.2 MB</div>
+          <div id="res-strike" style="position:absolute; left:-8px; right:-8px; top:52%; height:5px; background:var(--red); border-radius:3px; transform-origin:left center;"></div>
+        </div>
+        <div style="font-size:44px; font-weight:700; color:#C9CEDA; margin:0 16px;">→</div>
+        <div class="mono" style="font-size:112px; font-weight:800; letter-spacing:-.05em; color:var(--green); line-height:1;">1.8 MB</div>
+      </div>
+      <div class="sub" id="res-note" style="margin-top:26px; padding:0 90px;">96% smaller — and the file<br/>never left your browser.</div>
+    </div>
+  </section>
+
+  <!-- ============ S4: tools ============ -->
+  <section class="sec" id="s4">
+    <div class="abs" style="left:64px; right:64px; top:150px; text-align:center;">
+      <div id="s4-h" style="font-size:70px; font-weight:800; letter-spacing:-.04em; line-height:1.06;">More than<br/>compressing.</div>
+    </div>
+
+    <div class="tile" id="t1" style="left:64px; top:430px; width:460px; height:460px;">
+      <div style="position:absolute; left:0; right:0; top:44px; text-align:center; font-size:34px; font-weight:700; letter-spacing:-.02em;">Merge</div>
+      <svg width="460" height="300" viewBox="0 0 390 250" style="position:absolute; top:120px; left:0;">
+        <g id="mg-a"><rect x="104" y="40" width="96" height="130" rx="10" fill="#fff" stroke="#C9CEDA" stroke-width="3"/>
+          <line x1="122" y1="70" x2="182" y2="70" stroke="#DDE1EA" stroke-width="5" stroke-linecap="round"/>
+          <line x1="122" y1="90" x2="170" y2="90" stroke="#DDE1EA" stroke-width="5" stroke-linecap="round"/></g>
+        <g id="mg-b"><rect x="190" y="40" width="96" height="130" rx="10" fill="#fff" stroke="#C9CEDA" stroke-width="3"/>
+          <line x1="208" y1="70" x2="268" y2="70" stroke="#DDE1EA" stroke-width="5" stroke-linecap="round"/>
+          <line x1="208" y1="90" x2="256" y2="90" stroke="#DDE1EA" stroke-width="5" stroke-linecap="round"/></g>
+        <line id="mg-seam" x1="195" y1="34" x2="195" y2="176" stroke="#0055FF" stroke-width="4" stroke-linecap="round" opacity="0"/>
+      </svg>
+    </div>
+
+    <div class="tile" id="t2" style="left:556px; top:430px; width:460px; height:460px;">
+      <div style="position:absolute; left:0; right:0; top:44px; text-align:center; font-size:34px; font-weight:700; letter-spacing:-.02em;">Split</div>
+      <svg width="460" height="300" viewBox="0 0 390 250" style="position:absolute; top:120px; left:0;">
+        <g id="sp-top"><rect x="147" y="30" width="96" height="86" rx="10" fill="#fff" stroke="#C9CEDA" stroke-width="3"/></g>
+        <g id="sp-bot"><rect x="147" y="124" width="96" height="86" rx="10" fill="#fff" stroke="#C9CEDA" stroke-width="3"/></g>
+        <line id="sp-cut" x1="120" y1="120" x2="270" y2="120" stroke="#0055FF" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10" opacity="0"/>
+      </svg>
+    </div>
+
+    <div class="tile" id="t3" style="left:64px; top:930px; width:460px; height:460px;">
+      <div style="position:absolute; left:0; right:0; top:44px; text-align:center; font-size:34px; font-weight:700; letter-spacing:-.02em;">Sign</div>
+      <svg width="460" height="300" viewBox="0 0 390 250" style="position:absolute; top:120px; left:0;">
+        <rect x="96" y="34" width="198" height="146" rx="12" fill="#fff" stroke="#C9CEDA" stroke-width="3"/>
+        <path id="sig" d="M126 140 c14 -34 26 -44 34 -28 c8 16 -22 44 -6 46 c18 2 30 -50 44 -50 c12 0 -6 44 12 44 c16 0 26 -34 40 -34 c12 0 6 22 18 22"
+              fill="none" stroke="#0055FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="tile" id="t4" style="left:556px; top:930px; width:460px; height:460px;">
+      <div style="position:absolute; left:0; right:0; top:44px; text-align:center; font-size:34px; font-weight:700; letter-spacing:-.02em;">Scan to text</div>
+      <svg width="460" height="300" viewBox="0 0 390 250" style="position:absolute; top:120px; left:0;">
+        <rect x="96" y="34" width="198" height="146" rx="12" fill="#fff" stroke="#C9CEDA" stroke-width="3"/>
+        <g id="ocr-lines" stroke="#9AA2B1" stroke-width="7" stroke-linecap="round">
+          <line x1="118" y1="66" x2="272" y2="66"/><line x1="118" y1="92" x2="248" y2="92"/>
+          <line x1="118" y1="118" x2="272" y2="118"/><line x1="118" y1="144" x2="226" y2="144"/>
+        </g>
+        <rect id="ocr-scan" x="96" y="34" width="198" height="8" fill="#0055FF" opacity="0"/>
+      </svg>
+    </div>
+
+    <div class="cap" id="s4-cap" style="bottom:140px; opacity:0;">Merge, split, sign, scan —<br/>the boring jobs, done in seconds.</div>
+  </section>
+
+  <!-- ============ S5: 27 tools ============ -->
+  <section class="sec" id="s5">
+    <div class="abs" style="left:0; right:0; top:140px; text-align:center;">
+      <div id="s5-h" style="font-size:82px; font-weight:800; letter-spacing:-.045em; line-height:1.03;">27 tools.<br/>One clean page.</div>
+    </div>
+    <div class="abs" id="tg" style="left:138px; top:420px; width:804px; height:968px;"></div>
+    <div class="abs" id="s5-list" style="left:150px; top:1470px; display:flex; flex-direction:column; gap:24px;">
+      <div class="rowline" data-k="0"><div class="check"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div style="font-size:32px; font-weight:500; letter-spacing:-.01em;">No account</div></div>
+      <div class="rowline" data-k="1"><div class="check"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div style="font-size:32px; font-weight:500; letter-spacing:-.01em;">No email</div></div>
+      <div class="rowline" data-k="2"><div class="check"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div style="font-size:32px; font-weight:500; letter-spacing:-.01em;">No watermark</div></div>
+      <div class="rowline" data-k="3"><div class="check"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div style="font-size:32px; font-weight:500; letter-spacing:-.01em;">Files deleted when done</div></div>
+    </div>
+  </section>
+
+  <!-- ============ S6: end card ============ -->
+  <section class="sec" id="s6">
+    <div class="abs" id="s6-glow" style="left:50%; top:44%; width:1400px; height:1400px; transform:translate(-50%,-50%); border-radius:50%;
+         background:radial-gradient(circle, rgba(0,85,255,.13) 0%, rgba(0,85,255,0) 62%);"></div>
+    <div class="abs" style="left:0; right:0; top:700px; text-align:center;">
+      <div id="s6-logo" style="width:140px; height:140px; margin:0 auto;"></div>
+      <div id="s6-word" style="font-size:104px; font-weight:800; letter-spacing:-.045em; margin-top:34px;">DocTrim</div>
+      <div id="s6-tag" class="sub" style="font-size:38px; margin-top:14px;">We make PDF easy.</div>
+      <div id="s6-pill" style="display:inline-block; margin-top:56px; background:var(--brand); color:#fff; font-size:36px; font-weight:700;
+           letter-spacing:-.01em; padding:26px 48px; border-radius:99px; box-shadow:0 16px 40px rgba(0,85,255,.28);">doctrim.pages.dev</div>
+      <div id="s6-foot" class="sub" style="font-size:26px; margin-top:30px;">Free PDF tools · no sign-up<br/>works in your browser</div>
+    </div>
+  </section>
+
+</div>
+<script>
+/* =========================================================================
+   DocTrim ad — deterministic timeline. Every visual state is a pure function
+   of t, so the frame capture is exact (no rAF, no CSS animation).
+   ========================================================================= */
+const $ = (id) => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const ease = {
+  lin: (t) => t,
+  out: (t) => 1 - Math.pow(1 - t, 3),
+  inOut: (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2),
+  back: (t) => { const c1 = 1.4, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); },
+};
+// progress of t inside [a,b] with easing
+const kf = (t, a, b, e = ease.inOut) => e(cl((t - a) / (b - a)));
+// opacity in/out window with fades
+const win = (t, a, b, fin = 0.4, fout = 0.4) =>
+  Math.min(cl((t - a) / fin), cl((b - t) / fout));
+
+const T = 44;                       // total duration, seconds
+const SC = { s1: [0, 6.2], s2: [6.2, 8.9], s3: [8.9, 17.2], s4: [17.2, 26.8], s5: [26.8, 35.4], s6: [35.4, 44] };
+
+/* ---------- build the two logo blocks from the real brand mark ---------- */
+const COLORS = ['#FF5400','#FF8E00','#FFD200','#00C0FF','#00D267','#81E650','#8B48FE','#CA41FC','#FF46FB'];
+function buildLogo(id, gap, radius) {
+  const el = $(id);
+  el.style.display = 'grid';
+  el.style.gridTemplateColumns = 'repeat(3,1fr)';
+  el.style.gridTemplateRows = 'repeat(3,1fr)';
+  el.style.gap = gap + 'px';
+  el.innerHTML = '';
+  COLORS.forEach((c, i) => {
+    const s = document.createElement('i');
+    s.style.background = c;
+    s.style.borderRadius = radius + 'px';
+    s.dataset.i = i;
+    s.style.transformOrigin = '50% 50%';
+    el.appendChild(s);
+  });
+}
+buildLogo('s2-logo', 8, 9);
+buildLogo('s6-logo', 7, 8);
+
+/* ---------- S5: 27 tool tiles ---------- */
+(function buildTiles() {
+  const host = $('tg');
+  const cols = 5, rows = 6, size = 148, gap = 16;
+  const names = ['Compress','Merge','Split','Rotate','Preview','PDF→Word','PDF→JPG','JPG→PDF','Sign','Watermark',
+                 'Protect','Unlock','Numbers','Crop','Extract','Reorder','Page count','Flatten','OCR','Redact',
+                 'Compare','N-up','Booklet','Repair','Metadata','Resize','HTML→PDF'];
+  for (let i = 0; i < 27; i++) {
+    const r = Math.floor(i / cols), c = i % cols;
+    const d = document.createElement('div');
+    d.className = 'tile';
+    d.style.width = size + 'px'; d.style.height = size + 'px';
+    d.style.left = (c * (size + gap)) + 'px';
+    d.style.top = (r * (size + gap)) + 'px';
+    d.style.display = 'flex'; d.style.alignItems = 'center'; d.style.justifyContent = 'center';
+    d.dataset.k = i;
+    d.dataset.name = names[i];
+    d.innerHTML = `<svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+      <path d="M14 2.5H7a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7.5l-5-5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M14 2.5v5h5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M9 12.5h6M9 16h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
+    host.appendChild(d);
+  }
+})();
+
+/* ---------- capture helpers ---------- */
+// Visibility is decided once per frame by setTime(); with a lead-in, the
+// incoming scene is already drawing while the outgoing one finishes, so a cut
+// never leaves the canvas blank.
+const LEAD = 0.22;
+function showSec() {}
+function setOp(el, v) { el.style.opacity = v.toFixed(4); }
+/** dx/dy are deltas on top of the element's CSS position — never absolute. */
+function place(el, dx, dy, s, rot, op) {
+  el.style.transform = `translate3d(${dx.toFixed(2)}px,${dy.toFixed(2)}px,0) scale(${s.toFixed(4)}) rotate(${rot.toFixed(3)}deg)`;
+  el.style.opacity = op.toFixed(4);
+}
+
+/* ---------- S1 ---------- */
+const s1Cards = [['c1', 0.00], ['c2', 0.42], ['c3', 0.84]];
+function scene1(t) {
+  showSec('s1');
+  $('s1-kicker').style.opacity = kf(t, -0.25, 0.15, ease.out).toFixed(3);
+  $('s1-h').style.transform = `translateY(${lerp(24, 0, kf(t, -0.20, 0.30, ease.out)).toFixed(2)}px)`;
+  $('s1-h').style.opacity = kf(t, -0.20, 0.30, ease.out).toFixed(3);
+  // grid drifts
+  $('grid-bg').style.transform = `translateY(${lerp(0, -26, cl(t / 6.2)).toFixed(2)}px)`;
+
+  s1Cards.forEach(([id, delay]) => {
+    const el = $(id);
+    const p = kf(t, 0.25 + delay, 1.10 + delay, ease.back);
+    const out = kf(t, 5.75, 6.20, ease.inOut);
+    place(el, 0, lerp(90, 0, p) - out * 60, lerp(0.94, 1, p), lerp(-3.5, 0, p), cl(p, 0, 1) * (1 - out));
+  });
+
+  [['st1', 2.35], ['st2', 2.55], ['st3', 2.75]].forEach(([id, a]) => {
+    const p = kf(t, a, a + 0.42, ease.out);
+    const el = $(id);
+    el.style.transform = `rotate(-1.6deg) scaleX(${p.toFixed(3)})`;
+    el.style.opacity = p > 0.02 ? 0.95 : 0;
+  });
+  // cursor blink inside the email field
+  $('cur').style.opacity = (Math.floor(t * 2.2) % 2 === 0) ? 0.9 : 0.05;
+
+  const sh = kf(t, 2.9, 3.3, ease.out) * (1 - kf(t, 3.9, 4.3, ease.out));
+  ['c1','c2','c3'].forEach((id) => {
+    const b = $(id);
+    b.style.boxShadow = `0 18px 60px rgba(16,24,40,${(0.10 + 0.06 * sh).toFixed(3)}), 0 2px 6px rgba(16,24,40,.05)`;
+  });
+
+  setOp($('s1-cap'), kf(t, 3.0, 3.6, ease.out) * (1 - kf(t, 5.70, 6.15)));
+}
+
+/* ---------- S2 ---------- */
+function scene2(t) {
+  showSec('s2');
+  const q = $('s2-logo').querySelectorAll('i');
+  q.forEach((el, i) => {
+    const d = i * 0.035;
+    const p = kf(t, -0.25 + d, 0.25 + d, ease.back);
+    el.style.transform = `scale(${cl(p, 0, 1.12).toFixed(3)})`;
+    el.style.opacity = cl(p * 2, 0, 1).toFixed(3);
+  });
+  const wp = kf(t, 0.20, 0.90, ease.out);
+  $('s2-word').style.opacity = wp.toFixed(3);
+  $('s2-word').style.transform = `translateY(${lerp(16, 0, wp).toFixed(2)}px)`;
+  const tp = kf(t, 0.55, 1.25, ease.out);
+  $('s2-tag').style.opacity = tp.toFixed(3);
+  // exit
+  const o = kf(t, 2.20, 2.70, ease.inOut);
+  $('s2').style.transform = `scale(${lerp(1, 1.06, o).toFixed(3)})`;
+  $('s2').style.opacity = (1 - o).toFixed(3);
+  $('s2').style.transformOrigin = '50% 50%';
+}
+
+/* ---------- S3 ---------- */
+function scene3(t) {
+  showSec('s3');
+  $('s3-kicker').style.opacity = kf(t, -0.25, 0.15, ease.out).toFixed(3);
+  const hp = kf(t, -0.18, 0.35, ease.out);
+  $('s3-h').style.opacity = hp.toFixed(3);
+  $('s3-h').style.transform = `translateY(${lerp(20, 0, hp).toFixed(2)}px)`;
+
+  // dropzone
+  const dp = kf(t, 0.30, 0.90, ease.out);
+  $('dz').style.opacity = dp.toFixed(3);
+  $('dz').style.transform = `scale(${lerp(0.96, 1, dp).toFixed(4)})`;
+  const active = kf(t, 2.30, 2.70, ease.out);
+  $('dz').style.borderColor = active > 0.5 ? '#0055FF' : '#C9CEDA';
+  $('dz').style.background = active > 0.5 ? '#F7FAFF' : '#fff';
+
+  // chip flies in and settles
+  const cp = kf(t, 1.20, 2.00, ease.back);
+  place($('chip'), 0, lerp(-130, 0, cp), lerp(0.94, 1, cp), lerp(3.5, 0, cp), cl(cp, 0, 1));
+  // the empty-state hint hands over to the file card
+  const hint = kf(t, 1.75, 2.30, ease.out);
+  $('dz-hint').style.opacity = (kf(t, 0.30, 0.80, ease.out) * (1 - hint)).toFixed(3);
+
+  // progress
+  const pr = kf(t, 2.75, 5.6, ease.inOut);
+  $('bar').style.width = (pr * 100).toFixed(2) + '%';
+  const size = lerp(48.2, 1.8, kf(t, 2.75, 5.6, ease.inOut));
+  $('chip-size').textContent = size.toFixed(1) + ' MB';
+  const done = t > 5.75;
+  $('chip-state').textContent = done ? 'Done' : 'Compressing…';
+  $('chip-state').style.color = done ? '#00B45A' : '#0055FF';
+
+  // result block
+  const rp = kf(t, 5.9, 6.6, ease.out);
+  setOp($('res'), rp);
+  $('res').style.transform = `translateY(${lerp(26, 0, rp).toFixed(2)}px)`;
+  $('res-strike').style.transform = `rotate(-1.2deg) scaleX(${kf(t, 6.55, 6.95, ease.out).toFixed(3)})`;
+  $('res-note').style.opacity = kf(t, 6.5, 7.2, ease.out).toFixed(3);
+
+  const o = kf(t, 7.9, 8.3, ease.inOut);
+  $('s3').style.opacity = (1 - o).toFixed(3);
+}
+
+/* ---------- S4 ---------- */
+function scene4(t) {
+  showSec('s4');
+  const hp = kf(t, -0.20, 0.40, ease.out);
+  $('s4-h').style.opacity = hp.toFixed(3);
+  $('s4-h').style.transform = `translateY(${lerp(24, 0, hp).toFixed(2)}px)`;
+
+  const tiles = ['t1','t2','t3','t4'];
+  const starts = [0.5, 2.7, 4.9, 6.9];
+
+  tiles.forEach((id, i) => {
+    const el = $(id);
+    const inP = kf(t, -0.05 + i * 0.08, 0.35 + i * 0.08, ease.back);
+    const spot = kf(t, starts[i], starts[i] + 0.5, ease.out) * (1 - kf(t, starts[i] + 1.7, starts[i] + 2.2, ease.out));
+    const exit = kf(t, 9.15, 9.60, ease.inOut);
+    const s = lerp(0.96, 1, inP) + spot * 0.055;
+    place(el, 0, 0, s, 0, cl(inP, 0, 1) * (1 - exit));
+    el.style.borderColor = spot > 0.35 ? 'rgba(0,85,255,.55)' : '#E8E8EC';
+    el.style.boxShadow = `0 ${(4 + 22 * spot).toFixed(1)}px ${(16 + 44 * spot).toFixed(1)}px rgba(16,24,40,${(0.06 + 0.10 * spot).toFixed(3)})`;
+    // text inside fades a touch brighter when spotlighted
+    el.style.opacity = (cl(inP * 1.35, 0, 1) * (1 - exit) * (0.96 + 0.04 * spot)).toFixed(3);
+  });
+
+  // merge: two pages converge + seam flash
+  const m = kf(t, 0.9, 1.5, ease.inOut);
+  $('mg-a').setAttribute('transform', `translate(${lerp(-34, 0, m).toFixed(2)},0)`);
+  $('mg-b').setAttribute('transform', `translate(${lerp(34, 0, m).toFixed(2)},0)`);
+  const seam = kf(t, 1.55, 1.75, ease.out) * (1 - kf(t, 2.0, 2.5, ease.inOut));
+  $('mg-seam').setAttribute('opacity', seam.toFixed(3));
+
+  // split: pages separate + dashed cut
+  const sp = kf(t, 3.0, 3.8, ease.inOut);
+  $('sp-top').setAttribute('transform', `translate(0,${lerp(0, -38, sp).toFixed(2)})`);
+  $('sp-bot').setAttribute('transform', `translate(0,${lerp(0, 38, sp).toFixed(2)})`);
+  const cut = kf(t, 2.85, 3.2, ease.out);
+  $('sp-cut').setAttribute('opacity', cut.toFixed(3));
+  $('sp-cut').style.transform = `scaleX(${cut.toFixed(3)})`;
+  $('sp-cut').style.transformOrigin = '195px 120px';
+
+  // sign: stroke draws
+  const sig = $('sig');
+  const L = 330;
+  sig.style.strokeDasharray = L;
+  sig.style.strokeDashoffset = (L * (1 - kf(t, 5.35, 7.0, ease.inOut))).toFixed(2);
+
+  // scan: lines resolve from grey to blue-ish + scan bar sweeps
+  const oc = kf(t, 7.1, 7.9, ease.inOut);
+  const lines = $('ocr-lines').children;
+  for (let i = 0; i < lines.length; i++) {
+    const p = cl((oc - i * 0.12) / 0.55);
+    lines[i].setAttribute('stroke', p > 0.5 ? '#1A1A1A' : '#9AA2B1');
+    lines[i].setAttribute('stroke-width', lerp(7, 6, p).toFixed(2));
+  }
+  const sw = kf(t, 7.2, 8.4, ease.inOut);
+  $('ocr-scan').setAttribute('y', (34 + sw * 138).toFixed(2));
+  $('ocr-scan').setAttribute('opacity', (0.85 * (1 - kf(t, 8.2, 8.5))).toFixed(3));
+
+  setOp($('s4-cap'), kf(t, 1.2, 1.8, ease.out) * (1 - kf(t, 9.2, 9.6)));
+}
+
+/* ---------- S5 ---------- */
+function scene5(t) {
+  showSec('s5');
+  const hp = kf(t, -0.20, 0.45, ease.out);
+  $('s5-h').style.opacity = hp.toFixed(3);
+  $('s5-h').style.transform = `translateY(${lerp(26, 0, hp).toFixed(2)}px)`;
+
+  const tiles = $('tg').children;
+  for (let i = 0; i < tiles.length; i++) {
+    const el = tiles[i];
+    const d = (i % 5) * 0.05 + Math.floor(i / 5) * 0.07;
+    const p = kf(t, 0.05 + d, 0.70 + d, ease.out);
+    const flash = kf(t, 0.05 + d, 0.45 + d, ease.out) * (1 - kf(t, 0.80 + d, 1.65 + d, ease.inOut));
+    el.style.opacity = p.toFixed(3);
+    el.style.transform = `translateY(${lerp(18, 0, p).toFixed(2)}px) scale(${lerp(0.94, 1, p).toFixed(3)})`;
+    el.style.background = flash > 0.02 ? `rgba(0,85,255,${(flash * 0.10).toFixed(3)})` : '#fff';
+    el.style.borderColor = flash > 0.25 ? 'rgba(0,85,255,.45)' : '#E8E8EC';
+    el.style.color = flash > 0.25 ? '#0055FF' : '#8A8F9B';
+  }
+
+  const rows = $('s5-list').children;
+  for (let i = 0; i < rows.length; i++) {
+    const a = 2.4 + i * 0.45;
+    const p = kf(t, a, a + 0.45, ease.out);
+    rows[i].style.opacity = p.toFixed(3);
+    rows[i].style.transform = `translateX(${lerp(-22, 0, p).toFixed(2)}px)`;
+    const chk = rows[i].querySelector('.check');
+    const s = kf(t, a, a + 0.35, ease.back);
+    chk.style.transform = `scale(${cl(s, 0, 1.15).toFixed(3)})`;
+    chk.style.opacity = cl(s * 2, 0, 1).toFixed(3);
+  }
+
+  const o = kf(t, 8.10, 8.60, ease.inOut);
+  $('s5').style.opacity = (1 - o).toFixed(3);
+}
+
+/* ---------- S6 ---------- */
+function scene6(t) {
+  showSec('s6');
+  const q = $('s6-logo').querySelectorAll('i');
+  q.forEach((el, i) => {
+    const d = (i % 3 + Math.floor(i / 3)) * 0.05;
+    const p = kf(t, -0.25 + d, 0.25 + d, ease.back);
+    el.style.transform = `scale(${cl(p, 0, 1.1).toFixed(3)})`;
+    el.style.opacity = cl(p * 2, 0, 1).toFixed(3);
+  });
+  const wp = kf(t, 0.15, 0.85, ease.out);
+  $('s6-word').style.opacity = wp.toFixed(3);
+  $('s6-word').style.transform = `translateY(${lerp(18, 0, wp).toFixed(2)}px)`;
+  const tp = kf(t, 0.45, 1.10, ease.out);
+  $('s6-tag').style.opacity = tp.toFixed(3);
+  const pp = kf(t, 1.15, 1.75, ease.back);
+  $('s6-pill').style.opacity = cl(pp, 0, 1).toFixed(3);
+  $('s6-pill').style.transform = `translateY(${lerp(22, 0, cl(pp, 0, 1)).toFixed(2)}px) scale(${lerp(0.94, 1, cl(pp, 0, 1)).toFixed(3)})`;
+  $('s6-foot').style.opacity = kf(t, 1.85, 2.45, ease.out).toFixed(3);
+  // slow breathing glow
+  const breath = 0.82 + 0.18 * Math.sin((t - 0.6) * 1.7);
+  $('s6-glow').style.opacity = (kf(t, -0.35, 0.25, ease.out) * breath).toFixed(3);
+  $('s6-glow').style.transform = `translate(-50%,-50%) scale(${lerp(0.92, 1.03, 0.5 + 0.5 * Math.sin((t - 0.6) * 1.2)).toFixed(4)})`;
+}
+
+/* ---------- master ---------- */
+const DRAW = { s1: scene1, s2: scene2, s3: scene3, s4: scene4, s5: scene5, s6: scene6 };
+function setTime(t) {
+  t = cl(t, 0, T);
+  const active = [];
+  for (const k of Object.keys(SC)) {
+    const [a, b] = SC[k];
+    const local = t - a;
+    if (local >= -LEAD && local <= b - a + 0.001) active.push(k);
+  }
+  for (const k of Object.keys(SC)) $(k).classList.toggle('on', active.indexOf(k) >= 0);
+  for (const k of active) {
+    const [a] = SC[k];
+    DRAW[k](t - a);
+  }
+  return t;
+}
+window.DT = { setTime, T };
+setTime(0);
+</script>
+</body>
+</html>

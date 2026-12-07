@@ -301,9 +301,11 @@ buildLogo('s6-logo', 7, 8);
 })();
 
 /* ---------- capture helpers ---------- */
-function showSec(name) {
-  for (const k of Object.keys(SC)) $(k).classList.toggle('on', k === name);
-}
+// Visibility is decided once per frame by setTime(); with a lead-in, the
+// incoming scene is already drawing while the outgoing one finishes, so a cut
+// never leaves the canvas blank.
+const LEAD = 0.22;
+function showSec() {}
 function setOp(el, v) { el.style.opacity = v.toFixed(4); }
 /** dx/dy are deltas on top of the element's CSS position — never absolute. */
 function place(el, dx, dy, s, rot, op) {
@@ -315,16 +317,16 @@ function place(el, dx, dy, s, rot, op) {
 const s1Cards = [['c1', 0.00], ['c2', 0.42], ['c3', 0.84]];
 function scene1(t) {
   showSec('s1');
-  $('s1-kicker').style.opacity = kf(t, 0.10, 0.55, ease.out).toFixed(3);
-  $('s1-h').style.transform = `translateY(${lerp(24, 0, kf(t, 0.16, 0.75, ease.out)).toFixed(2)}px)`;
-  $('s1-h').style.opacity = kf(t, 0.16, 0.7, ease.out).toFixed(3);
+  $('s1-kicker').style.opacity = kf(t, -0.25, 0.15, ease.out).toFixed(3);
+  $('s1-h').style.transform = `translateY(${lerp(24, 0, kf(t, -0.20, 0.30, ease.out)).toFixed(2)}px)`;
+  $('s1-h').style.opacity = kf(t, -0.20, 0.30, ease.out).toFixed(3);
   // grid drifts
   $('grid-bg').style.transform = `translateY(${lerp(0, -26, cl(t / 6.2)).toFixed(2)}px)`;
 
   s1Cards.forEach(([id, delay]) => {
     const el = $(id);
-    const p = kf(t, 0.45 + delay, 1.30 + delay, ease.back);
-    const out = kf(t, 5.35, 5.85, ease.inOut);
+    const p = kf(t, 0.25 + delay, 1.10 + delay, ease.back);
+    const out = kf(t, 5.75, 6.20, ease.inOut);
     place(el, 0, lerp(90, 0, p) - out * 60, lerp(0.94, 1, p), lerp(-3.5, 0, p), cl(p, 0, 1) * (1 - out));
   });
 
@@ -343,7 +345,7 @@ function scene1(t) {
     b.style.boxShadow = `0 18px 60px rgba(16,24,40,${(0.10 + 0.06 * sh).toFixed(3)}), 0 2px 6px rgba(16,24,40,.05)`;
   });
 
-  setOp($('s1-cap'), kf(t, 3.0, 3.6, ease.out) * (1 - kf(t, 5.3, 5.8)));
+  setOp($('s1-cap'), kf(t, 3.0, 3.6, ease.out) * (1 - kf(t, 5.70, 6.15)));
 }
 
 /* ---------- S2 ---------- */
@@ -352,17 +354,17 @@ function scene2(t) {
   const q = $('s2-logo').querySelectorAll('i');
   q.forEach((el, i) => {
     const d = i * 0.035;
-    const p = kf(t, 0.05 + d, 0.55 + d, ease.back);
+    const p = kf(t, -0.25 + d, 0.25 + d, ease.back);
     el.style.transform = `scale(${cl(p, 0, 1.12).toFixed(3)})`;
     el.style.opacity = cl(p * 2, 0, 1).toFixed(3);
   });
-  const wp = kf(t, 0.55, 1.25, ease.out);
+  const wp = kf(t, 0.20, 0.90, ease.out);
   $('s2-word').style.opacity = wp.toFixed(3);
   $('s2-word').style.transform = `translateY(${lerp(16, 0, wp).toFixed(2)}px)`;
-  const tp = kf(t, 0.9, 1.6, ease.out);
+  const tp = kf(t, 0.55, 1.25, ease.out);
   $('s2-tag').style.opacity = tp.toFixed(3);
   // exit
-  const o = kf(t, 2.1, 2.6, ease.inOut);
+  const o = kf(t, 2.20, 2.70, ease.inOut);
   $('s2').style.transform = `scale(${lerp(1, 1.06, o).toFixed(3)})`;
   $('s2').style.opacity = (1 - o).toFixed(3);
   $('s2').style.transformOrigin = '50% 50%';
@@ -371,25 +373,25 @@ function scene2(t) {
 /* ---------- S3 ---------- */
 function scene3(t) {
   showSec('s3');
-  $('s3-kicker').style.opacity = kf(t, 0.05, 0.5, ease.out).toFixed(3);
-  const hp = kf(t, 0.12, 0.7, ease.out);
+  $('s3-kicker').style.opacity = kf(t, -0.25, 0.15, ease.out).toFixed(3);
+  const hp = kf(t, -0.18, 0.35, ease.out);
   $('s3-h').style.opacity = hp.toFixed(3);
   $('s3-h').style.transform = `translateY(${lerp(20, 0, hp).toFixed(2)}px)`;
 
   // dropzone
-  const dp = kf(t, 0.35, 1.0, ease.out);
+  const dp = kf(t, 0.30, 0.90, ease.out);
   $('dz').style.opacity = dp.toFixed(3);
   $('dz').style.transform = `scale(${lerp(0.96, 1, dp).toFixed(4)})`;
-  const active = kf(t, 2.6, 3.0, ease.out);
+  const active = kf(t, 2.30, 2.70, ease.out);
   $('dz').style.borderColor = active > 0.5 ? '#0055FF' : '#C9CEDA';
   $('dz').style.background = active > 0.5 ? '#F7FAFF' : '#fff';
 
   // chip flies in and settles
-  const cp = kf(t, 1.35, 2.15, ease.back);
+  const cp = kf(t, 1.20, 2.00, ease.back);
   place($('chip'), 0, lerp(-130, 0, cp), lerp(0.94, 1, cp), lerp(3.5, 0, cp), cl(cp, 0, 1));
   // the empty-state hint hands over to the file card
-  const hint = kf(t, 1.9, 2.45, ease.out);
-  $('dz-hint').style.opacity = (kf(t, 0.6, 1.1, ease.out) * (1 - hint)).toFixed(3);
+  const hint = kf(t, 1.75, 2.30, ease.out);
+  $('dz-hint').style.opacity = (kf(t, 0.30, 0.80, ease.out) * (1 - hint)).toFixed(3);
 
   // progress
   const pr = kf(t, 2.75, 5.6, ease.inOut);
@@ -414,7 +416,7 @@ function scene3(t) {
 /* ---------- S4 ---------- */
 function scene4(t) {
   showSec('s4');
-  const hp = kf(t, 0.05, 0.65, ease.out);
+  const hp = kf(t, -0.20, 0.40, ease.out);
   $('s4-h').style.opacity = hp.toFixed(3);
   $('s4-h').style.transform = `translateY(${lerp(24, 0, hp).toFixed(2)}px)`;
 
@@ -423,9 +425,9 @@ function scene4(t) {
 
   tiles.forEach((id, i) => {
     const el = $(id);
-    const inP = kf(t, 0.10 + i * 0.10, 0.60 + i * 0.10, ease.back);
+    const inP = kf(t, -0.05 + i * 0.08, 0.35 + i * 0.08, ease.back);
     const spot = kf(t, starts[i], starts[i] + 0.5, ease.out) * (1 - kf(t, starts[i] + 1.7, starts[i] + 2.2, ease.out));
-    const exit = kf(t, 9.05, 9.45, ease.inOut);
+    const exit = kf(t, 9.15, 9.60, ease.inOut);
     const s = lerp(0.96, 1, inP) + spot * 0.055;
     place(el, 0, 0, s, 0, cl(inP, 0, 1) * (1 - exit));
     el.style.borderColor = spot > 0.35 ? 'rgba(0,85,255,.55)' : '#E8E8EC';
@@ -468,13 +470,13 @@ function scene4(t) {
   $('ocr-scan').setAttribute('y', (34 + sw * 138).toFixed(2));
   $('ocr-scan').setAttribute('opacity', (0.85 * (1 - kf(t, 8.2, 8.5))).toFixed(3));
 
-  setOp($('s4-cap'), kf(t, 1.2, 1.8, ease.out) * (1 - kf(t, 9.0, 9.4)));
+  setOp($('s4-cap'), kf(t, 1.2, 1.8, ease.out) * (1 - kf(t, 9.2, 9.6)));
 }
 
 /* ---------- S5 ---------- */
 function scene5(t) {
   showSec('s5');
-  const hp = kf(t, 0.05, 0.7, ease.out);
+  const hp = kf(t, -0.20, 0.45, ease.out);
   $('s5-h').style.opacity = hp.toFixed(3);
   $('s5-h').style.transform = `translateY(${lerp(26, 0, hp).toFixed(2)}px)`;
 
@@ -482,8 +484,8 @@ function scene5(t) {
   for (let i = 0; i < tiles.length; i++) {
     const el = tiles[i];
     const d = (i % 5) * 0.05 + Math.floor(i / 5) * 0.07;
-    const p = kf(t, 0.5 + d, 1.15 + d, ease.out);
-    const flash = kf(t, 0.5 + d, 0.9 + d, ease.out) * (1 - kf(t, 1.25 + d, 2.1 + d, ease.inOut));
+    const p = kf(t, 0.05 + d, 0.70 + d, ease.out);
+    const flash = kf(t, 0.05 + d, 0.45 + d, ease.out) * (1 - kf(t, 0.80 + d, 1.65 + d, ease.inOut));
     el.style.opacity = p.toFixed(3);
     el.style.transform = `translateY(${lerp(18, 0, p).toFixed(2)}px) scale(${lerp(0.94, 1, p).toFixed(3)})`;
     el.style.background = flash > 0.02 ? `rgba(0,85,255,${(flash * 0.10).toFixed(3)})` : '#fff';
@@ -503,7 +505,7 @@ function scene5(t) {
     chk.style.opacity = cl(s * 2, 0, 1).toFixed(3);
   }
 
-  const o = kf(t, 8.0, 8.5, ease.inOut);
+  const o = kf(t, 8.10, 8.60, ease.inOut);
   $('s5').style.opacity = (1 - o).toFixed(3);
 }
 
@@ -513,22 +515,22 @@ function scene6(t) {
   const q = $('s6-logo').querySelectorAll('i');
   q.forEach((el, i) => {
     const d = (i % 3 + Math.floor(i / 3)) * 0.05;
-    const p = kf(t, 0.10 + d, 0.6 + d, ease.back);
+    const p = kf(t, -0.25 + d, 0.25 + d, ease.back);
     el.style.transform = `scale(${cl(p, 0, 1.1).toFixed(3)})`;
     el.style.opacity = cl(p * 2, 0, 1).toFixed(3);
   });
-  const wp = kf(t, 0.55, 1.25, ease.out);
+  const wp = kf(t, 0.15, 0.85, ease.out);
   $('s6-word').style.opacity = wp.toFixed(3);
   $('s6-word').style.transform = `translateY(${lerp(18, 0, wp).toFixed(2)}px)`;
-  const tp = kf(t, 0.85, 1.5, ease.out);
+  const tp = kf(t, 0.45, 1.10, ease.out);
   $('s6-tag').style.opacity = tp.toFixed(3);
-  const pp = kf(t, 1.5, 2.1, ease.back);
+  const pp = kf(t, 1.15, 1.75, ease.back);
   $('s6-pill').style.opacity = cl(pp, 0, 1).toFixed(3);
   $('s6-pill').style.transform = `translateY(${lerp(22, 0, cl(pp, 0, 1)).toFixed(2)}px) scale(${lerp(0.94, 1, cl(pp, 0, 1)).toFixed(3)})`;
-  $('s6-foot').style.opacity = kf(t, 2.2, 2.8, ease.out).toFixed(3);
+  $('s6-foot').style.opacity = kf(t, 1.85, 2.45, ease.out).toFixed(3);
   // slow breathing glow
   const breath = 0.82 + 0.18 * Math.sin((t - 0.6) * 1.7);
-  $('s6-glow').style.opacity = (kf(t, 0, 0.8, ease.out) * breath).toFixed(3);
+  $('s6-glow').style.opacity = (kf(t, -0.35, 0.25, ease.out) * breath).toFixed(3);
   $('s6-glow').style.transform = `translate(-50%,-50%) scale(${lerp(0.92, 1.03, 0.5 + 0.5 * Math.sin((t - 0.6) * 1.2)).toFixed(4)})`;
 }
 
@@ -536,11 +538,16 @@ function scene6(t) {
 const DRAW = { s1: scene1, s2: scene2, s3: scene3, s4: scene4, s5: scene5, s6: scene6 };
 function setTime(t) {
   t = cl(t, 0, T);
+  const active = [];
   for (const k of Object.keys(SC)) {
     const [a, b] = SC[k];
     const local = t - a;
-    if (local >= -0.001 && local <= b - a + 0.001) DRAW[k](local);
-    else $(k).classList.remove('on');
+    if (local >= -LEAD && local <= b - a + 0.001) active.push(k);
+  }
+  for (const k of Object.keys(SC)) $(k).classList.toggle('on', active.indexOf(k) >= 0);
+  for (const k of active) {
+    const [a] = SC[k];
+    DRAW[k](t - a);
   }
   return t;
 }

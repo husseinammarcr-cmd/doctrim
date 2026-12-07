@@ -5,3 +5,14 @@ qa_frames/
 test_frames/
 *.wav
 vo/
+frames_v/
+frames_15/
+frames_15v/
+qa_b*/
+qa_v/
+qa_15/
+qa_sheet*.jpg
+still-compress.png
+15s/vo-stems/
+15s/mix_*.wav
+_tmp_line*.wav

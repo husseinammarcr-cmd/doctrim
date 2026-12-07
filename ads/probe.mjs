@@ -12,10 +12,12 @@ const times = (process.argv[2] || '4.5').split(',').map(Number)
 const expr = process.argv[3] || "document.body.innerText.length"
 const PORT = 9341
 const CHROME = '/root/.hermes/tools/chromium-1248/chrome-linux64/chrome'
-const PAGE = 'file://' + path.resolve('ads/doctrim-ad.html')
+const PAGE = 'file://' + path.resolve(process.argv[4] || 'ads/doctrim-ad.html')
+const VW = Number(process.argv[5] || 1920)
+const VH = Number(process.argv[6] || 1080)
 
 const chrome = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${PORT}`, '--no-sandbox',
-  '--disable-gpu', '--hide-scrollbars', '--window-size=1920,1080', 'about:blank'],
+  '--disable-gpu', '--hide-scrollbars', `--window-size=${VW},${VH}`, 'about:blank'],
   { stdio: ['ignore', 'ignore', 'pipe'] })
 chrome.stderr.on('data', () => {})
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -34,7 +36,7 @@ const send = (method, params = {}) => new Promise((res, rej) => {
 })
 await send('Page.enable')
 await send('Runtime.enable')
-await send('Emulation.setDeviceMetricsOverride', { width: 1920, height: 1080, deviceScaleFactor: 1, mobile: false })
+await send('Emulation.setDeviceMetricsOverride', { width: VW, height: VH, deviceScaleFactor: 1, mobile: false })
 await send('Page.navigate', { url: PAGE })
 await sleep(700)
 await send('Runtime.evaluate', { expression: 'document.fonts.ready', awaitPromise: true })
