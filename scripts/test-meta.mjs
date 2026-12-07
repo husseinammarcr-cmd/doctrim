@@ -5,7 +5,7 @@
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { render } from '../functions/_middleware.js'
+import { render, SITE } from '../functions/_middleware.js'
 import META from '../functions/_meta.js'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -35,8 +35,8 @@ for (const route of Object.keys(META)) {
   const ar = route === 'ar' || route.startsWith('ar/')
   check(`${tag} lang/dir`, html.includes(`<html lang="${ar ? 'ar' : 'en'}" dir="${ar ? 'rtl' : 'ltr'}">`))
   if (meta.alt) {
-    check(`${tag} hreflang en`, html.includes(`hreflang="en" href="https://doctrim.pages.dev${meta.alt.en}"`))
-    check(`${tag} hreflang ar`, html.includes(`hreflang="ar" href="https://doctrim.pages.dev${meta.alt.ar}"`))
+    check(`${tag} hreflang en`, html.includes(`hreflang="en" href="${SITE}${meta.alt.en}"`))
+    check(`${tag} hreflang ar`, html.includes(`hreflang="ar" href="${SITE}${meta.alt.ar}"`))
   }
   if (ar) check(`${tag} og:locale ar`, html.includes('og:locale" content="ar_AR"'))
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]

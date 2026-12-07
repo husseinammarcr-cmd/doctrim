@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 
-const FALLBACK = 'https://doctrim.pages.dev'
+const FALLBACK = 'https://doctrim.com'
 /** Set VITE_SITE_URL (or SITE_URL for the node scripts) when the site moves to a real domain. */
 export const SITE_URL =
   ((import.meta.env.VITE_SITE_URL as string | undefined) || FALLBACK).replace(/\/$/, '')

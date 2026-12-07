@@ -15,7 +15,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const SITE = (process.env.SITE_URL || 'https://doctrim.pages.dev').replace(/\/$/, '')
+const SITE = (process.env.SITE_URL || 'https://doctrim.com').replace(/\/$/, '')
 const read = (rel) => readFile(path.join(root, rel), 'utf8')
 
 const field = (line, key) => {

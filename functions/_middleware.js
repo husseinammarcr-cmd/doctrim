@@ -12,7 +12,9 @@
  */
 import META from './_meta.js'
 
-const SITE = 'https://doctrim.pages.dev'
+// Canonicals must point at the production host, not the *.pages.dev preview
+// host — otherwise every indexed URL is a duplicate of the preview alias.
+export const SITE = 'https://doctrim.com'
 
 const esc = (s = '') =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')

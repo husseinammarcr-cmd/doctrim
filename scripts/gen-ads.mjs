@@ -11,7 +11,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const SITE = (process.env.SITE_URL || 'https://doctrim.pages.dev').replace(/\/$/, '')
+const SITE = (process.env.SITE_URL || 'https://doctrim.com').replace(/\/$/, '')
 const raw = (process.env.ADSENSE_PUB || '').trim().replace(/^ca-/, '')
 const pub = /^pub-\d{10,}$/.test(raw) ? raw : ''
 
