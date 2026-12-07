@@ -156,6 +156,15 @@ const SECTIONS: LegalSection[] = [
             no ad is loaded, no advertising cookie is set.
           </li>
         </ul>
+        <p className="mt-3">
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new CustomEvent('dt:consent-open'))}
+            className="rounded-lg border border-line px-3 py-1.5 text-[14px] font-semibold text-ink hover:bg-surface"
+          >
+            Change your advertising consent
+          </button>
+        </p>
         <p>
           We do not place our own tracking cookies, and we do not use cookies to identify you as a
           person across other websites. The only things DocTrim stores in your browser are your

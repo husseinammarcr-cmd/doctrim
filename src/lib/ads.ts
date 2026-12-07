@@ -27,9 +27,11 @@ export const adsEnabled = () => /^ca-pub-\d{10,}$/.test(ADSENSE_CLIENT)
  *
  * Outside the consent region ads load straight away — that is how nearly every
  * publisher works, and the privacy policy says so. Inside the EEA, UK and
- * Switzerland nothing is requested until the visitor allows it.
+ * Switzerland nothing is requested until the visitor allows it. A refusal is
+ * honoured everywhere, not just in the region that asked.
  */
-export const adsAllowed = () => adsEnabled() && (!inConsentRegion() || consent() === 'granted')
+export const adsAllowed = () =>
+  adsEnabled() && consent() !== 'denied' && (!inConsentRegion() || consent() === 'granted')
 
 declare global {
   interface Window {

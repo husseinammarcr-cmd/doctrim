@@ -18,8 +18,11 @@ export default function ConsentBanner() {
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
-    if (!adsEnabled() || !inConsentRegion()) return
-    if (consent() === null) setOpen(true)
+    if (!adsEnabled()) return
+    const ask = () => setOpen(true)
+    if (inConsentRegion() && consent() === null) setOpen(true)
+    window.addEventListener('dt:consent-open', ask)
+    return () => window.removeEventListener('dt:consent-open', ask)
   }, [])
 
   if (!open) return null
