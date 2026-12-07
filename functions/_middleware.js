@@ -89,6 +89,28 @@ const NOT_FOUND_META = {
   type: 'website',
 }
 
+/**
+ * Prerendered body for a route, or null.
+ *
+ * scripts/prerender.py renders every sitemap route with headless Chrome and
+ * stores the DOM of #root as public/prerender/<slug>.html. Splicing it in means
+ * the first response carries the real text, headings and internal links instead
+ * of an empty div, which is what a crawler that skips JavaScript sees. React's
+ * createRoot() replaces the node on boot, so nothing is duplicated.
+ */
+async function prerenderedMarkup(context, url, path) {
+  const slug = (path || 'home').replace(/\//g, '__')
+  try {
+    const res = await context.env.ASSETS.fetch(new URL(`/prerender/${slug}.html`, url))
+    if (!res.ok) return null
+    const html = await res.text()
+    return html.includes('<main') ? html : null
+  } catch {
+    return null
+  }
+}
+
+
 const NOT_FOUND_META_AR = {
   title: 'الصفحة غير موجودة — DocTrim',
   description: 'هذه الصفحة غير موجودة. تصفّح أدوات PDF المجانية على DocTrim.',
@@ -130,7 +152,10 @@ export async function onRequest(context) {
   const meta = META[path]
   const isArPath = path === 'ar' || path.startsWith('ar/')
   const html = await res.text()
-  const body = render(html, meta || (isArPath ? NOT_FOUND_META_AR : NOT_FOUND_META), path, { notFound: !meta })
+  let body = render(html, meta || (isArPath ? NOT_FOUND_META_AR : NOT_FOUND_META), path, { notFound: !meta })
+
+  const markup = meta ? await prerenderedMarkup(context, url, path) : null
+  if (markup) body = body.replace('<div id="root"></div>', `<div id="root">${markup}</div>`)
 
   const headers = new Headers(res.headers)
   headers.delete('content-length')
