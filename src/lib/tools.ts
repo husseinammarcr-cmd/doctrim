@@ -29,7 +29,7 @@ export interface Tool {
 
 export const TOOLS: Tool[] = [
   // ---- Popular (homepage grid) ----
-  { slug: 'pdf-to-word', name: 'PDF to Word', desc: 'Convert PDFs to editable Word documents', category: 'popular', color: '#2B8FE3', icon: 'file-word', status: 'soon', accept: '.pdf', inputLabel: 'PDF' },
+  { slug: 'pdf-to-word', name: 'PDF to Word', desc: 'Convert PDFs to editable Word documents', category: 'popular', color: '#2B8FE3', icon: 'file-word', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
   { slug: 'merge-pdf', name: 'Merge PDF', desc: 'Combine multiple PDFs into one unified document', category: 'popular', color: '#8B48FE', icon: 'merge', status: 'ready', accept: '.pdf', multi: true, inputLabel: 'PDF' },
   { slug: 'jpg-to-pdf', name: 'JPG to PDF', desc: 'Transform JPG, PNG, BMP, GIF, and TIFF images to PDF', category: 'popular', color: '#FF8E00', icon: 'image', status: 'ready', accept: 'image/*', multi: true, inputLabel: 'Images' },
   { slug: 'sign-pdf', name: 'Sign PDF', desc: 'Create an electronic signature and sign your documents', category: 'popular', color: '#CA41FC', icon: 'pen', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
@@ -39,14 +39,14 @@ export const TOOLS: Tool[] = [
   // ---- Convert from PDF ----
   { slug: 'pdf-to-jpg', name: 'PDF to JPG', desc: 'Convert each PDF page into a JPG image', category: 'convert-from', color: '#FF8E00', icon: 'image', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
   { slug: 'pdf-to-png', name: 'PDF to PNG', desc: 'Convert each PDF page into a PNG image', category: 'convert-from', color: '#FF8E00', icon: 'image', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
-  { slug: 'pdf-to-excel', name: 'PDF to Excel', desc: 'Extract tables from PDFs into Excel spreadsheets', category: 'convert-from', color: '#00D267', icon: 'file-spreadsheet', status: 'soon', accept: '.pdf', inputLabel: 'PDF' },
-  { slug: 'pdf-to-ppt', name: 'PDF to PPT', desc: 'Turn PDF pages into PowerPoint slides', category: 'convert-from', color: '#FF8E00', icon: 'presentation', status: 'soon', accept: '.pdf', inputLabel: 'PDF' },
-  { slug: 'pdf-ocr', name: 'PDF OCR', desc: 'Make scanned PDFs searchable and selectable', category: 'convert-from', color: '#FF5400', icon: 'scan-text', status: 'soon', accept: '.pdf', inputLabel: 'PDF' },
+  { slug: 'pdf-to-excel', name: 'PDF to Excel', desc: 'Extract tables from PDFs into Excel spreadsheets', category: 'convert-from', color: '#00D267', icon: 'file-spreadsheet', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
+  { slug: 'pdf-to-ppt', name: 'PDF to PPT', desc: 'Turn PDF pages into PowerPoint slides', category: 'convert-from', color: '#FF8E00', icon: 'presentation', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
+  { slug: 'pdf-ocr', name: 'PDF OCR', desc: 'Make scanned PDFs searchable and selectable', category: 'convert-from', color: '#FF5400', icon: 'scan-text', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
 
   // ---- Convert to PDF ----
-  { slug: 'word-to-pdf', name: 'Word to PDF', desc: 'Convert Word documents to PDF', category: 'convert-to', color: '#2B8FE3', icon: 'file-word', status: 'soon', accept: '.doc,.docx', inputLabel: 'Word' },
-  { slug: 'excel-to-pdf', name: 'Excel to PDF', desc: 'Convert Excel spreadsheets to PDF', category: 'convert-to', color: '#00D267', icon: 'file-spreadsheet', status: 'soon', accept: '.xls,.xlsx', inputLabel: 'Excel' },
-  { slug: 'ppt-to-pdf', name: 'PPT to PDF', desc: 'Convert PowerPoint presentations to PDF', category: 'convert-to', color: '#FF8E00', icon: 'presentation', status: 'soon', accept: '.ppt,.pptx', inputLabel: 'PPT' },
+  { slug: 'word-to-pdf', name: 'Word to PDF', desc: 'Convert Word documents to PDF', category: 'convert-to', color: '#2B8FE3', icon: 'file-word', status: 'ready', accept: '.doc,.docx', inputLabel: 'Word' },
+  { slug: 'excel-to-pdf', name: 'Excel to PDF', desc: 'Convert Excel spreadsheets to PDF', category: 'convert-to', color: '#00D267', icon: 'file-spreadsheet', status: 'ready', accept: '.xls,.xlsx', inputLabel: 'Excel' },
+  { slug: 'ppt-to-pdf', name: 'PPT to PDF', desc: 'Convert PowerPoint presentations to PDF', category: 'convert-to', color: '#FF8E00', icon: 'presentation', status: 'ready', accept: '.ppt,.pptx', inputLabel: 'PPT' },
   { slug: 'png-to-pdf', name: 'PNG to PDF', desc: 'Convert PNG images to a PDF document', category: 'convert-to', color: '#FF8E00', icon: 'image', status: 'ready', accept: 'image/png', multi: true, inputLabel: 'PNG' },
 
   // ---- Organize ----
@@ -63,9 +63,9 @@ export const TOOLS: Tool[] = [
   { slug: 'pdf-reader', name: 'PDF Reader', desc: 'Read and view your PDF in the browser', category: 'edit', color: '#00D267', icon: 'book-open', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
 
   // ---- Protect ----
-  { slug: 'protect-pdf', name: 'Protect PDF', desc: 'Add a password and encrypt your PDF', category: 'protect', color: '#FF46FB', icon: 'lock', status: 'soon', accept: '.pdf', inputLabel: 'PDF' },
-  { slug: 'unlock-pdf', name: 'Unlock PDF', desc: 'Remove a password from a PDF', category: 'protect', color: '#FF46FB', icon: 'unlock', status: 'soon', accept: '.pdf', inputLabel: 'PDF' },
-  { slug: 'flatten-pdf', name: 'Flatten PDF', desc: 'Merge layers and annotations into one', category: 'protect', color: '#FF46FB', icon: 'layers', status: 'soon', accept: '.pdf', inputLabel: 'PDF' },
+  { slug: 'protect-pdf', name: 'Protect PDF', desc: 'Add a password and encrypt your PDF', category: 'protect', color: '#FF46FB', icon: 'lock', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
+  { slug: 'unlock-pdf', name: 'Unlock PDF', desc: 'Remove a password from a PDF', category: 'protect', color: '#FF46FB', icon: 'unlock', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
+  { slug: 'flatten-pdf', name: 'Flatten PDF', desc: 'Merge layers and annotations into one', category: 'protect', color: '#FF46FB', icon: 'layers', status: 'ready', accept: '.pdf', inputLabel: 'PDF' },
 ]
 
 export const POPULAR = TOOLS.filter((t) => t.category === 'popular')
@@ -73,10 +73,7 @@ export const POPULAR = TOOLS.filter((t) => t.category === 'popular')
 // Tools that run on the server API (enabled when VITE_API_URL is configured).
 const SERVER_SLUGS = ['pdf-to-word', 'pdf-to-excel', 'pdf-to-ppt', 'pdf-ocr', 'word-to-pdf', 'excel-to-pdf', 'ppt-to-pdf', 'protect-pdf', 'unlock-pdf', 'flatten-pdf']
 for (const t of TOOLS) {
-  if (SERVER_SLUGS.includes(t.slug)) {
-    t.server = true
-    t.status = 'ready'
-  }
+  if (SERVER_SLUGS.includes(t.slug)) t.server = true
 }
 
 export const DIRECTORY: { title: string; slugs: string[] }[] = [
