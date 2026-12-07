@@ -1,0 +1,134 @@
+{
+  "jpg-to-pdf": {
+    "intro": "This tool wraps images in a PDF container: every photo becomes a page, in the order you choose, at the page size you pick. Nothing is re-compressed, so a photo that left your camera at 4 MB arrives as a page containing that same JPEG, not a degraded copy.",
+    "how": [
+      "Drop JPG, PNG, BMP, GIF or TIFF images — as many as you need.",
+      "Set the page size and the margin in points, then reorder the rows so the pages come out in the right sequence.",
+      "Press create and download one PDF. Each image is fitted to the page without cropping it."
+    ],
+    "good": [
+      "Turning a set of phone photos into a single document for a form that only accepts PDF.",
+      "Building a photo portfolio page that opens anywhere without special software.",
+      "Bundling screenshots into one file you can email.",
+      "Packing scanned certificate photos into an official-looking document."
+    ],
+    "limits": "Each image is fitted to the page, so a portrait photo on an A4 sheet leaves white space at the sides — that is correct behaviour, not a bug. Resolution is whatever the image already had: a 600 px photo stays a 600 px photo and will look soft when printed at A4. Very large batches are limited by your device's memory, since the whole conversion runs in the browser.",
+    "faq": [
+      {
+        "q": "Does the conversion lower image quality?",
+        "a": "No, JPEGs are embedded as they are. The file gets larger than the image because a PDF adds page structure, but the pixels are untouched."
+      },
+      {
+        "q": "What page size should I pick?",
+        "a": "A4 for documents that will be printed or filed in Europe and most of the world, Letter for the US and Canada. Match the paper you will actually use."
+      },
+      {
+        "q": "Why is my PDF bigger than the images?",
+        "a": "Because each image is stored once but the file also carries page objects and fonts for any text. Ten 2 MB photos produce a file around 20 MB, which is normal."
+      },
+      {
+        "q": "Can I control the order of the pages?",
+        "a": "Yes. The rows are listed in the order they will appear; move them up or down before converting and the PDF follows that order."
+      }
+    ]
+  },
+  "png-to-pdf": {
+    "intro": "PNG to PDF turns screenshots, diagrams and logos into pages of one document. PNG is lossless, so it is the right format for anything with sharp edges — a chart, a UI screenshot, a scanned line drawing — and the PDF keeps those edges intact.",
+    "how": [
+      "Drop your PNG files.",
+      "Choose the page size and margin, and arrange the rows in the order you want.",
+      "Create the PDF and download it. Each PNG becomes one page, fitted inside the margins."
+    ],
+    "good": [
+      "Collecting interface screenshots into a single spec document.",
+      "Turning exported charts into a report appendix.",
+      "Sending a set of diagrams to someone who expects a PDF.",
+      "Filing visual evidence where the form accepts PDF only."
+    ],
+    "limits": "PNG files are much larger than JPEG for photographic content, so a PDF made of photos stored as PNG can be tens of megabytes — use JPG to PDF for photographs and PNG for graphics. Transparent backgrounds have no ink of their own; check a transparent logo against the page before you send it, because what looks invisible on screen can read as a white block on paper.",
+    "faq": [
+      {
+        "q": "PNG or JPG — which should I use?",
+        "a": "PNG for screenshots, charts, logos and anything with text or hard edges. JPG for photographs, where the smaller file matters more than perfect edges."
+      },
+      {
+        "q": "Are transparent areas preserved?",
+        "a": "The image data is embedded as it is, but a printed page has no transparency. Check how transparent regions look against white before relying on them."
+      },
+      {
+        "q": "Why is the PDF so large?",
+        "a": "Lossless PNG compression is generous with photographic detail. Convert photos through the JPG tool instead, or compress the resulting PDF afterwards."
+      },
+      {
+        "q": "Can I mix PNG and JPG in one PDF?",
+        "a": "Yes — use either image tool and add both formats; each image becomes its own page."
+      }
+    ]
+  },
+  "pdf-to-jpg": {
+    "intro": "This tool renders each PDF page into a JPG image at the resolution you choose: 72 DPI for screen previews, 144 for a good balance, 216 for detail you intend to crop or print. Text stops being text — that is the trade, and it is why the output is an image and not a smaller PDF.",
+    "how": [
+      "Drop the PDF and look at the thumbnail count.",
+      "Pick a resolution: Standard is screen-sized, Very high keeps small print legible.",
+      "Convert and download — one JPG per page, delivered together as a zip."
+    ],
+    "good": [
+      "Putting a PDF page into a slide deck or a chat where PDFs are awkward.",
+      "Making a preview image for a website or a listing.",
+      "Sending one page to someone whose phone struggles with PDF viewers.",
+      "Producing images for OCR or for a design tool that does not import PDF."
+    ],
+    "limits": "Rendering flattens everything: selectable text, links, form fields and vector sharpness all become pixels, and a 300-page document produces 300 images. Resolution and file size rise together — 216 DPI on an A4 page is roughly 1785 × 2526 pixels. If you need the document to stay a document, use Compress PDF instead of converting it to images.",
+    "faq": [
+      {
+        "q": "Which DPI should I choose?",
+        "a": "72 for screen reading and thumbnails, 144 when the image will be viewed at full size, 216 when it will be printed or cropped. Above that you are storing pixels nothing will display."
+      },
+      {
+        "q": "Can I get the text back from the JPG?",
+        "a": "Not by selecting it — it is pixels now. You would need OCR, and OCR on a clean 216 DPI render works far better than on a phone photo of a screen."
+      },
+      {
+        "q": "Why is one JPG per page instead of a single file?",
+        "a": "Because that is what an image is: one frame. Multi-page output arrives as a zip containing every page image."
+      },
+      {
+        "q": "Do my files get uploaded?",
+        "a": "No. Pages are rendered in your browser by the PDF engine already built into the site."
+      }
+    ]
+  },
+  "pdf-to-png": {
+    "intro": "PNG export renders PDF pages to lossless images. Compared with JPG the file is bigger, but flat colours stay flat, thin lines stay crisp and no compression artefacts appear around text — which is exactly what you want for screenshots of documents, diagrams and anything destined for a design tool.",
+    "how": [
+      "Add the PDF and choose a resolution.",
+      "Convert — every page is rendered separately, at the size that resolution implies.",
+      "Download the zip and pick the pages you need."
+    ],
+    "good": [
+      "Extracting a diagram or chart from a report without quality loss.",
+      "Feeding page images into a design file where JPG artefacts would show.",
+      "Producing clean images of text pages for a presentation.",
+      "Archiving pages as images that will be edited later."
+    ],
+    "limits": "Lossless means large: a text-heavy A4 page at 144 DPI can be several hundred kilobytes as PNG, and a 50-page document can reach tens of megabytes. PNG also has no concept of pages, so a multi-page document always comes out as separate files. Use JPG when size matters, PNG when fidelity does.",
+    "faq": [
+      {
+        "q": "Why are PNG files larger than JPG?",
+        "a": "PNG stores the exact pixels without discarding detail; JPG throws away information the eye is unlikely to miss. For flat graphics PNG compresses well; for photos it does not."
+      },
+      {
+        "q": "Will transparency be preserved?",
+        "a": "PDF pages have a background, usually white, so there is little transparency to preserve. A page rendered to PNG carries that background."
+      },
+      {
+        "q": "Can I convert a single page only?",
+        "a": "The tool renders every page; use the zip and keep the one you need, or extract that page first and convert the one-page file."
+      },
+      {
+        "q": "Does this work on scanned PDFs?",
+        "a": "Yes, and it is a reasonable way to pull a scan into an image editor — the output is a picture of a picture, so keep the original for anything official."
+      }
+    ]
+  }
+}

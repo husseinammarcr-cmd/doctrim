@@ -1,0 +1,134 @@
+{
+  "rotate-pdf": {
+    "intro": "Rotation changes the viewing direction stored in the file, so a page scanned sideways opens upright for everyone — not just for you. It writes a rotation value into each page's dictionary instead of re-rendering the page, so nothing is re-compressed and the file size barely moves.",
+    "how": [
+      "Load the PDF and pick a direction: quarter turn right, quarter turn left, or half turn.",
+      "Apply to all pages, or select the pages that were fed the wrong way in the scanner.",
+      "Save and reopen the file: the correction now travels with the document."
+    ],
+    "good": [
+      "A stack of pages scanned upside down.",
+      "A landscape table trapped in a portrait document.",
+      "A phone photo printed to PDF with the wrong orientation metadata.",
+      "Mixed pages where two are sideways and the rest are fine."
+    ],
+    "limits": "Rotation is not resizing. A page turned 90° still has the same paper size; viewers and printers honour that, but a page that was printed too small stays too small. And if the viewer ignores rotation values — rare but real in old software — the page will look unchanged there, which is the one case where re-rendering is genuinely needed.",
+    "faq": [
+      {
+        "q": "Does rotating lose quality?",
+        "a": "No. Only the rotation flag changes; the content stream and embedded images are untouched."
+      },
+      {
+        "q": "Will it stay rotated after I email it?",
+        "a": "Yes. The rotation is stored in the page itself, so modern viewers and printers apply it automatically."
+      },
+      {
+        "q": "Can I rotate only some pages?",
+        "a": "Yes. Select the pages that need it and apply the turn to the selection; the rest keep their current orientation."
+      },
+      {
+        "q": "Why does my scanned page look correct in one app and rotated in another?",
+        "a": "Because some scanners write rotation into metadata that not every app reads. Rewriting the page's rotation value removes that ambiguity."
+      }
+    ]
+  },
+  "organize-pdf": {
+    "intro": "Organize is the page-level editor: drag pages into a new order, throw out what does not belong, and save a document whose sequence is what you intend. The pages themselves are copied, never re-rendered, so this costs no quality at all.",
+    "how": [
+      "Load the PDF and wait for the thumbnails to fill in.",
+      "Drag pages into place, or use the arrow controls to move a page up or down.",
+      "Save and download a new file with the new order; the original on your disk is untouched."
+    ],
+    "good": [
+      "Putting a signed page back in front of the document.",
+      "Reversing a scan that came out back to front.",
+      "Moving an annex to the end where it belongs.",
+      "Assembling a short pack out of a long report before sending it."
+    ],
+    "limits": "Reordering breaks any navigation that assumed the old sequence — bookmarks, internal links and printed cross-references such as \"see page 14\" now point at the wrong place, because the text on the page cannot follow the page to its new position. It also breaks digital signatures, which cover the exact page order of the signed file.",
+    "faq": [
+      {
+        "q": "Does reordering change the file size?",
+        "a": "Barely. Pages are copied and the page tree is rewritten; no image or font is re-encoded."
+      },
+      {
+        "q": "What happens to my bookmarks?",
+        "a": "Destinations that point to a page follow it where the engine supports it, but printed references and internal links in the text do not. If the document is navigated by its own index, regenerate that index."
+      },
+      {
+        "q": "Can I reverse the whole document?",
+        "a": "Yes — drag page one to the end, or use the arrow controls repeatedly. For long files, splitting and re-merging in reverse order is faster."
+      },
+      {
+        "q": "Is my file uploaded?",
+        "a": "No. Thumbnails and the rebuilt file are produced in your browser."
+      }
+    ]
+  },
+  "delete-pdf-pages": {
+    "intro": "Removing pages is the most common PDF edit there is: drop the cover sheet, the fax header, the blank back side of a scan, the appendix nobody reads. In DocTrim it is a genuine removal — the pages are cut from the document, not hidden.",
+    "how": [
+      "Add the PDF and check the thumbnails against the pages you want to keep.",
+      "Select the pages to remove, then confirm the count of what will remain.",
+      "Save and download. The result is a new, shorter file; the original stays as it was."
+    ],
+    "good": [
+      "Dropping blank pages a duplex scanner added.",
+      "Removing a cover sheet or a fax banner before filing.",
+      "Cutting confidential pages before sharing a report.",
+      "Trimming advertisements and disclaimers from a downloaded statement."
+    ],
+    "limits": "Deletion is irreversible in the output: once the file is saved, those pages are gone, so keep the original. Page numbering printed on the remaining pages does not renumber itself — you will have a document that starts at page 3. Form fields and bookmarks that pointed at removed pages are dropped with them.",
+    "faq": [
+      {
+        "q": "Can I get the pages back?",
+        "a": "From this output, no. The tool writes a new file without them, so keep the original if the pages might be needed later."
+      },
+      {
+        "q": "Does deleting pages reduce quality of what remains?",
+        "a": "No. Remaining pages are copied as they are; the file simply no longer contains the ones you removed."
+      },
+      {
+        "q": "What about the printed page numbers?",
+        "a": "They stay as printed. If the document needs continuous numbering, run it through the numbering tool afterwards."
+      },
+      {
+        "q": "Can I delete a page from a signed document?",
+        "a": "You can, but the signature will no longer validate — it covers the original page set. Ask for a fresh copy if the signature matters."
+      }
+    ]
+  },
+  "crop-pdf": {
+    "intro": "Cropping trims the margins of every page, which is the fix for scans with wide white borders, exports with printer marks around the edge, and slides that carry a generous frame. DocTrim sets a crop box rather than deleting content, so the page looks trimmed while the file stays intact.",
+    "how": [
+      "Load the PDF and look at the preview with its margin handles.",
+      "Set the margins in millimetres — equal on all sides, or per side — and watch the crop frame move.",
+      "Apply to all pages and export. The visible area shrinks; the rest is clipped, not erased."
+    ],
+    "good": [
+      "A scan with a two-centimetre white border on every side.",
+      "A print-to-PDF file with crop marks and a slug line.",
+      "A slide export that carries the presentation's empty frame.",
+      "A document printed to the wrong paper size with content stranded in one corner."
+    ],
+    "limits": "Cropping hides, it does not delete: the clipped area is still in the file, which means file size does not drop and a determined reader can widen the crop box again. For a scan where the goal is a smaller file, crop first and compress afterwards. Cropping also cannot fix content that was cut off when the page was scanned.",
+    "faq": [
+      {
+        "q": "Does cropping remove the hidden content?",
+        "a": "Not permanently. A crop box changes what is displayed and printed; the underlying page objects remain, so file size stays similar."
+      },
+      {
+        "q": "Can I crop different amounts per page?",
+        "a": "The margin settings apply to all pages, which matches the common case of a uniform scan. For one odd page, extract it, crop it, and merge it back."
+      },
+      {
+        "q": "Will cropping affect printing?",
+        "a": "The printed page is what the crop box shows. A printer set to fit the page will scale the cropped area up to the paper."
+      },
+      {
+        "q": "Is my file uploaded?",
+        "a": "No. Preview, frame and export all run in your browser."
+      }
+    ]
+  }
+}

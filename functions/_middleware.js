@@ -53,7 +53,7 @@ export function render(html, meta, path, { notFound = false } = {}) {
   const head = [
     `<title>${esc(meta.title)}</title>`,
     `<meta name="description" content="${esc(meta.description)}" />`,
-    notFound ? '<meta name="robots" content="noindex,follow" />' : '<meta name="robots" content="index,follow,max-image-preview:large" />',
+    notFound || meta?.noindex ? '<meta name="robots" content="noindex,follow" />' : '<meta name="robots" content="index,follow,max-image-preview:large" />',
     `<link rel="canonical" href="${url}" />`,
     `<meta property="og:type" content="${meta.type || 'website'}" />`,
     '<meta property="og:site_name" content="DocTrim" />',

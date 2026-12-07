@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Linkedin, Facebook, Youtube, Twitter } from 'lucide-react'
+import { Mail } from 'lucide-react'
 import Logo from './Logo'
 import { useI18n } from '../i18n'
 import { getTool } from '../lib/tools'
@@ -22,6 +22,7 @@ export default function Footer() {
             { label: t('footer.about', 'About'), to: '/about' },
             { label: t('nav.blog', 'المدونة'), to: '/blog' },
             { label: t('footer.help', 'Help'), to: '/help' },
+            { label: t('footer.contact', 'تواصل معنا'), to: '/contact' },
             { label: t('footer.privacy', 'Privacy'), to: '/privacy' },
             { label: t('footer.terms', 'Terms'), to: '/terms' },
           ]
@@ -29,6 +30,7 @@ export default function Footer() {
             { label: t('footer.about', 'About'), to: '/about' },
             { label: 'Blog & Guides', to: '/blog' },
             { label: t('footer.help', 'Help Center'), to: '/help' },
+            { label: t('footer.contact', 'Contact'), to: '/contact' },
             { label: t('footer.privacy', 'Privacy Policy'), to: '/privacy' },
             { label: t('footer.terms', 'Terms of Service'), to: '/terms' },
           ],
@@ -68,12 +70,12 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-line pt-6 sm:flex-row">
-          <div className="flex items-center gap-4 text-ink">
-            <a href="#" aria-label="LinkedIn" className="hover:text-brand"><Linkedin size={18} /></a>
-            <a href="#" aria-label="Facebook" className="hover:text-brand"><Facebook size={18} /></a>
-            <a href="#" aria-label="YouTube" className="hover:text-brand"><Youtube size={18} /></a>
-            <a href="#" aria-label="X" className="hover:text-brand"><Twitter size={18} /></a>
-          </div>
+          <a
+            href="mailto:Support@doctrim.com"
+            className="flex items-center gap-2 text-[13px] font-semibold text-ink-soft hover:text-brand"
+          >
+            <Mail size={16} /> Support@doctrim.com
+          </a>
           <p className="text-[13px] text-ink-muted">
             © {new Date().getFullYear()} DocTrim. {t('footer.rights', 'All rights reserved.')}
           </p>

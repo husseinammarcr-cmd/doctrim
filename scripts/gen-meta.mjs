@@ -84,6 +84,36 @@ try {
 }
 postsAr.sort((a, b) => (a.date < b.date ? 1 : -1))
 
+// ------------------------------------------------------------- tool copy
+// The long-form blocks that the app renders under each tool (src/lib/toolCopy.ts).
+// They live in JSON so this script can turn the FAQ into FAQPage JSON-LD
+// without duplicating a single sentence.
+const copyDir = path.join(root, 'src/content/tool-copy')
+const COPY = { en: {}, ar: {} }
+for (const lang of ['en', 'ar']) {
+  const files = (await readdir(copyDir)).filter((f) => f.startsWith(lang) && f.endsWith('.json')).sort()
+  for (const file of files) {
+    Object.assign(COPY[lang], JSON.parse(await readFile(path.join(copyDir, file), 'utf8')))
+  }
+}
+
+const faqLd = (slug, lang, inLanguage) => {
+  const faq = COPY[lang][slug]?.faq
+  if (!faq?.length) return []
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      inLanguage,
+      mainEntity: faq.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    },
+  ]
+}
+
 // ---------------------------------------------------------------- static pages
 // Titles/descriptions are the same strings the pages set at runtime.
 const STATIC_PAGES = [
@@ -120,6 +150,13 @@ const STATIC_PAGES = [
     title: 'Help Center — DocTrim',
     description:
       'Answers to common questions about DocTrim: how tools work, which ones use our server, where your files are processed, file limits, privacy and analytics, troubleshooting, and how the site stays free.',
+  },
+  {
+    key: 'contact',
+    path: '/contact',
+    title: 'Contact DocTrim — support, bugs and press',
+    description:
+      'How to reach the people who build DocTrim: one support address, what to include in a bug report, how fast replies come, privacy requests and advertising.',
   },
   {
     key: 'privacy',
@@ -210,6 +247,9 @@ for (const t of tools) {
     description: toolDesc(t),
     image: `/og/${t.slug}.png`,
     type: 'website',
+    // Unfinished tools stay out of the index until they can do the job the
+    // title promises — a "coming soon" page is not content.
+    ...(t.status === 'ready' ? {} : { noindex: true }),
     jsonld: [
       {
         '@context': 'https://schema.org',
@@ -234,6 +274,7 @@ for (const t of tools) {
           { '@type': 'ListItem', position: 3, name: t.name, item: `${SITE}/${t.slug}` },
         ],
       },
+      ...faqLd(t.slug, 'en', 'en'),
     ],
   }
 }
@@ -328,6 +369,12 @@ const AR_STATIC = [
     image: '/og/ar-terms.png',
   },
   { key: 'pdf-tools', title: arCopy.meta['tools.title'], desc: arCopy.meta['tools.desc'], image: '/og/ar-pdf-tools.png' },
+  {
+    key: 'contact',
+    title: 'تواصل مع DocTrim — الدعم والأخطاء والصحافة',
+    desc: 'كيف تصل إلى من يبني DocTrim: عنوان دعم واحد، وما يجب أن يتضمنه تقرير الخطأ، وسرعة الرد، وطلبات الخصوصية والإعلان.',
+    image: '/og/ar-contact.png',
+  },
   { key: 'help', title: arCopy.meta['help.title'], desc: arCopy.meta['help.desc'], image: '/og/ar-help.png' },
   { key: 'privacy', title: arCopy.meta['privacy.title'], desc: arCopy.meta['privacy.desc'], image: '/og/ar-privacy.png' },
 ]
@@ -359,6 +406,7 @@ for (const t of tools) {
     image: `/og/ar-${t.slug}.png`,
     type: 'website',
     locale: 'ar_AR',
+    ...(t.status === 'ready' ? {} : { noindex: true }),
     jsonld: [
       {
         '@context': 'https://schema.org',
@@ -383,6 +431,7 @@ for (const t of tools) {
           { '@type': 'ListItem', position: 3, name: arName(t.slug), item: `${SITE}/ar/${t.slug}` },
         ],
       },
+      ...faqLd(t.slug, 'ar', 'ar'),
     ],
   }
 }
@@ -428,6 +477,7 @@ const PAIRS = [
   ['/', '/ar'],
   ['/pdf-tools', '/ar/pdf-tools'],
   ['/help', '/ar/help'],
+  ['/contact', '/ar/contact'],
   ['/privacy', '/ar/privacy'],
   ['/blog', '/ar/blog'],
   ['/about', '/ar/about'],

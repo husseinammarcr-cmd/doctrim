@@ -18,6 +18,7 @@ import ArTerms from './pages/ArTerms'
 import ToolPage from './pages/ToolPage'
 
 import About from './pages/About'
+import Contact from './pages/Contact'
 import Help from './pages/Help'
 import Blog from './pages/Blog'
 import BlogPost from './pages/BlogPost'
@@ -54,6 +55,7 @@ export default function App() {
                 <Route path="/" element={<Home />} />
                 <Route path="/pdf-tools" element={<AllTools />} />
                 <Route path="/about" element={<About />} />
+                <Route path="/contact" element={<Contact />} />
                 <Route path="/help" element={<Help />} />
                 <Route path="/blog" element={<Blog />} />
                 <Route path="/blog/:slug" element={<BlogPost />} />
@@ -66,6 +68,7 @@ export default function App() {
                 <Route path="/ar/help" element={<ArHelp />} />
                 <Route path="/ar/privacy" element={<ArPrivacy />} />
                 <Route path="/ar/about" element={<ArAbout />} />
+                <Route path="/ar/contact" element={<Contact />} />
                 <Route path="/ar/terms" element={<ArTerms />} />
                 <Route path="/ar/blog" element={<ArBlog />} />
                 <Route path="/ar/blog/:slug" element={<BlogPost />} />

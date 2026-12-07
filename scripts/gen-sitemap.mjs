@@ -20,12 +20,15 @@ const STATIC_ROUTES = [
   { loc: 'blog', priority: '0.9', changefreq: 'weekly' },
   { loc: 'about', priority: '0.5', changefreq: 'monthly' },
   { loc: 'help', priority: '0.5', changefreq: 'monthly' },
+  { loc: 'contact', priority: '0.5', changefreq: 'yearly' },
   { loc: 'privacy', priority: '0.3', changefreq: 'yearly' },
   { loc: 'terms', priority: '0.3', changefreq: 'yearly' },
 ]
 
 const toolsSrc = await read('src/lib/tools.ts')
-const toolSlugs = [...toolsSrc.matchAll(/slug:\s*'([^']+)'/g)].map((m) => m[1])
+// Only tools that actually work belong in the sitemap: a "coming soon" page
+// invites a crawler to a dead end and drags quality signals down.
+const toolSlugs = [...toolsSrc.matchAll(/^\s*\{[^\n]*?slug:\s*'([^']+)'[^\n]*?status:\s*'ready'/gm)].map((m) => m[1])
 
 const blogDir = path.join(root, 'src/content/blog')
 const posts = []
@@ -74,6 +77,7 @@ const BILINGUAL = [
   { en: '/about', ar: '/ar/about', loc: 'about', priority: '0.5' },
   { en: '/terms', ar: '/ar/terms', loc: 'terms', priority: '0.3' },
   { en: '/help', ar: '/ar/help', loc: 'help', priority: '0.5' },
+  { en: '/contact', ar: '/ar/contact', loc: 'contact', priority: '0.5' },
   { en: '/privacy', ar: '/ar/privacy', loc: 'privacy', priority: '0.3' },
 ]
 

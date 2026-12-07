@@ -21,6 +21,7 @@ import { track } from '../lib/analytics'
 import { useI18n } from '../i18n'
 import AdSlot from '../components/AdSlot'
 import { SLOT_TOOL } from '../lib/ads'
+import ToolCopy from '../components/tool/ToolCopy'
 
 type Result =
   | { kind: 'pdf'; bytes: Uint8Array; filename: string; before?: number; after?: number }
@@ -82,13 +83,13 @@ export default function ToolPage() {
   )
 
   if (!tool) return <NotFound />
-  if (tool.slug === 'edit-pdf') return <EditPdfPage />
+  if (tool.slug === 'edit-pdf') return <><EditPdfPage /><ToolCopy slug={tool.slug} /></>
   if (tool.server) {
     if (!serverConfigured()) return <ComingSoon tool={tool} />
-    return <ServerToolRunner key={tool.slug} tool={tool} />
+    return <><ServerToolRunner key={tool.slug} tool={tool} /><ToolCopy slug={tool.slug} /></>
   }
   if (tool.status === 'soon') return <ComingSoon tool={tool} />
-  return <Runner key={tool.slug} tool={tool} />
+  return <><Runner key={tool.slug} tool={tool} /><ToolCopy slug={tool.slug} /></>
 }
 
 function ComingSoon({ tool }: { tool: Tool }) {

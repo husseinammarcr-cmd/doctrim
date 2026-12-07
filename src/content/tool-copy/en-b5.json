@@ -1,0 +1,35 @@
+{
+  "number-pages": {
+    "intro": "Numbering writes a page number onto every page, starting from whatever number you set. It is the last step after splitting, deleting or reordering, because those operations leave the original printed numbering pointing at the wrong pages — and a document that starts at page 3 looks like a mistake.",
+    "how": [
+      "Load the PDF. The number of pages in the file becomes the range that will be stamped.",
+      "Choose a position — bottom centre, bottom right or top centre — pick a font size, and set the number the first page should carry.",
+      "Apply and export. Each page receives its number drawn into the page content, so it prints and travels with the file."
+    ],
+    "good": [
+      "A split document that needs its own numbering from 1.",
+      "A merged bundle where the parts were numbered separately.",
+      "A scan with no numbering at all that will be filed and referenced.",
+      "Starting a new section at a specific number, such as 101 for an appendix."
+    ],
+    "limits": "The number is drawn, not linked: it is plain text on the page, so if you later reorder or delete pages the numbering does not update — run the tool again on the result. Existing printed numbers are not removed, so a document that already numbers itself will show two numbers unless you crop the old footer or cover it. Digits are Latin (1, 2, 3), not Arabic-Indic, which matters for formal Arabic documents.",
+    "faq": [
+      {
+        "q": "Can I write \"1 of 20\" instead of just the number?",
+        "a": "The tool writes the page number alone. For a total, add it before export in a single pass or place it with the text tool, since a total must equal the final page count."
+      },
+      {
+        "q": "Why does my document show two numbers now?",
+        "a": "Because the original numbering was part of the page content and this tool adds another. Crop away the old footer first, or use the edit tool to blank the old number."
+      },
+      {
+        "q": "Can I start at a number other than 1?",
+        "a": "Yes. Set the starting value and every following page continues from it, so an appendix can begin at 101 while the report ends at 100."
+      },
+      {
+        "q": "Does numbering work on Arabic pages?",
+        "a": "Numbers are placed independently of the text direction, so they land where you choose; the digits themselves stay Latin."
+      }
+    ]
+  }
+}

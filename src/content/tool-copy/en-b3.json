@@ -1,0 +1,134 @@
+{
+  "edit-pdf": {
+    "intro": "Edit PDF is the tool this site was built around. Most \"PDF editors\" either cover the page with a white box and type over it — which leaves the old text underneath, selectable and searchable — or they only add new layers. DocTrim actually rewrites the text: the characters you retype replace the original run inside the file, and Arabic text is reshaped so connected letters stay connected instead of breaking apart.",
+    "how": [
+      "Open the PDF and click the text you want to change. The editor finds the text run and shows it with its font size and position.",
+      "Retype the value. Short edits are applied through the server so the original text object is rewritten; additions such as a signature or a stamp are drawn in your browser.",
+      "Export and check the page: select the edited line. If it is genuinely rewritten, you will select the new text only."
+    ],
+    "good": [
+      "Correcting a name, date or amount on a form you generated yourself.",
+      "Fixing a typo in a contract before it goes out.",
+      "Replacing a placeholder line in a template.",
+      "Editing Arabic text without the letters disconnecting or the direction flipping."
+    ],
+    "limits": "Editing text requires real text. A scanned page is an image, so there is nothing to rewrite — run OCR first or use the browser editor to place a white box and new text, which is a visual fix, not a data fix. Text inside complex layouts, rotated boxes, tables with tight leading and unusual embedded fonts can be missed or shifted by a point or two. Anything legally binding should be regenerated from its source, not patched.",
+    "faq": [
+      {
+        "q": "Does it really remove the old text?",
+        "a": "For supported runs, yes — the original text object is replaced, so searching the document finds the new wording and never the old one. That is the difference from typing over a white rectangle."
+      },
+      {
+        "q": "Why does my edited Arabic look broken elsewhere?",
+        "a": "Because Arabic needs contextual letter forms and a right-to-left run. DocTrim reshapes the text before writing it back; viewers that re-derive the shaping from the stored characters can still differ."
+      },
+      {
+        "q": "Can I edit a scanned PDF?",
+        "a": "Not its text. There is no text object to rewrite — a scan is a photograph of words. You can place new text on top, or run OCR to create a text layer first."
+      },
+      {
+        "q": "Is the file uploaded?",
+        "a": "Only for text rewriting, and only the page being edited — that step runs on the server because rewriting a text object needs a real PDF engine. Additions stay in your browser."
+      }
+    ]
+  },
+  "sign-pdf": {
+    "intro": "Signing here means placing your signature image on a page and burning it into the file, so the page you send is the page the recipient sees. Draw with a mouse or a finger, choose a size and position, and export a flattened PDF that no longer carries an editable signature layer.",
+    "how": [
+      "Load the PDF and go to the page that needs signing.",
+      "Draw your signature, or add a saved signature image, then drag it into place and resize it.",
+      "Export. The signature is drawn into the page content rather than left as a movable widget."
+    ],
+    "good": [
+      "Signing a consent form or a lease you received as a PDF.",
+      "Initialling each page of a document you are returning.",
+      "Adding a signature to an invoice before sending it.",
+      "Signing where the other side only accepts PDF, not an e-sign service."
+    ],
+    "limits": "This is an electronic signature, not a cryptographic one: it proves intent the way a scanned signature does, not identity the way a certificate does. There is no audit trail, no timestamp authority and no tamper seal. If a counterparty requires a qualified signature, use a service that issues one — a drawn image will not satisfy that requirement no matter how good it looks.",
+    "faq": [
+      {
+        "q": "Is this legally valid?",
+        "a": "A drawn signature on a PDF is accepted in many routine agreements, and it is what people did with printers and scanners for decades. It is not the same as a certificate-based signature, and some contracts and government forms explicitly require the latter."
+      },
+      {
+        "q": "Can the signature be removed afterwards?",
+        "a": "Once flattened into the page it is part of the content, not a separate object. Removing it means editing the page image or text, which is why you should keep the unsigned original."
+      },
+      {
+        "q": "Does my signature image get uploaded?",
+        "a": "No. Drawing and placement happen in your browser, and the page is rebuilt locally before download."
+      },
+      {
+        "q": "Can I sign every page?",
+        "a": "Yes, page by page. Sign a form once per page that needs it, including initials on the corners where the recipient expects them."
+      }
+    ]
+  },
+  "watermark-pdf": {
+    "intro": "A watermark writes text across each page so the file carries its own label — DRAFT, CONFIDENTIAL, a client name, a date. The text goes into the page content, which means it survives printing, screenshots and anyone who opens the file in a different viewer.",
+    "how": [
+      "Load the PDF and type the watermark text.",
+      "Set opacity, size, colour and whether the text runs diagonally across the page.",
+      "Apply to all pages, then export. The watermark is drawn into each page rather than layered as an annotation."
+    ],
+    "good": [
+      "Marking a draft so nobody mistakes it for the final version.",
+      "Adding a client or project name to a document you share.",
+      "Stamping a review copy with a date.",
+      "Discouraging casual reuse of a preview you send before payment."
+    ],
+    "limits": "A watermark is a label, not protection. It does not encrypt, restrict copying or stop anyone with an editor from removing it — text drawn on a page can be deleted by anyone determined enough. If the goal is access control, use permissions and encryption; use the watermark to make the document's status obvious, not to defend it.",
+    "faq": [
+      {
+        "q": "Does the watermark appear when printed?",
+        "a": "Yes. It is part of the page content, so it prints, screenshots and exports like any other text on the page."
+      },
+      {
+        "q": "Can I use a logo instead of text?",
+        "a": "This tool writes text. Place a logo image through Edit PDF or the signature tool, where you can size and position an image on the page."
+      },
+      {
+        "q": "Why is the watermark hard to read on some pages?",
+        "a": "Low opacity over a dark scan disappears. Raise opacity or pick a contrasting colour — the preview shows the result before you export."
+      },
+      {
+        "q": "Is my file uploaded?",
+        "a": "No. The watermark is drawn into the page in your browser."
+      }
+    ]
+  },
+  "pdf-reader": {
+    "intro": "A reader for the files you actually receive: open a PDF, move through pages, zoom into a clause, and close it without uploading anything. It exists because browser built-ins vary wildly and some of them refuse files, hide the page count or make text selection impossible.",
+    "how": [
+      "Drop a PDF or pick one from your device.",
+      "Scroll or jump to a page, zoom in on details, and select text where the file has a text layer.",
+      "Close the tab when you are done — nothing was stored, because nothing left your machine."
+    ],
+    "good": [
+      "Checking a document someone sent before deciding what to do with it.",
+      "Reading a contract on a machine where you would rather not install a PDF app.",
+      "Copying a paragraph out of a PDF without fighting a viewer that blocks selection.",
+      "Verifying page count and orientation before uploading a file somewhere else."
+    ],
+    "limits": "It reads; it does not edit, annotate or fill forms. PDFs that require a password must be unlocked first, and encrypted files that forbid extraction may open with some features refused by the engine itself. Very large documents — thousands of pages of heavy scans — will be slow on a weak device because rendering happens locally.",
+    "faq": [
+      {
+        "q": "Are my documents uploaded to read them?",
+        "a": "No. The file is read in the browser by the PDF engine bundled with the site, so it works on a plane and leaves no copy on a server."
+      },
+      {
+        "q": "Why can't I select the text?",
+        "a": "Because that page is a scan — an image of text with no text layer. Selection needs real characters; OCR is what adds them."
+      },
+      {
+        "q": "Can I fill a form in the reader?",
+        "a": "Form fields are displayed but not editable here. Open the file in a full PDF application if you need to fill it, or use the edit tool for text changes."
+      },
+      {
+        "q": "Does it keep a history of what I opened?",
+        "a": "No. There is no account, no upload and no stored file list; refreshing the page clears the document."
+      }
+    ]
+  }
+}

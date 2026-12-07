@@ -253,6 +253,11 @@
       "desc": "Answers to common questions about DocTrim: how tools work, which ones use our server, where your files are processed, file limits, privacy and analytics, troubleshooting, and how the site stays free."
     },
     {
+      "key": "contact",
+      "title": "Contact DocTrim",
+      "desc": "How to reach the people who build DocTrim: one support address, what to include in a bug report, how fast replies come, privacy requests and advertising."
+    },
+    {
       "key": "privacy",
       "title": "Privacy Policy",
       "desc": "How DocTrim handles your files and data: browser-side processing, short-lived server jobs, first-party analytics without cookies, and the cookies used by advertising."
@@ -452,6 +457,11 @@
         "key": "pdf-tools",
         "title": "كل أدوات PDF المجانية بالعربية | DocTrim",
         "desc": "تصفّح 27 أداة PDF مجانية بالعربية: تحويل، ضغط، ترتيب صفحات، تعديل، توقيع وحماية — بدون تسجيل وبدون علامة مائية."
+      },
+      {
+        "key": "contact",
+        "title": "تواصل مع DocTrim",
+        "desc": "كيف تصل إلى من يبني DocTrim: عنوان دعم واحد، وما يجب أن يتضمنه تقرير الخطأ، وسرعة الرد، وطلبات الخصوصية والإعلان."
       },
       {
         "key": "help",
