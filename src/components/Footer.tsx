@@ -1,8 +1,34 @@
+import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { Mail } from 'lucide-react'
 import Logo from './Logo'
 import { useI18n } from '../i18n'
 import { getTool } from '../lib/tools'
+
+const SOCIALS: { name: string; href: string; icon: ReactNode }[] = [
+  {
+    name: 'Pinterest',
+    href: 'https://www.pinterest.com/doctrimpdf/',
+    icon: (
+      <path
+        fill="currentColor"
+        d="M12 2a10 10 0 0 0-3.64 19.31c-.09-.79-.17-2 .04-2.87.19-.8 1.22-5.19 1.22-5.19s-.31-.62-.31-1.55c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.89 1.55 1.89 1.86 0 3.29-1.96 3.29-4.79 0-2.5-1.8-4.25-4.37-4.25-2.98 0-4.73 2.23-4.73 4.54 0 .9.35 1.86.78 2.39.09.1.1.19.07.3-.08.32-.25.99-.28 1.13-.05.19-.16.23-.36.14-1.34-.62-2.18-2.59-2.18-4.17 0-3.4 2.47-6.52 7.12-6.52 3.74 0 6.65 2.66 6.65 6.22 0 3.71-2.34 6.7-5.59 6.7-1.09 0-2.12-.57-2.47-1.24l-.67 2.56c-.24.94-.9 2.11-1.34 2.83A10 10 0 1 0 12 2z"
+      />
+    ),
+  },
+  {
+    name: 'Instagram',
+    href: 'https://www.instagram.com/doctrimpdf/',
+    icon: (
+      <path
+        fill="currentColor"
+        fillRule="evenodd"
+        clipRule="evenodd"
+        d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zm0 2a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zm5.4-3.9a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3z"
+      />
+    ),
+  },
+]
 
 export default function Footer() {
   const { t, isAr, toolName, href } = useI18n()
@@ -52,6 +78,23 @@ export default function Footer() {
             <Logo />
             <p className="mt-3 text-[15px] text-ink-soft">{t('footer.tagline', 'We make PDF easy.')}</p>
             <p className="mt-2 text-[13px] text-ink-muted">{t('footer.note', 'Free forever. No account, no subscription.')}</p>
+            <div className="mt-5 flex items-center gap-2">
+              {SOCIALS.map((s) => (
+                <a
+                  key={s.name}
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer me"
+                  aria-label={`${s.name} — DocTrim`}
+                  title={s.name}
+                  className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-ink-soft transition-colors hover:border-brand hover:bg-[#F1F5FF] hover:text-brand"
+                >
+                  <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+                    {s.icon}
+                  </svg>
+                </a>
+              ))}
+            </div>
           </div>
           {cols.map((col) => (
             <div key={col.title}>

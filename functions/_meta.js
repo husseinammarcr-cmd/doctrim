@@ -22,7 +22,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -77,7 +81,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       }
     ],
@@ -151,7 +159,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -177,7 +189,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       }
     ],
@@ -309,7 +325,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -377,7 +397,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -445,7 +469,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -513,7 +541,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -581,7 +613,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -649,7 +685,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -717,7 +757,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -785,7 +829,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -853,7 +901,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -921,7 +973,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -986,7 +1042,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -1134,7 +1194,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -1238,7 +1302,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -1342,7 +1410,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -1446,7 +1518,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -1550,7 +1626,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -1654,7 +1734,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -1802,7 +1886,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -1906,7 +1994,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2010,7 +2102,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2114,7 +2210,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2218,7 +2318,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2322,7 +2426,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2426,7 +2534,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2530,7 +2642,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2634,7 +2750,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2738,7 +2858,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2842,7 +2966,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -2990,7 +3118,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -3094,7 +3226,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -3242,7 +3378,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -3346,7 +3486,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -3450,7 +3594,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -3554,7 +3702,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -3702,7 +3854,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -3806,7 +3962,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -3910,7 +4070,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4058,7 +4222,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4125,7 +4293,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4192,7 +4364,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4259,7 +4435,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4326,7 +4506,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4393,7 +4577,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4460,7 +4648,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4527,7 +4719,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4594,7 +4790,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4661,7 +4861,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4725,7 +4929,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4870,7 +5078,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -4973,7 +5185,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -5076,7 +5292,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -5179,7 +5399,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -5282,7 +5506,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -5385,7 +5613,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -5530,7 +5762,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -5633,7 +5869,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -5736,7 +5976,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -5839,7 +6083,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -5942,7 +6190,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -6045,7 +6297,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -6148,7 +6404,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -6251,7 +6511,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -6354,7 +6618,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -6457,7 +6725,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -6560,7 +6832,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -6705,7 +6981,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -6808,7 +7088,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -6953,7 +7237,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -7056,7 +7344,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -7159,7 +7451,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -7262,7 +7558,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -7407,7 +7707,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -7510,7 +7814,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {
@@ -7613,7 +7921,11 @@ export default {
             "url": "https://doctrim.com/og/logo.png",
             "width": 512,
             "height": 512
-          }
+          },
+          "sameAs": [
+            "https://www.pinterest.com/doctrimpdf/",
+            "https://www.instagram.com/doctrimpdf/"
+          ]
         }
       },
       {

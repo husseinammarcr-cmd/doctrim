@@ -179,6 +179,7 @@ const ORG = {
   name: 'DocTrim',
   url: `${SITE}/`,
   logo: { '@type': 'ImageObject', url: `${SITE}/og/logo.png`, width: 512, height: 512 },
+  sameAs: ['https://www.pinterest.com/doctrimpdf/', 'https://www.instagram.com/doctrimpdf/'],
 }
 
 const toolTitle = (t) => (t.slug === 'edit-pdf' ? 'Edit PDF — rewrite text, add anything, sign and redact | DocTrim' : `${t.name} — Free Online PDF Tool | DocTrim`)
