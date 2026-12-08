@@ -64,8 +64,12 @@ export async function onRequest(context) {
     return new Response('Method not allowed', { status: 405 })
   }
 
+  // A few upstream routes live outside /api (the stats dashboard is served at
+  // the origin root), so they get an explicit mapping.
+  const OUTSIDE_API = { stats: '/stats' }
+
   // The query string is part of the API: /api/edit/words?doc=…&page=… .
-  const target = new URL(`/api/${path}`, ORIGIN)
+  const target = new URL(OUTSIDE_API[path] || `/api/${path}`, ORIGIN)
   target.search = new URL(request.url).search
   const headers = new Headers(request.headers)
   // The VPS must see the real visitor: it uses this for analytics and rate limits.
