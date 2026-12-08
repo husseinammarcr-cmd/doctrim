@@ -25,7 +25,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -84,7 +85,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       }
@@ -162,7 +164,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -192,7 +195,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       }
@@ -328,7 +332,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -400,7 +405,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -472,7 +478,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -544,7 +551,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -616,7 +624,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -688,7 +697,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -760,7 +770,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -832,7 +843,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -904,7 +916,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -976,7 +989,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -1045,7 +1059,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -1197,7 +1212,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -1305,7 +1321,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -1413,7 +1430,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -1521,7 +1539,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -1629,7 +1648,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -1737,7 +1757,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -1889,7 +1910,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -1997,7 +2019,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -2105,7 +2128,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -2213,7 +2237,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -2321,7 +2346,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -2429,7 +2455,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -2537,7 +2564,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -2645,7 +2673,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -2753,7 +2782,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -2861,7 +2891,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -2969,7 +3000,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -3121,7 +3153,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -3229,7 +3262,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -3381,7 +3415,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -3489,7 +3524,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -3597,7 +3633,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -3705,7 +3742,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -3857,7 +3895,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -3965,7 +4004,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4073,7 +4113,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4225,7 +4266,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4296,7 +4338,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4367,7 +4410,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4438,7 +4482,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4509,7 +4554,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4580,7 +4626,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4651,7 +4698,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4722,7 +4770,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4793,7 +4842,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4864,7 +4914,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -4932,7 +4983,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -5081,7 +5133,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -5188,7 +5241,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -5295,7 +5349,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -5402,7 +5457,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -5509,7 +5565,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -5616,7 +5673,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -5765,7 +5823,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -5872,7 +5931,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -5979,7 +6039,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -6086,7 +6147,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -6193,7 +6255,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -6300,7 +6363,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -6407,7 +6471,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -6514,7 +6579,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -6621,7 +6687,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -6728,7 +6795,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -6835,7 +6903,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -6984,7 +7053,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -7091,7 +7161,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -7240,7 +7311,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -7347,7 +7419,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -7454,7 +7527,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -7561,7 +7635,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -7710,7 +7785,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -7817,7 +7893,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
@@ -7924,7 +8001,8 @@ export default {
           },
           "sameAs": [
             "https://www.pinterest.com/doctrimpdf/",
-            "https://www.instagram.com/doctrimpdf/"
+            "https://www.instagram.com/doctrimpdf/",
+            "https://www.tiktok.com/@doctrimpdf"
           ]
         }
       },
