@@ -28,6 +28,8 @@ const ALLOWED = new Set([
   'ocr',
   'force-download',
   'analytics/collect',
+  'analytics/summary',
+  'stats',
   'edit/quick',
   'edit/analyze',
   'edit/words',
