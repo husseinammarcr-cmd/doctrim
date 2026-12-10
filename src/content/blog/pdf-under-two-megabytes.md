@@ -51,7 +51,7 @@ Sometimes 2 MB is simply less than the document. Do not screenshot pages to "com
 Instead:
 
 - **Delete pages that are not required.** Terms and conditions, blank backs, cover sheets, the appendix nobody asked for. The cap applies to what you send, not to what you were given.
-- **Split the file.** Many portals have several attachment fields — one per document type. A 12 MB bundle of ID, transcript and certificate becomes three files of 3–5 MB, each comfortably under the limit. See [splitting a PDF properly](/splitting-a-pdf-for-uploads).
+- **Split the file.** Many portals have several attachment fields — one per document type. A 12 MB bundle of ID, transcript and certificate becomes three files of 3–5 MB, each comfortably under the limit. See [splitting a PDF properly](/blog/splitting-a-pdf-for-uploads).
 - **Send the scan dimension you were asked for.** If the instructions say "colour copy of the ID", a 600 dpi colour scan is four times the bytes of a 200 dpi colour scan and looks the same on screen.
 
 ## What not to do

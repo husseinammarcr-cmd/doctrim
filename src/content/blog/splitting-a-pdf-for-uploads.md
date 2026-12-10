@@ -48,7 +48,7 @@ This is not cosmetic. When an assessor has forty applications and two minutes ea
 
 ## The split sizes add up to more than the original
 
-They can, slightly, and it is not a bug. Each part carries its own fonts, its own cross-reference table and its own metadata. Six files each embedding the same 400 KB font family can total more than the bundle that embedded it once. The overshoot is usually small, and it only matters if each individual cap is tight — in which case [compress each part](/pdf-under-two-megabytes) after splitting rather than before, so you are not compressing pages you were going to throw away.
+They can, slightly, and it is not a bug. Each part carries its own fonts, its own cross-reference table and its own metadata. Six files each embedding the same 400 KB font family can total more than the bundle that embedded it once. The overshoot is usually small, and it only matters if each individual cap is tight — in which case [compress each part](/blog/pdf-under-two-megabytes) after splitting rather than before, so you are not compressing pages you were going to throw away.
 
 ## A five-minute checklist
 

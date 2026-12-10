@@ -38,7 +38,7 @@ function strip(html) {
  * Rewrites one HTML document. Exported so scripts/test-meta.mjs can check the
  * output shape without going through the Workers runtime.
  */
-export function render(html, meta, path, { notFound = false } = {}) {
+export function render(html, meta, path, { notFound = false, noindex = false } = {}) {
   const url = `${SITE}/${path}`
   const image = `${SITE}${meta.image}`
   const isAr = path === 'ar' || path.startsWith('ar/')
@@ -53,7 +53,9 @@ export function render(html, meta, path, { notFound = false } = {}) {
   const head = [
     `<title>${esc(meta.title)}</title>`,
     `<meta name="description" content="${esc(meta.description)}" />`,
-    notFound || meta?.noindex ? '<meta name="robots" content="noindex,follow" />' : '<meta name="robots" content="index,follow,max-image-preview:large" />',
+    notFound || noindex || meta?.noindex
+      ? '<meta name="robots" content="noindex,follow" />'
+      : '<meta name="robots" content="index,follow,max-image-preview:large" />',
     `<link rel="canonical" href="${url}" />`,
     `<meta property="og:type" content="${meta.type || 'website'}" />`,
     '<meta property="og:site_name" content="DocTrim" />',
@@ -152,7 +154,14 @@ export async function onRequest(context) {
   const meta = META[path]
   const isArPath = path === 'ar' || path.startsWith('ar/')
   const html = await res.text()
-  let body = render(html, meta || (isArPath ? NOT_FOUND_META_AR : NOT_FOUND_META), path, { notFound: !meta })
+  // Every push creates a preview deployment at <hash>.doctrim.pages.dev that
+  // serves this same HTML. They canonicalise to the production host, but there
+  // is no reason to let a crawler index dozens of throwaway hostnames.
+  const isPreviewHost = /^[0-9a-f]{8}\./.test(url.hostname)
+  let body = render(html, meta || (isArPath ? NOT_FOUND_META_AR : NOT_FOUND_META), path, {
+    notFound: !meta,
+    noindex: isPreviewHost,
+  })
 
   const markup = meta ? await prerenderedMarkup(context, url, path) : null
   if (markup) body = body.replace('<div id="root"></div>', `<div id="root">${markup}</div>`)
