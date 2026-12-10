@@ -1,0 +1,272 @@
+{
+ "pdf-to-word": {
+  "en": {
+   "title": "PDF to Word — keep layout and tables | DocTrim",
+   "description": "Turn a PDF into an editable Word document with the original layout, tables and headings intact. Free, no sign-up, no watermark added."
+  },
+  "ar": {
+   "title": "PDF إلى Word — مع الحفاظ على التنسيق | DocTrim",
+   "description": "حوّل ملف PDF إلى مستند Word قابل للتعديل مع بقاء التنسيق والجداول والعناوين في مواضعها. مجاني، بلا تسجيل وبلا علامة مائية."
+  }
+ },
+ "merge-pdf": {
+  "en": {
+   "title": "Merge PDF — combine files in your order | DocTrim",
+   "description": "Combine several PDFs into one document, drag pages into the order you want and download it. Free, no sign-up, nothing uploaded."
+  },
+  "ar": {
+   "title": "دمج PDF — رتّب الملفات كما تريد | DocTrim",
+   "description": "اجمع عدة ملفات PDF في مستند واحد، ورتّب الصفحات بالسحب بالترتيب الذي تريده ثم نزّل الملف. مجاني وبلا رفع إلى سيرفر."
+  }
+ },
+ "jpg-to-pdf": {
+  "en": {
+   "title": "JPG to PDF — page size and DPI you choose | DocTrim",
+   "description": "Turn JPG, PNG, TIFF, BMP or GIF images into one PDF. Set page size, orientation and margins so the result prints cleanly."
+  },
+  "ar": {
+   "title": "JPG إلى PDF — مقاس الصفحة والدقة بيدك | DocTrim",
+   "description": "حوّل صور JPG وPNG وTIFF وBMP وGIF إلى ملف PDF واحد، واختر مقاس الصفحة والاتجاه والهوامش ليخرج الملف جاهزًا للطباعة."
+  }
+ },
+ "sign-pdf": {
+  "en": {
+   "title": "Sign PDF — draw, type or upload a signature | DocTrim",
+   "description": "Draw, type or upload a signature and place it on any page. Sign contracts and forms in the browser — no account, no watermark."
+  },
+  "ar": {
+   "title": "توقيع PDF — ارسم أو اكتب توقيعك | DocTrim",
+   "description": "ارسم توقيعك أو اكتبه أو ارفع صورته، وضعه في أي صفحة. وقّع العقود والاستمارات داخل المتصفح بلا حساب وبلا علامة مائية."
+  }
+ },
+ "edit-pdf": {
+  "en": {
+   "title": "Edit PDF — rewrite text, sign, redact | DocTrim",
+   "description": "Rewrite existing text, add text boxes, images, shapes or signatures, and redact anything sensitive — then download the edited PDF."
+  },
+  "ar": {
+   "title": "تحرير PDF — نص وتوقيع وحجب | DocTrim",
+   "description": "أعد كتابة النص الموجود، وأضف مربّعات نص وصورًا وأشكالًا وتوقيعات، واحجب ما هو حسّاس، ثم نزّل الملف المعدّل من نفس الصفحة."
+  }
+ },
+ "compress-pdf": {
+  "en": {
+   "title": "Compress PDF without ruining text | DocTrim",
+   "description": "Shrink a PDF without turning pages into images: text stays selectable, links keep working, and the smaller file is what you download."
+  },
+  "ar": {
+   "title": "ضغط PDF دون تخريب النص | DocTrim",
+   "description": "صغّر ملف PDF دون تحويل صفحاته إلى صور: النص يبقى قابلًا للتحديد والروابط تبقى تعمل، وتنزّل النسخة الأصغر حجمًا."
+  }
+ },
+ "pdf-to-jpg": {
+  "en": {
+   "title": "PDF to JPG — export pages as images | DocTrim",
+   "description": "Export every PDF page as a JPG at the resolution you pick, then download them one at a time or all together in a zip."
+  },
+  "ar": {
+   "title": "PDF إلى JPG — صدّر الصفحات صورًا | DocTrim",
+   "description": "صدّر كل صفحة من ملف PDF كصورة JPG بالدقة التي تختارها، ثم نزّلها صفحة صفحة أو كلها في ملف مضغوط واحد."
+  }
+ },
+ "pdf-to-png": {
+  "en": {
+   "title": "PDF to PNG — lossless page export | DocTrim",
+   "description": "Convert PDF pages to lossless PNG images: sharp text, flat backgrounds, and a zip with every page. Free, no sign-up, no watermark."
+  },
+  "ar": {
+   "title": "PDF إلى PNG — تصدير بلا فقدان | DocTrim",
+   "description": "حوّل صفحات PDF إلى صور PNG بلا فقدان في الجودة: نص حادّ وخلفيات نظيفة، وملف مضغوط يحوي كل الصفحات. مجاني."
+  }
+ },
+ "pdf-to-excel": {
+  "en": {
+   "title": "PDF to Excel — real rows and columns | DocTrim",
+   "description": "Pull tables out of a PDF into a real Excel workbook with rows and columns you can sort and edit. Free, no sign-up, no watermark."
+  },
+  "ar": {
+   "title": "PDF إلى Excel — صفوف وأعمدة حقيقية | DocTrim",
+   "description": "استخرج الجداول من ملف PDF إلى مصنّف Excel بصفوف وأعمدة قابلة للترتيب والتعديل. مجاني، بلا تسجيل وبلا علامة مائية."
+  }
+ },
+ "pdf-to-ppt": {
+  "en": {
+   "title": "PDF to PPT — one slide per page | DocTrim",
+   "description": "Turn each PDF page into a PowerPoint slide you can present or edit. Page order and aspect ratio are kept. Free, no account needed."
+  },
+  "ar": {
+   "title": "PDF إلى PPT — شريحة لكل صفحة | DocTrim",
+   "description": "حوّل كل صفحة PDF إلى شريحة PowerPoint قابلة للعرض والتعديل، مع الحفاظ على الترتيب ونسبة الأبعاد. مجاني بلا حساب."
+  }
+ },
+ "pdf-ocr": {
+  "en": {
+   "title": "PDF OCR — make scans searchable | DocTrim",
+   "description": "Make a scanned PDF searchable: OCR reads the page image and adds a real text layer in English and Arabic, so copying and search work."
+  },
+  "ar": {
+   "title": "OCR لملفات PDF — اجعل المسح قابلًا للبحث | DocTrim",
+   "description": "اجعل ملف PDF الممسوح قابلًا للبحث: يقرأ OCR صورة الصفحة ويضيف طبقة نص حقيقية بالعربية والإنكليزية، فيعمل النسخ والبحث."
+  }
+ },
+ "word-to-pdf": {
+  "en": {
+   "title": "Word to PDF — fonts and tables kept | DocTrim",
+   "description": "Convert DOC and DOCX files to PDF with fonts, tables and images kept in place. Free, online, no sign-up, no watermark, no install."
+  },
+  "ar": {
+   "title": "Word إلى PDF — الخطوط والجداول تبقى | DocTrim",
+   "description": "حوّل ملفات DOC وDOCX إلى PDF مع بقاء الخطوط والجداول والصور في مواضعها. مجاني أونلاين، بلا تسجيل وبلا علامة مائية."
+  }
+ },
+ "excel-to-pdf": {
+  "en": {
+   "title": "Excel to PDF — sheet layout preserved | DocTrim",
+   "description": "Convert XLS and XLSX spreadsheets to PDF with the sheet layout preserved. Set the print area in Excel first for clean pages."
+  },
+  "ar": {
+   "title": "Excel إلى PDF — تنسيق الورقة محفوظ | DocTrim",
+   "description": "حوّل ملفات XLS وXLSX إلى PDF مع الحفاظ على تنسيق الورقة. حدّد منطقة الطباعة في Excel أولًا لتخرج الصفحات نظيفة."
+  }
+ },
+ "ppt-to-pdf": {
+  "en": {
+   "title": "PPT to PDF — slides in order | DocTrim",
+   "description": "Convert PPT and PPTX presentations to PDF with slides in order, ready to send or print. Free, online, no sign-up, no watermark."
+  },
+  "ar": {
+   "title": "PPT إلى PDF — الشرائح بترتيبها | DocTrim",
+   "description": "حوّل عروض PPT وPPTX إلى PDF والشرائح بترتيبها، جاهزة للإرسال أو الطباعة. مجاني أونلاين، بلا تسجيل وبلا علامة مائية."
+  }
+ },
+ "png-to-pdf": {
+  "en": {
+   "title": "PNG to PDF — one page per image | DocTrim",
+   "description": "Combine PNG images into one PDF, one page per image, with the page size and orientation you choose. Free, no sign-up, no watermark."
+  },
+  "ar": {
+   "title": "PNG إلى PDF — صفحة لكل صورة | DocTrim",
+   "description": "اجمع صور PNG في ملف PDF واحد، صفحة لكل صورة، بمقاس الصفحة والاتجاه الذي تختاره. مجاني، بلا تسجيل وبلا علامة مائية."
+  }
+ },
+ "split-pdf": {
+  "en": {
+   "title": "Split PDF — by page range or file | DocTrim",
+   "description": "Split a PDF into separate files by page range, or pull out just the pages you need as a new document. Free, in your browser, no upload."
+  },
+  "ar": {
+   "title": "تقسيم PDF — بمجال صفحات أو بملفات | DocTrim",
+   "description": "قسّم ملف PDF إلى ملفات منفصلة بمجال الصفحات، أو استخرج الصفحات التي تحتاجها في مستند جديد. مجاني وبدون رفع."
+  }
+ },
+ "rotate-pdf": {
+  "en": {
+   "title": "Rotate PDF — fix sideways pages | DocTrim",
+   "description": "Rotate all pages or only the sideways ones by 90°, 180° or 270°, and save the new orientation permanently. Free, no sign-up."
+  },
+  "ar": {
+   "title": "تدوير PDF — صحّح الصفحات المائلة | DocTrim",
+   "description": "دوّر كل الصفحات أو المائلة منها فقط بـ90 أو 180 أو 270 درجة، واحفظ الاتجاه الجديد بشكل دائم. مجاني بلا تسجيل."
+  }
+ },
+ "organize-pdf": {
+  "en": {
+   "title": "Organize PDF — reorder pages visually | DocTrim",
+   "description": "Reorder, rotate and delete pages on a visual grid of thumbnails, then save the new page order. Free, in your browser, no upload."
+  },
+  "ar": {
+   "title": "تنظيم PDF — ترتيب بصري للصفحات | DocTrim",
+   "description": "رتّب الصفحات ودوّرها واحذفها على شبكة من المصغّرات، ثم احفظ الترتيب الجديد. مجاني، داخل متصفحك، وبلا رفع الملف."
+  }
+ },
+ "flatten-pdf": {
+  "en": {
+   "title": "Flatten PDF — lock fields and marks | DocTrim",
+   "description": "Flatten form fields and annotations into the page content so a filled PDF cannot be edited back. Free, no sign-up, no watermark."
+  },
+  "ar": {
+   "title": "تسطيح PDF — قفل الحقول والعلامات | DocTrim",
+   "description": "سطّح حقول النماذج والتعليقات داخل محتوى الصفحة حتى لا يمكن إرجاع ملف PDF المعبّأ إلى حالة التعديل. مجاني بلا علامة مائية."
+  }
+ },
+ "protect-pdf": {
+  "en": {
+   "title": "Protect PDF — password protection | DocTrim",
+   "description": "Add a password so a PDF only opens for the people you give it to. Encrypted on our server and deleted right after the download."
+  },
+  "ar": {
+   "title": "حماية PDF — كلمة مرور للملف | DocTrim",
+   "description": "أضف كلمة مرور حتى لا يُفتح ملف PDF إلا لمن تعطيه إياها. التشفير على سيرفرنا، والملف يُحذف فورًا بعد التنزيل."
+  }
+ },
+ "unlock-pdf": {
+  "en": {
+   "title": "Unlock PDF — remove a known password | DocTrim",
+   "description": "Remove the password from a PDF you own so it opens without a prompt. Runs on our server; the file is deleted right after."
+  },
+  "ar": {
+   "title": "إزالة حماية PDF — بكلمة المرور المعروفة | DocTrim",
+   "description": "أزل كلمة المرور من ملف PDF تملكه ليُفتح بلا مطالبة. يجري العمل على سيرفرنا، ويُحذف الملف فورًا بعد التنزيل."
+  }
+ },
+ "crop-pdf": {
+  "en": {
+   "title": "Crop PDF — trim margins on every page | DocTrim",
+   "description": "Trim white margins and crop every page to the same box, with a live preview before you download. Free, in your browser, no upload."
+  },
+  "ar": {
+   "title": "قصّ PDF — اقتطع الهوامش | DocTrim",
+   "description": "اقتطع الهوامش البيضاء وقصّ كل الصفحات إلى نفس الإطار، مع معاينة حيّة قبل التنزيل. مجاني، داخل متصفحك، وبلا رفع."
+  }
+ },
+ "watermark-pdf": {
+  "en": {
+   "title": "Watermark PDF — text or image stamp | DocTrim",
+   "description": "Stamp text or an image across every page — diagonal, tiled or centred — with the opacity and size you choose. Free, no sign-up."
+  },
+  "ar": {
+   "title": "علامة مائية على PDF | DocTrim",
+   "description": "اطبع نصًا أو صورة على كل صفحة، مائلًا أو مكرّرًا أو في الوسط، بالشفافية والحجم الذي تختاره. مجاني بلا تسجيل."
+  }
+ },
+ "number-pages": {
+  "en": {
+   "title": "Number pages — add page numbers to PDF | DocTrim",
+   "description": "Add page numbers to a PDF in the corner or centre you pick, starting from any number. Free, in your browser, no sign-up required."
+  },
+  "ar": {
+   "title": "ترقيم صفحات PDF | DocTrim",
+   "description": "أضف أرقام الصفحات في الزاوية أو الوسط الذي تختاره، وابدأ من أي رقم. مجاني، داخل متصفحك، وبلا حاجة إلى تسجيل."
+  }
+ },
+ "delete-pdf-pages": {
+  "en": {
+   "title": "Delete pages from a PDF | DocTrim",
+   "description": "Remove the pages you do not need from a PDF and keep the rest in order. Free, in your browser — the file never leaves your device."
+  },
+  "ar": {
+   "title": "حذف صفحات من PDF | DocTrim",
+   "description": "احذف الصفحات التي لا تحتاجها من ملف PDF واترك الباقي بترتيبه. مجاني، داخل متصفحك — الملف لا يغادر جهازك."
+  }
+ },
+ "extract-pdf-pages": {
+  "en": {
+   "title": "Extract pages from a PDF | DocTrim",
+   "description": "Pull selected pages out of a PDF into a new document while the original stays untouched. Free, in your browser, no sign-up."
+  },
+  "ar": {
+   "title": "استخراج صفحات من PDF | DocTrim",
+   "description": "استخرج صفحات محدّدة إلى مستند جديد مع بقاء الأصل كما هو. مجاني، داخل متصفحك، وبلا تسجيل وبلا رفع للملف."
+  }
+ },
+ "pdf-reader": {
+  "en": {
+   "title": "PDF Reader — open PDFs in the browser | DocTrim",
+   "description": "Open a PDF in a clean reader with page thumbnails, zoom and search — no plugins, no account. Everything stays on your device."
+  },
+  "ar": {
+   "title": "قارئ PDF — افتح الملفات في المتصفح | DocTrim",
+   "description": "افتح ملف PDF في قارئ نظيف بمصغّرات الصفحات والتكبير والبحث، بلا إضافات وبلا حساب. كل شيء يبقى على جهازك."
+  }
+ }
+}

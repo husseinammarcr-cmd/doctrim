@@ -295,7 +295,7 @@ export default {
     }
   },
   "ar/blog/a4-vs-letter-page-size": {
-    "title": "A4 مقابل Letter: لماذا تُطبع صفحتك من PDF بحدود بيضاء — مدونة DocTrim",
+    "title": "A4 مقابل Letter: لماذا تُطبع صفحتك من PDF بحدود بيضاء",
     "description": "حجم الصفحة والهوامش والفرق بين القص والتحجيم — القياسات التي تفسّر الحد الأبيض في مطبوعتك، مشروحة بالنقاط والبوصات.",
     "image": "/og/ar-blog-a4-vs-letter-page-size.png",
     "type": "article",
@@ -368,7 +368,7 @@ export default {
     }
   },
   "ar/blog/black-boxes-are-not-redaction": {
-    "title": "المربعات السوداء ليست حجبًا: كيف تُسرّب ملفات PDF المحجوبة معلوماتها رغم ذلك — مدونة DocTrim",
+    "title": "المربعات السوداء ليست حجبًا — مدونة DocTrim",
     "description": "رسم مستطيل فوق اسم لا يحذفه. هذه هي الأماكن التي يختبئ فيها النص المخفي والبيانات الوصفية والنسخ القديمة داخل ملف PDF — وكيف تفحص ملفك قبل إرساله.",
     "image": "/og/ar-blog-black-boxes-are-not-redaction.png",
     "type": "article",
@@ -441,7 +441,7 @@ export default {
     }
   },
   "ar/blog/edit-text-in-a-pdf": {
-    "title": "تحرير النص داخل ملف PDF: ما يتغيّر فعلاً (وما لا يتغيّر) — مدونة DocTrim",
+    "title": "تحرير النص داخل ملف PDF: ما يتغيّر فعلاً (وما لا يتغيّر)",
     "description": "ملف PDF وصف لصفحة، لا فقرة. هذا ما يحدث حين تعيد كتابة سطر في محرّر PDF، والحالات التي لا يكون فيها التحرير النظيف ممكناً.",
     "image": "/og/ar-blog-edit-text-in-a-pdf.png",
     "type": "article",
@@ -514,7 +514,7 @@ export default {
     }
   },
   "ar/blog/jpg-to-pdf-dpi-and-page-size": {
-    "title": "JPG إلى PDF: حجم الصفحة وDPI ولماذا تبدو المسحات غير حادة — مدونة DocTrim",
+    "title": "JPG إلى PDF: حجم الصفحة وDPI ولماذا تبدو المسحات غير حادة",
     "description": "تحويل الصور إلى PDF سهل؛ لكن جعل الناتج قابلًا للطباعة ومقروءًا وبالمقاس الصحيح مسألة حساب. هذه هي الحسابات التي تحدد ما إذا كانت الصفحة ستبدو حادة.",
     "image": "/og/ar-blog-jpg-to-pdf-dpi-and-page-size.png",
     "type": "article",
@@ -587,8 +587,8 @@ export default {
     }
   },
   "ar/blog/merging-pdfs-what-gets-lost": {
-    "title": "دمج ملفات PDF: ترتيب الصفحات واختلاف المقاسات وما يضيع دون أن تنتبه — مدونة DocTrim",
-    "description": "يبدو ضم الملفات بسيطًا، وهو كذلك في الغالب — إلى أن تعترض طريقك العلامات المرجعية أو حقول النماذج أو كلمة مرور. ما يحتفظ به الدمج وما يفقده وكيف تتحقق من الناتج.",
+    "title": "دمج ملفات PDF: ما يضيع دون أن تنتبه — مدونة DocTrim",
+    "description": "يبدو ضم الملفات بسيطًا، وهو كذلك في الغالب — إلى أن تعترض طريقك العلامات المرجعية أو حقول النماذج أو كلمة مرور. ما يحتفظ به الدمج وما يفقده وكيف تتحقق من…",
     "image": "/og/ar-blog-merging-pdfs-what-gets-lost.png",
     "type": "article",
     "published": "2026-11-03",
@@ -660,7 +660,7 @@ export default {
     }
   },
   "ar/blog/pdf-under-two-megabytes": {
-    "title": "حد الـ 2 MB: كيف تُنزل حجم ملف PDF دونه من دون أن تُخرّب المستند — مدونة DocTrim",
+    "title": "حد 2 MB: كيف تُنزل حجم الملف دونه — مدونة DocTrim",
     "description": "كل بوابة تقديم تضع حدًّا للحجم ولا تشرح شيئًا بعده. هذا هو ترتيب الحلول الذي ينجح فعلًا — وتلك التي تُتلف مستندك بهدوء.",
     "image": "/og/ar-blog-pdf-under-two-megabytes.png",
     "type": "article",
@@ -733,7 +733,7 @@ export default {
     }
   },
   "ar/blog/photo-to-id-document-pdf": {
-    "title": "من صورة هاتف إلى ملف PDF لصورة هوية تُقبل من أول مرة — مدونة DocTrim",
+    "title": "من صورة هاتف إلى ملف PDF لصورة هوية تُقبل من أول مرة",
     "description": "دوائر الهوية وكشّافو الصور يتحققون من المليمترات والدقة وحجم الرأس، لا من جمال الصورة. دليل عملي لتصوير صورة هوية وتصديرها من الهاتف.",
     "image": "/og/ar-blog-photo-to-id-document-pdf.png",
     "type": "article",
@@ -806,7 +806,7 @@ export default {
     }
   },
   "ar/blog/splitting-a-pdf-for-uploads": {
-    "title": "حين تطلب الاستمارة خمسة ملفات لا ملفًا واحدًا: تقسيم PDF كما يجب — مدونة DocTrim",
+    "title": "تقسيم PDF حين تطلب الاستمارة خمسة ملفات — مدونة DocTrim",
     "description": "التقديم على وظيفة أو تأشيرة أو مقعد جامعي يعني عادةً مرفقًا لكل مستند. التقسيم سهل — لكن دون فقدان طبقة النص أو أرقام الصفحات أو التوقيع، ليس كذلك.",
     "image": "/og/ar-blog-splitting-a-pdf-for-uploads.png",
     "type": "article",
@@ -879,7 +879,7 @@ export default {
     }
   },
   "ar/blog/what-makes-an-e-signature-valid": {
-    "title": "ما الذي يجعل التوقيع الإلكتروني معتبرًا فعلًا؟ — مدونة DocTrim",
+    "title": "ما الذي يجعل التوقيع الإلكتروني معتبرًا؟ — مدونة DocTrim",
     "description": "التوقيع المرسوم على ملف PDF مجرد صورة. أما كونه يُلزم أحدًا بشيء فيتوقف على النية والموافقة ونسبة التوقيع إلى صاحبه والسجل المحيط به. دليل بلغة واضحة.",
     "image": "/og/ar-blog-what-makes-an-e-signature-valid.png",
     "type": "article",
@@ -952,7 +952,7 @@ export default {
     }
   },
   "ar/blog/why-your-pdf-is-40mb": {
-    "title": "لماذا يصل ملف PDF لديك إلى 40 MB — وما الذي يزيله الضغط في الواقع — مدونة DocTrim",
+    "title": "لماذا يصل ملفك إلى 40 MB وما يزيله الضغط — مدونة DocTrim",
     "description": "حجم ملف PDF لا يأتي من الكلمات تقريبًا أبدًا. إنه من الصور والخطوط وطريقة حفظ الملف. إليك كيف تصغّر ملفًا دون أن تحوّل مستندك إلى صورة.",
     "image": "/og/ar-blog-why-your-pdf-is-40mb.png",
     "type": "article",
@@ -1025,8 +1025,8 @@ export default {
     }
   },
   "ar/compress-pdf": {
-    "title": "ضغط PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "قلّل حجم ملف PDF دون فقدان الجودة",
+    "title": "ضغط PDF دون تخريب النص | DocTrim",
+    "description": "صغّر ملف PDF دون تحويل صفحاته إلى صور: النص يبقى قابلًا للتحديد والروابط تبقى تعمل، وتنزّل النسخة الأصغر حجمًا.",
     "image": "/og/ar-compress-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -1178,8 +1178,8 @@ export default {
     }
   },
   "ar/crop-pdf": {
-    "title": "قص PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "اقتطع الهوامش الزائدة من صفحات PDF",
+    "title": "قصّ PDF — اقتطع الهوامش | DocTrim",
+    "description": "اقتطع الهوامش البيضاء وقصّ كل الصفحات إلى نفس الإطار، مع معاينة حيّة قبل التنزيل. مجاني، داخل متصفحك، وبلا رفع.",
     "image": "/og/ar-crop-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -1287,8 +1287,8 @@ export default {
     }
   },
   "ar/delete-pdf-pages": {
-    "title": "حذف صفحات PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "احذف الصفحات غير المرغوبة من الملف",
+    "title": "حذف صفحات من PDF | DocTrim",
+    "description": "احذف الصفحات التي لا تحتاجها من ملف PDF واترك الباقي بترتيبه. مجاني، داخل متصفحك — الملف لا يغادر جهازك.",
     "image": "/og/ar-delete-pdf-pages.png",
     "type": "website",
     "locale": "ar_AR",
@@ -1396,8 +1396,8 @@ export default {
     }
   },
   "ar/edit-pdf": {
-    "title": "تعديل PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "عدّل النص الموجود، وأضف نصاً وصوراً وأشكالاً وتوقيعات وحجباً",
+    "title": "تحرير PDF — نص وتوقيع وحجب | DocTrim",
+    "description": "أعد كتابة النص الموجود، وأضف مربّعات نص وصورًا وأشكالًا وتوقيعات، واحجب ما هو حسّاس، ثم نزّل الملف المعدّل من نفس الصفحة.",
     "image": "/og/ar-edit-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -1505,8 +1505,8 @@ export default {
     }
   },
   "ar/excel-to-pdf": {
-    "title": "Excel إلى PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "حوّل جداول Excel إلى PDF",
+    "title": "Excel إلى PDF — تنسيق الورقة محفوظ | DocTrim",
+    "description": "حوّل ملفات XLS وXLSX إلى PDF مع الحفاظ على تنسيق الورقة. حدّد منطقة الطباعة في Excel أولًا لتخرج الصفحات نظيفة.",
     "image": "/og/ar-excel-to-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -1614,8 +1614,8 @@ export default {
     }
   },
   "ar/extract-pdf-pages": {
-    "title": "استخراج صفحات PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "اسحب الصفحات المحددة إلى ملف جديد",
+    "title": "استخراج صفحات من PDF | DocTrim",
+    "description": "استخرج صفحات محدّدة إلى مستند جديد مع بقاء الأصل كما هو. مجاني، داخل متصفحك، وبلا تسجيل وبلا رفع للملف.",
     "image": "/og/ar-extract-pdf-pages.png",
     "type": "website",
     "locale": "ar_AR",
@@ -1723,8 +1723,8 @@ export default {
     }
   },
   "ar/flatten-pdf": {
-    "title": "تثبيت PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "ادمج الطبقات والتعليقات في طبقة واحدة",
+    "title": "تسطيح PDF — قفل الحقول والعلامات | DocTrim",
+    "description": "سطّح حقول النماذج والتعليقات داخل محتوى الصفحة حتى لا يمكن إرجاع ملف PDF المعبّأ إلى حالة التعديل. مجاني بلا علامة مائية.",
     "image": "/og/ar-flatten-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -1876,8 +1876,8 @@ export default {
     }
   },
   "ar/jpg-to-pdf": {
-    "title": "JPG إلى PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "حوّل صور JPG وPNG وBMP وGIF وTIFF إلى PDF",
+    "title": "JPG إلى PDF — مقاس الصفحة والدقة بيدك | DocTrim",
+    "description": "حوّل صور JPG وPNG وTIFF وBMP وGIF إلى ملف PDF واحد، واختر مقاس الصفحة والاتجاه والهوامش ليخرج الملف جاهزًا للطباعة.",
     "image": "/og/ar-jpg-to-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -1985,8 +1985,8 @@ export default {
     }
   },
   "ar/merge-pdf": {
-    "title": "دمج PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "اجمع عدة ملفات PDF في مستند واحد",
+    "title": "دمج PDF — رتّب الملفات كما تريد | DocTrim",
+    "description": "اجمع عدة ملفات PDF في مستند واحد، ورتّب الصفحات بالسحب بالترتيب الذي تريده ثم نزّل الملف. مجاني وبلا رفع إلى سيرفر.",
     "image": "/og/ar-merge-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -2094,8 +2094,8 @@ export default {
     }
   },
   "ar/number-pages": {
-    "title": "ترقيم الصفحات — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "أضف أرقام صفحات إلى ملف PDF",
+    "title": "ترقيم صفحات PDF | DocTrim",
+    "description": "أضف أرقام الصفحات في الزاوية أو الوسط الذي تختاره، وابدأ من أي رقم. مجاني، داخل متصفحك، وبلا حاجة إلى تسجيل.",
     "image": "/og/ar-number-pages.png",
     "type": "website",
     "locale": "ar_AR",
@@ -2203,8 +2203,8 @@ export default {
     }
   },
   "ar/organize-pdf": {
-    "title": "ترتيب PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "أعد ترتيب الصفحات ودوّرها واحذفها بصرياً",
+    "title": "تنظيم PDF — ترتيب بصري للصفحات | DocTrim",
+    "description": "رتّب الصفحات ودوّرها واحذفها على شبكة من المصغّرات، ثم احفظ الترتيب الجديد. مجاني، داخل متصفحك، وبلا رفع الملف.",
     "image": "/og/ar-organize-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -2312,8 +2312,8 @@ export default {
     }
   },
   "ar/pdf-ocr": {
-    "title": "التعرّف على النص OCR — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "اجعل ملفات PDF الممسوحة قابلة للبحث والتحديد",
+    "title": "OCR لملفات PDF — اجعل المسح قابلًا للبحث | DocTrim",
+    "description": "اجعل ملف PDF الممسوح قابلًا للبحث: يقرأ OCR صورة الصفحة ويضيف طبقة نص حقيقية بالعربية والإنكليزية، فيعمل النسخ والبحث.",
     "image": "/og/ar-pdf-ocr.png",
     "type": "website",
     "locale": "ar_AR",
@@ -2421,8 +2421,8 @@ export default {
     }
   },
   "ar/pdf-reader": {
-    "title": "قارئ PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "اقرأ ملف PDF واعرضه في المتصفح",
+    "title": "قارئ PDF — افتح الملفات في المتصفح | DocTrim",
+    "description": "افتح ملف PDF في قارئ نظيف بمصغّرات الصفحات والتكبير والبحث، بلا إضافات وبلا حساب. كل شيء يبقى على جهازك.",
     "image": "/og/ar-pdf-reader.png",
     "type": "website",
     "locale": "ar_AR",
@@ -2530,8 +2530,8 @@ export default {
     }
   },
   "ar/pdf-to-excel": {
-    "title": "PDF إلى Excel — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "استخرج الجداول من ملفات PDF إلى Excel",
+    "title": "PDF إلى Excel — صفوف وأعمدة حقيقية | DocTrim",
+    "description": "استخرج الجداول من ملف PDF إلى مصنّف Excel بصفوف وأعمدة قابلة للترتيب والتعديل. مجاني، بلا تسجيل وبلا علامة مائية.",
     "image": "/og/ar-pdf-to-excel.png",
     "type": "website",
     "locale": "ar_AR",
@@ -2639,8 +2639,8 @@ export default {
     }
   },
   "ar/pdf-to-jpg": {
-    "title": "PDF إلى JPG — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "حوّل كل صفحة PDF إلى صورة JPG",
+    "title": "PDF إلى JPG — صدّر الصفحات صورًا | DocTrim",
+    "description": "صدّر كل صفحة من ملف PDF كصورة JPG بالدقة التي تختارها، ثم نزّلها صفحة صفحة أو كلها في ملف مضغوط واحد.",
     "image": "/og/ar-pdf-to-jpg.png",
     "type": "website",
     "locale": "ar_AR",
@@ -2748,8 +2748,8 @@ export default {
     }
   },
   "ar/pdf-to-png": {
-    "title": "PDF إلى PNG — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "حوّل كل صفحة PDF إلى صورة PNG",
+    "title": "PDF إلى PNG — تصدير بلا فقدان | DocTrim",
+    "description": "حوّل صفحات PDF إلى صور PNG بلا فقدان في الجودة: نص حادّ وخلفيات نظيفة، وملف مضغوط يحوي كل الصفحات. مجاني.",
     "image": "/og/ar-pdf-to-png.png",
     "type": "website",
     "locale": "ar_AR",
@@ -2857,8 +2857,8 @@ export default {
     }
   },
   "ar/pdf-to-ppt": {
-    "title": "PDF إلى PowerPoint — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "حوّل صفحات PDF إلى شرائح عرض",
+    "title": "PDF إلى PPT — شريحة لكل صفحة | DocTrim",
+    "description": "حوّل كل صفحة PDF إلى شريحة PowerPoint قابلة للعرض والتعديل، مع الحفاظ على الترتيب ونسبة الأبعاد. مجاني بلا حساب.",
     "image": "/og/ar-pdf-to-ppt.png",
     "type": "website",
     "locale": "ar_AR",
@@ -2966,8 +2966,8 @@ export default {
     }
   },
   "ar/pdf-to-word": {
-    "title": "PDF إلى Word — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "حوّل ملفات PDF إلى مستندات Word قابلة للتعديل",
+    "title": "PDF إلى Word — مع الحفاظ على التنسيق | DocTrim",
+    "description": "حوّل ملف PDF إلى مستند Word قابل للتعديل مع بقاء التنسيق والجداول والعناوين في مواضعها. مجاني، بلا تسجيل وبلا علامة مائية.",
     "image": "/og/ar-pdf-to-word.png",
     "type": "website",
     "locale": "ar_AR",
@@ -3119,8 +3119,8 @@ export default {
     }
   },
   "ar/png-to-pdf": {
-    "title": "PNG إلى PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "حوّل صور PNG إلى مستند PDF",
+    "title": "PNG إلى PDF — صفحة لكل صورة | DocTrim",
+    "description": "اجمع صور PNG في ملف PDF واحد، صفحة لكل صورة، بمقاس الصفحة والاتجاه الذي تختاره. مجاني، بلا تسجيل وبلا علامة مائية.",
     "image": "/og/ar-png-to-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -3228,8 +3228,8 @@ export default {
     }
   },
   "ar/ppt-to-pdf": {
-    "title": "PowerPoint إلى PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "حوّل عروض PowerPoint إلى PDF",
+    "title": "PPT إلى PDF — الشرائح بترتيبها | DocTrim",
+    "description": "حوّل عروض PPT وPPTX إلى PDF والشرائح بترتيبها، جاهزة للإرسال أو الطباعة. مجاني أونلاين، بلا تسجيل وبلا علامة مائية.",
     "image": "/og/ar-ppt-to-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -3381,8 +3381,8 @@ export default {
     }
   },
   "ar/protect-pdf": {
-    "title": "حماية PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "أضف كلمة مرور وشفّر ملفك",
+    "title": "حماية PDF — كلمة مرور للملف | DocTrim",
+    "description": "أضف كلمة مرور حتى لا يُفتح ملف PDF إلا لمن تعطيه إياها. التشفير على سيرفرنا، والملف يُحذف فورًا بعد التنزيل.",
     "image": "/og/ar-protect-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -3490,8 +3490,8 @@ export default {
     }
   },
   "ar/rotate-pdf": {
-    "title": "تدوير PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "دوّر صفحات PDF بمقدار 90° أو 180° أو 270°",
+    "title": "تدوير PDF — صحّح الصفحات المائلة | DocTrim",
+    "description": "دوّر كل الصفحات أو المائلة منها فقط بـ90 أو 180 أو 270 درجة، واحفظ الاتجاه الجديد بشكل دائم. مجاني بلا تسجيل.",
     "image": "/og/ar-rotate-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -3599,8 +3599,8 @@ export default {
     }
   },
   "ar/sign-pdf": {
-    "title": "توقيع PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "أنشئ توقيعاً إلكترونياً ووقّع مستنداتك",
+    "title": "توقيع PDF — ارسم أو اكتب توقيعك | DocTrim",
+    "description": "ارسم توقيعك أو اكتبه أو ارفع صورته، وضعه في أي صفحة. وقّع العقود والاستمارات داخل المتصفح بلا حساب وبلا علامة مائية.",
     "image": "/og/ar-sign-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -3708,8 +3708,8 @@ export default {
     }
   },
   "ar/split-pdf": {
-    "title": "تقسيم PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "استخرج الصفحات أو قسّم الملف إلى ملفات منفصلة",
+    "title": "تقسيم PDF — بمجال صفحات أو بملفات | DocTrim",
+    "description": "قسّم ملف PDF إلى ملفات منفصلة بمجال الصفحات، أو استخرج الصفحات التي تحتاجها في مستند جديد. مجاني وبدون رفع.",
     "image": "/og/ar-split-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -3861,8 +3861,8 @@ export default {
     }
   },
   "ar/unlock-pdf": {
-    "title": "إزالة حماية PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "أزل كلمة المرور من ملف PDF",
+    "title": "إزالة حماية PDF — بكلمة المرور المعروفة | DocTrim",
+    "description": "أزل كلمة المرور من ملف PDF تملكه ليُفتح بلا مطالبة. يجري العمل على سيرفرنا، ويُحذف الملف فورًا بعد التنزيل.",
     "image": "/og/ar-unlock-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -3970,8 +3970,8 @@ export default {
     }
   },
   "ar/watermark-pdf": {
-    "title": "علامة مائية — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "اطبع نصاً فوق صفحات PDF",
+    "title": "علامة مائية على PDF | DocTrim",
+    "description": "اطبع نصًا أو صورة على كل صفحة، مائلًا أو مكرّرًا أو في الوسط، بالشفافية والحجم الذي تختاره. مجاني بلا تسجيل.",
     "image": "/og/ar-watermark-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -4079,8 +4079,8 @@ export default {
     }
   },
   "ar/word-to-pdf": {
-    "title": "Word إلى PDF — أداة PDF مجانية أونلاين | DocTrim",
-    "description": "حوّل مستندات Word إلى PDF",
+    "title": "Word إلى PDF — الخطوط والجداول تبقى | DocTrim",
+    "description": "حوّل ملفات DOC وDOCX إلى PDF مع بقاء الخطوط والجداول والصور في مواضعها. مجاني أونلاين، بلا تسجيل وبلا علامة مائية.",
     "image": "/og/ar-word-to-pdf.png",
     "type": "website",
     "locale": "ar_AR",
@@ -4230,8 +4230,8 @@ export default {
     }
   },
   "blog/a4-vs-letter-page-size": {
-    "title": "A4 vs Letter: why your PDF prints with white edges — DocTrim Blog",
-    "description": "Page size, margins and the difference between cropping and scaling — the measurements behind the white border on your printout, explained in points and inches.",
+    "title": "A4 vs Letter: why your PDF prints with white edges",
+    "description": "Page size, margins and the difference between cropping and scaling — the measurements behind the white border on your printout, explained in points and…",
     "image": "/og/blog-a4-vs-letter-page-size.png",
     "type": "article",
     "published": "2026-10-11",
@@ -4302,8 +4302,8 @@ export default {
     }
   },
   "blog/black-boxes-are-not-redaction": {
-    "title": "Black boxes aren't redaction: how redacted PDFs still leak — DocTrim Blog",
-    "description": "Drawing a rectangle over a name does not remove it. Here is where hidden text, metadata and stale revisions hide in a PDF — and how to check your own file before you send it.",
+    "title": "Black boxes aren't redaction: how redacted PDFs still leak",
+    "description": "Drawing a rectangle over a name does not remove it. Here is where hidden text, metadata and stale revisions hide in a PDF — and how to check your own file…",
     "image": "/og/blog-black-boxes-are-not-redaction.png",
     "type": "article",
     "published": "2026-11-14",
@@ -4374,7 +4374,7 @@ export default {
     }
   },
   "blog/edit-text-in-a-pdf": {
-    "title": "Editing text inside a PDF: what actually changes (and what doesn't) — DocTrim Blog",
+    "title": "Editing text in a PDF: what really changes — DocTrim",
     "description": "A PDF is a page description, not a paragraph. Here is what happens when you retype a line in a PDF editor, and the cases where a clean edit is not possible.",
     "image": "/og/blog-edit-text-in-a-pdf.png",
     "type": "article",
@@ -4446,8 +4446,8 @@ export default {
     }
   },
   "blog/jpg-to-pdf-dpi-and-page-size": {
-    "title": "JPG to PDF: page size, DPI, and why your scans look soft — DocTrim Blog",
-    "description": "Converting photos to PDF is easy; making the result printable, legible and correctly sized is arithmetic. Here is the maths that decides whether a page looks sharp.",
+    "title": "JPG to PDF: page size, DPI, and why your scans look soft",
+    "description": "Converting photos to PDF is easy; making the result printable, legible and correctly sized is arithmetic. Here is the maths that decides whether a page looks…",
     "image": "/og/blog-jpg-to-pdf-dpi-and-page-size.png",
     "type": "article",
     "published": "2026-10-27",
@@ -4518,8 +4518,8 @@ export default {
     }
   },
   "blog/merging-pdfs-what-gets-lost": {
-    "title": "Merging PDFs: page order, mixed page sizes, and what quietly gets lost — DocTrim Blog",
-    "description": "Combining files looks trivial and usually is — until bookmarks, form fields or a password get in the way. What a merge keeps, what it drops, and how to check the result.",
+    "title": "Merging PDFs: what quietly gets lost — DocTrim",
+    "description": "Combining files looks trivial and usually is — until bookmarks, form fields or a password get in the way. What a merge keeps, what it drops, and how to check…",
     "image": "/og/blog-merging-pdfs-what-gets-lost.png",
     "type": "article",
     "published": "2026-11-03",
@@ -4590,7 +4590,7 @@ export default {
     }
   },
   "blog/pdf-under-two-megabytes": {
-    "title": "The 2 MB upload limit: getting a PDF under it without wrecking it — DocTrim Blog",
+    "title": "Getting a PDF under 2 MB without wrecking it — DocTrim",
     "description": "Every portal has a size cap and no guidance beyond it. Here is the order of fixes that actually works — and the ones that quietly destroy your document.",
     "image": "/og/blog-pdf-under-two-megabytes.png",
     "type": "article",
@@ -4662,8 +4662,8 @@ export default {
     }
   },
   "blog/photo-to-id-document-pdf": {
-    "title": "From phone photo to an ID photo PDF that gets accepted — DocTrim Blog",
-    "description": "Photo booths and offices check the millimetres, the dpi and the head size — not how flattering the picture is. A practical guide to shooting and exporting an ID photo on a phone.",
+    "title": "From phone photo to an ID photo PDF that gets accepted",
+    "description": "Photo booths and offices check the millimetres, the dpi and the head size — not how flattering the picture is. A practical guide to shooting and exporting an…",
     "image": "/og/blog-photo-to-id-document-pdf.png",
     "type": "article",
     "published": "2026-12-07",
@@ -4734,8 +4734,8 @@ export default {
     }
   },
   "blog/splitting-a-pdf-for-uploads": {
-    "title": "When the form wants five files, not one: splitting a PDF properly — DocTrim Blog",
-    "description": "Applying for a job, a visa or a university place usually means one attachment per document. Splitting a bundle is easy — doing it without losing the text layer, the page numbers or the signature is not.",
+    "title": "Splitting a PDF when a form wants five files — DocTrim",
+    "description": "Applying for a job, a visa or a university place usually means one attachment per document. Splitting a bundle is easy — doing it without losing the text…",
     "image": "/og/blog-splitting-a-pdf-for-uploads.png",
     "type": "article",
     "published": "2026-12-07",
@@ -4806,7 +4806,7 @@ export default {
     }
   },
   "blog/what-makes-an-e-signature-valid": {
-    "title": "What actually makes an electronic signature valid? — DocTrim Blog",
+    "title": "What actually makes an electronic signature valid?",
     "description": "A drawn signature on a PDF is a picture. Whether it binds anyone depends on intent, consent, attribution and the record around it. A plain-English guide.",
     "image": "/og/blog-what-makes-an-e-signature-valid.png",
     "type": "article",
@@ -4878,8 +4878,8 @@ export default {
     }
   },
   "blog/why-your-pdf-is-40mb": {
-    "title": "Why your PDF is 40 MB — and what compression actually removes — DocTrim Blog",
-    "description": "A PDF's size is almost never the words. It is the images, the fonts and the way the file was saved. Here is how to shrink one without turning your document into a photo.",
+    "title": "Why your PDF is 40 MB — and what compression removes",
+    "description": "A PDF's size is almost never the words. It is the images, the fonts and the way the file was saved. Here is how to shrink one without turning your document…",
     "image": "/og/blog-why-your-pdf-is-40mb.png",
     "type": "article",
     "published": "2026-11-09",
@@ -4950,8 +4950,8 @@ export default {
     }
   },
   "compress-pdf": {
-    "title": "Compress PDF — Free Online PDF Tool | DocTrim",
-    "description": "Reduce the size of your PDF without losing quality",
+    "title": "Compress PDF without ruining text | DocTrim",
+    "description": "Shrink a PDF without turning pages into images: text stays selectable, links keep working, and the smaller file is what you download.",
     "image": "/og/compress-pdf.png",
     "type": "website",
     "jsonld": [
@@ -4964,7 +4964,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/compress-pdf",
-        "description": "Reduce the size of your PDF without losing quality",
+        "description": "Shrink a PDF without turning pages into images: text stays selectable, links keep working, and the smaller file is what you download.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -5100,8 +5100,8 @@ export default {
     }
   },
   "crop-pdf": {
-    "title": "Crop PDF — Free Online PDF Tool | DocTrim",
-    "description": "Trim unwanted margins from your PDF pages",
+    "title": "Crop PDF — trim margins on every page | DocTrim",
+    "description": "Trim white margins and crop every page to the same box, with a live preview before you download. Free, in your browser, no upload.",
     "image": "/og/crop-pdf.png",
     "type": "website",
     "jsonld": [
@@ -5114,7 +5114,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/crop-pdf",
-        "description": "Trim unwanted margins from your PDF pages",
+        "description": "Trim white margins and crop every page to the same box, with a live preview before you download. Free, in your browser, no upload.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -5208,8 +5208,8 @@ export default {
     }
   },
   "delete-pdf-pages": {
-    "title": "Delete PDF Pages — Free Online PDF Tool | DocTrim",
-    "description": "Remove unwanted pages from a PDF",
+    "title": "Delete pages from a PDF | DocTrim",
+    "description": "Remove the pages you do not need from a PDF and keep the rest in order. Free, in your browser — the file never leaves your device.",
     "image": "/og/delete-pdf-pages.png",
     "type": "website",
     "jsonld": [
@@ -5222,7 +5222,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/delete-pdf-pages",
-        "description": "Remove unwanted pages from a PDF",
+        "description": "Remove the pages you do not need from a PDF and keep the rest in order. Free, in your browser — the file never leaves your device.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -5316,8 +5316,8 @@ export default {
     }
   },
   "edit-pdf": {
-    "title": "Edit PDF — rewrite text, add anything, sign and redact | DocTrim",
-    "description": "A full PDF editor: rewrite existing text, add text, images, shapes and signatures, highlight or redact, then download. Text rewrites run on our server; everything else stays in your browser.",
+    "title": "Edit PDF — rewrite text, sign, redact | DocTrim",
+    "description": "Rewrite existing text, add text boxes, images, shapes or signatures, and redact anything sensitive — then download the edited PDF.",
     "image": "/og/edit-pdf.png",
     "type": "website",
     "jsonld": [
@@ -5330,7 +5330,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/edit-pdf",
-        "description": "A full PDF editor: rewrite existing text, add text, images, shapes and signatures, highlight or redact, then download. Text rewrites run on our server; everything else stays in your browser.",
+        "description": "Rewrite existing text, add text boxes, images, shapes or signatures, and redact anything sensitive — then download the edited PDF.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -5424,8 +5424,8 @@ export default {
     }
   },
   "excel-to-pdf": {
-    "title": "Excel to PDF — Free Online PDF Tool | DocTrim",
-    "description": "Convert Excel spreadsheets to PDF",
+    "title": "Excel to PDF — sheet layout preserved | DocTrim",
+    "description": "Convert XLS and XLSX spreadsheets to PDF with the sheet layout preserved. Set the print area in Excel first for clean pages.",
     "image": "/og/excel-to-pdf.png",
     "type": "website",
     "jsonld": [
@@ -5438,7 +5438,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/excel-to-pdf",
-        "description": "Convert Excel spreadsheets to PDF",
+        "description": "Convert XLS and XLSX spreadsheets to PDF with the sheet layout preserved. Set the print area in Excel first for clean pages.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -5532,8 +5532,8 @@ export default {
     }
   },
   "extract-pdf-pages": {
-    "title": "Extract PDF Pages — Free Online PDF Tool | DocTrim",
-    "description": "Pull selected pages into a new PDF",
+    "title": "Extract pages from a PDF | DocTrim",
+    "description": "Pull selected pages out of a PDF into a new document while the original stays untouched. Free, in your browser, no sign-up.",
     "image": "/og/extract-pdf-pages.png",
     "type": "website",
     "jsonld": [
@@ -5546,7 +5546,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/extract-pdf-pages",
-        "description": "Pull selected pages into a new PDF",
+        "description": "Pull selected pages out of a PDF into a new document while the original stays untouched. Free, in your browser, no sign-up.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -5640,8 +5640,8 @@ export default {
     }
   },
   "flatten-pdf": {
-    "title": "Flatten PDF — Free Online PDF Tool | DocTrim",
-    "description": "Merge layers and annotations into one",
+    "title": "Flatten PDF — lock fields and marks | DocTrim",
+    "description": "Flatten form fields and annotations into the page content so a filled PDF cannot be edited back. Free, no sign-up, no watermark.",
     "image": "/og/flatten-pdf.png",
     "type": "website",
     "jsonld": [
@@ -5654,7 +5654,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/flatten-pdf",
-        "description": "Merge layers and annotations into one",
+        "description": "Flatten form fields and annotations into the page content so a filled PDF cannot be edited back. Free, no sign-up, no watermark.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -5749,7 +5749,7 @@ export default {
   },
   "help": {
     "title": "Help Center — DocTrim",
-    "description": "Answers to common questions about DocTrim: how tools work, which ones use our server, where your files are processed, file limits, privacy and analytics, troubleshooting, and how the site stays free.",
+    "description": "Answers to common questions about DocTrim: how the tools work, which ones use our server, file limits, privacy, analytics and how the site stays free.",
     "image": "/og/help.png",
     "type": "website",
     "jsonld": [
@@ -5757,7 +5757,7 @@ export default {
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Help Center — DocTrim",
-        "description": "Answers to common questions about DocTrim: how tools work, which ones use our server, where your files are processed, file limits, privacy and analytics, troubleshooting, and how the site stays free.",
+        "description": "Answers to common questions about DocTrim: how the tools work, which ones use our server, file limits, privacy, analytics and how the site stays free.",
         "url": "https://doctrim.com/help",
         "isPartOf": {
           "@type": "WebSite",
@@ -5790,8 +5790,8 @@ export default {
     }
   },
   "jpg-to-pdf": {
-    "title": "JPG to PDF — Free Online PDF Tool | DocTrim",
-    "description": "Transform JPG, PNG, BMP, GIF, and TIFF images to PDF",
+    "title": "JPG to PDF — page size and DPI you choose | DocTrim",
+    "description": "Turn JPG, PNG, TIFF, BMP or GIF images into one PDF. Set page size, orientation and margins so the result prints cleanly.",
     "image": "/og/jpg-to-pdf.png",
     "type": "website",
     "jsonld": [
@@ -5804,7 +5804,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/jpg-to-pdf",
-        "description": "Transform JPG, PNG, BMP, GIF, and TIFF images to PDF",
+        "description": "Turn JPG, PNG, TIFF, BMP or GIF images into one PDF. Set page size, orientation and margins so the result prints cleanly.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -5898,8 +5898,8 @@ export default {
     }
   },
   "merge-pdf": {
-    "title": "Merge PDF — Free Online PDF Tool | DocTrim",
-    "description": "Combine multiple PDFs into one unified document",
+    "title": "Merge PDF — combine files in your order | DocTrim",
+    "description": "Combine several PDFs into one document, drag pages into the order you want and download it. Free, no sign-up, nothing uploaded.",
     "image": "/og/merge-pdf.png",
     "type": "website",
     "jsonld": [
@@ -5912,7 +5912,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/merge-pdf",
-        "description": "Combine multiple PDFs into one unified document",
+        "description": "Combine several PDFs into one document, drag pages into the order you want and download it. Free, no sign-up, nothing uploaded.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -6006,8 +6006,8 @@ export default {
     }
   },
   "number-pages": {
-    "title": "Number Pages — Free Online PDF Tool | DocTrim",
-    "description": "Add page numbers to a PDF",
+    "title": "Number pages — add page numbers to PDF | DocTrim",
+    "description": "Add page numbers to a PDF in the corner or centre you pick, starting from any number. Free, in your browser, no sign-up required.",
     "image": "/og/number-pages.png",
     "type": "website",
     "jsonld": [
@@ -6020,7 +6020,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/number-pages",
-        "description": "Add page numbers to a PDF",
+        "description": "Add page numbers to a PDF in the corner or centre you pick, starting from any number. Free, in your browser, no sign-up required.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -6114,8 +6114,8 @@ export default {
     }
   },
   "organize-pdf": {
-    "title": "Organize PDF — Free Online PDF Tool | DocTrim",
-    "description": "Reorder, rotate and delete pages visually",
+    "title": "Organize PDF — reorder pages visually | DocTrim",
+    "description": "Reorder, rotate and delete pages on a visual grid of thumbnails, then save the new page order. Free, in your browser, no upload.",
     "image": "/og/organize-pdf.png",
     "type": "website",
     "jsonld": [
@@ -6128,7 +6128,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/organize-pdf",
-        "description": "Reorder, rotate and delete pages visually",
+        "description": "Reorder, rotate and delete pages on a visual grid of thumbnails, then save the new page order. Free, in your browser, no upload.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -6222,8 +6222,8 @@ export default {
     }
   },
   "pdf-ocr": {
-    "title": "PDF OCR — Free Online PDF Tool | DocTrim",
-    "description": "Make scanned PDFs searchable and selectable",
+    "title": "PDF OCR — make scans searchable | DocTrim",
+    "description": "Make a scanned PDF searchable: OCR reads the page image and adds a real text layer in English and Arabic, so copying and search work.",
     "image": "/og/pdf-ocr.png",
     "type": "website",
     "jsonld": [
@@ -6236,7 +6236,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/pdf-ocr",
-        "description": "Make scanned PDFs searchable and selectable",
+        "description": "Make a scanned PDF searchable: OCR reads the page image and adds a real text layer in English and Arabic, so copying and search work.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -6330,8 +6330,8 @@ export default {
     }
   },
   "pdf-reader": {
-    "title": "PDF Reader — Free Online PDF Tool | DocTrim",
-    "description": "Read and view your PDF in the browser",
+    "title": "PDF Reader — open PDFs in the browser | DocTrim",
+    "description": "Open a PDF in a clean reader with page thumbnails, zoom and search — no plugins, no account. Everything stays on your device.",
     "image": "/og/pdf-reader.png",
     "type": "website",
     "jsonld": [
@@ -6344,7 +6344,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/pdf-reader",
-        "description": "Read and view your PDF in the browser",
+        "description": "Open a PDF in a clean reader with page thumbnails, zoom and search — no plugins, no account. Everything stays on your device.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -6438,8 +6438,8 @@ export default {
     }
   },
   "pdf-to-excel": {
-    "title": "PDF to Excel — Free Online PDF Tool | DocTrim",
-    "description": "Extract tables from PDFs into Excel spreadsheets",
+    "title": "PDF to Excel — real rows and columns | DocTrim",
+    "description": "Pull tables out of a PDF into a real Excel workbook with rows and columns you can sort and edit. Free, no sign-up, no watermark.",
     "image": "/og/pdf-to-excel.png",
     "type": "website",
     "jsonld": [
@@ -6452,7 +6452,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/pdf-to-excel",
-        "description": "Extract tables from PDFs into Excel spreadsheets",
+        "description": "Pull tables out of a PDF into a real Excel workbook with rows and columns you can sort and edit. Free, no sign-up, no watermark.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -6546,8 +6546,8 @@ export default {
     }
   },
   "pdf-to-jpg": {
-    "title": "PDF to JPG — Free Online PDF Tool | DocTrim",
-    "description": "Convert each PDF page into a JPG image",
+    "title": "PDF to JPG — export pages as images | DocTrim",
+    "description": "Export every PDF page as a JPG at the resolution you pick, then download them one at a time or all together in a zip.",
     "image": "/og/pdf-to-jpg.png",
     "type": "website",
     "jsonld": [
@@ -6560,7 +6560,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/pdf-to-jpg",
-        "description": "Convert each PDF page into a JPG image",
+        "description": "Export every PDF page as a JPG at the resolution you pick, then download them one at a time or all together in a zip.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -6654,8 +6654,8 @@ export default {
     }
   },
   "pdf-to-png": {
-    "title": "PDF to PNG — Free Online PDF Tool | DocTrim",
-    "description": "Convert each PDF page into a PNG image",
+    "title": "PDF to PNG — lossless page export | DocTrim",
+    "description": "Convert PDF pages to lossless PNG images: sharp text, flat backgrounds, and a zip with every page. Free, no sign-up, no watermark.",
     "image": "/og/pdf-to-png.png",
     "type": "website",
     "jsonld": [
@@ -6668,7 +6668,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/pdf-to-png",
-        "description": "Convert each PDF page into a PNG image",
+        "description": "Convert PDF pages to lossless PNG images: sharp text, flat backgrounds, and a zip with every page. Free, no sign-up, no watermark.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -6762,8 +6762,8 @@ export default {
     }
   },
   "pdf-to-ppt": {
-    "title": "PDF to PPT — Free Online PDF Tool | DocTrim",
-    "description": "Turn PDF pages into PowerPoint slides",
+    "title": "PDF to PPT — one slide per page | DocTrim",
+    "description": "Turn each PDF page into a PowerPoint slide you can present or edit. Page order and aspect ratio are kept. Free, no account needed.",
     "image": "/og/pdf-to-ppt.png",
     "type": "website",
     "jsonld": [
@@ -6776,7 +6776,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/pdf-to-ppt",
-        "description": "Turn PDF pages into PowerPoint slides",
+        "description": "Turn each PDF page into a PowerPoint slide you can present or edit. Page order and aspect ratio are kept. Free, no account needed.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -6870,8 +6870,8 @@ export default {
     }
   },
   "pdf-to-word": {
-    "title": "PDF to Word — Free Online PDF Tool | DocTrim",
-    "description": "Convert PDFs to editable Word documents",
+    "title": "PDF to Word — keep layout and tables | DocTrim",
+    "description": "Turn a PDF into an editable Word document with the original layout, tables and headings intact. Free, no sign-up, no watermark added.",
     "image": "/og/pdf-to-word.png",
     "type": "website",
     "jsonld": [
@@ -6884,7 +6884,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/pdf-to-word",
-        "description": "Convert PDFs to editable Word documents",
+        "description": "Turn a PDF into an editable Word document with the original layout, tables and headings intact. Free, no sign-up, no watermark added.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -7020,8 +7020,8 @@ export default {
     }
   },
   "png-to-pdf": {
-    "title": "PNG to PDF — Free Online PDF Tool | DocTrim",
-    "description": "Convert PNG images to a PDF document",
+    "title": "PNG to PDF — one page per image | DocTrim",
+    "description": "Combine PNG images into one PDF, one page per image, with the page size and orientation you choose. Free, no sign-up, no watermark.",
     "image": "/og/png-to-pdf.png",
     "type": "website",
     "jsonld": [
@@ -7034,7 +7034,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/png-to-pdf",
-        "description": "Convert PNG images to a PDF document",
+        "description": "Combine PNG images into one PDF, one page per image, with the page size and orientation you choose. Free, no sign-up, no watermark.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -7128,8 +7128,8 @@ export default {
     }
   },
   "ppt-to-pdf": {
-    "title": "PPT to PDF — Free Online PDF Tool | DocTrim",
-    "description": "Convert PowerPoint presentations to PDF",
+    "title": "PPT to PDF — slides in order | DocTrim",
+    "description": "Convert PPT and PPTX presentations to PDF with slides in order, ready to send or print. Free, online, no sign-up, no watermark.",
     "image": "/og/ppt-to-pdf.png",
     "type": "website",
     "jsonld": [
@@ -7142,7 +7142,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/ppt-to-pdf",
-        "description": "Convert PowerPoint presentations to PDF",
+        "description": "Convert PPT and PPTX presentations to PDF with slides in order, ready to send or print. Free, online, no sign-up, no watermark.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -7237,7 +7237,7 @@ export default {
   },
   "privacy": {
     "title": "Privacy Policy — DocTrim",
-    "description": "How DocTrim handles your files and data: browser-side processing, short-lived server jobs, first-party analytics without cookies, and the cookies used by advertising.",
+    "description": "How DocTrim handles your files: browser-side processing, short-lived server jobs, cookieless first-party analytics, and the cookies advertising uses.",
     "image": "/og/privacy.png",
     "type": "website",
     "jsonld": [
@@ -7245,7 +7245,7 @@ export default {
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Privacy Policy — DocTrim",
-        "description": "How DocTrim handles your files and data: browser-side processing, short-lived server jobs, first-party analytics without cookies, and the cookies used by advertising.",
+        "description": "How DocTrim handles your files: browser-side processing, short-lived server jobs, cookieless first-party analytics, and the cookies advertising uses.",
         "url": "https://doctrim.com/privacy",
         "isPartOf": {
           "@type": "WebSite",
@@ -7278,8 +7278,8 @@ export default {
     }
   },
   "protect-pdf": {
-    "title": "Protect PDF — Free Online PDF Tool | DocTrim",
-    "description": "Add a password and encrypt your PDF",
+    "title": "Protect PDF — password protection | DocTrim",
+    "description": "Add a password so a PDF only opens for the people you give it to. Encrypted on our server and deleted right after the download.",
     "image": "/og/protect-pdf.png",
     "type": "website",
     "jsonld": [
@@ -7292,7 +7292,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/protect-pdf",
-        "description": "Add a password and encrypt your PDF",
+        "description": "Add a password so a PDF only opens for the people you give it to. Encrypted on our server and deleted right after the download.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -7386,8 +7386,8 @@ export default {
     }
   },
   "rotate-pdf": {
-    "title": "Rotate PDF — Free Online PDF Tool | DocTrim",
-    "description": "Rotate PDF pages 90°, 180° or 270°",
+    "title": "Rotate PDF — fix sideways pages | DocTrim",
+    "description": "Rotate all pages or only the sideways ones by 90°, 180° or 270°, and save the new orientation permanently. Free, no sign-up.",
     "image": "/og/rotate-pdf.png",
     "type": "website",
     "jsonld": [
@@ -7400,7 +7400,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/rotate-pdf",
-        "description": "Rotate PDF pages 90°, 180° or 270°",
+        "description": "Rotate all pages or only the sideways ones by 90°, 180° or 270°, and save the new orientation permanently. Free, no sign-up.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -7494,8 +7494,8 @@ export default {
     }
   },
   "sign-pdf": {
-    "title": "Sign PDF — Free Online PDF Tool | DocTrim",
-    "description": "Create an electronic signature and sign your documents",
+    "title": "Sign PDF — draw, type or upload a signature | DocTrim",
+    "description": "Draw, type or upload a signature and place it on any page. Sign contracts and forms in the browser — no account, no watermark.",
     "image": "/og/sign-pdf.png",
     "type": "website",
     "jsonld": [
@@ -7508,7 +7508,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/sign-pdf",
-        "description": "Create an electronic signature and sign your documents",
+        "description": "Draw, type or upload a signature and place it on any page. Sign contracts and forms in the browser — no account, no watermark.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -7602,8 +7602,8 @@ export default {
     }
   },
   "split-pdf": {
-    "title": "Split PDF — Free Online PDF Tool | DocTrim",
-    "description": "Extract pages or split a PDF into separate files",
+    "title": "Split PDF — by page range or file | DocTrim",
+    "description": "Split a PDF into separate files by page range, or pull out just the pages you need as a new document. Free, in your browser, no upload.",
     "image": "/og/split-pdf.png",
     "type": "website",
     "jsonld": [
@@ -7616,7 +7616,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/split-pdf",
-        "description": "Extract pages or split a PDF into separate files",
+        "description": "Split a PDF into separate files by page range, or pull out just the pages you need as a new document. Free, in your browser, no upload.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -7752,8 +7752,8 @@ export default {
     }
   },
   "unlock-pdf": {
-    "title": "Unlock PDF — Free Online PDF Tool | DocTrim",
-    "description": "Remove a password from a PDF",
+    "title": "Unlock PDF — remove a known password | DocTrim",
+    "description": "Remove the password from a PDF you own so it opens without a prompt. Runs on our server; the file is deleted right after.",
     "image": "/og/unlock-pdf.png",
     "type": "website",
     "jsonld": [
@@ -7766,7 +7766,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/unlock-pdf",
-        "description": "Remove a password from a PDF",
+        "description": "Remove the password from a PDF you own so it opens without a prompt. Runs on our server; the file is deleted right after.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -7860,8 +7860,8 @@ export default {
     }
   },
   "watermark-pdf": {
-    "title": "Watermark PDF — Free Online PDF Tool | DocTrim",
-    "description": "Stamp text over your PDF pages",
+    "title": "Watermark PDF — text or image stamp | DocTrim",
+    "description": "Stamp text or an image across every page — diagonal, tiled or centred — with the opacity and size you choose. Free, no sign-up.",
     "image": "/og/watermark-pdf.png",
     "type": "website",
     "jsonld": [
@@ -7874,7 +7874,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/watermark-pdf",
-        "description": "Stamp text over your PDF pages",
+        "description": "Stamp text or an image across every page — diagonal, tiled or centred — with the opacity and size you choose. Free, no sign-up.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -7968,8 +7968,8 @@ export default {
     }
   },
   "word-to-pdf": {
-    "title": "Word to PDF — Free Online PDF Tool | DocTrim",
-    "description": "Convert Word documents to PDF",
+    "title": "Word to PDF — fonts and tables kept | DocTrim",
+    "description": "Convert DOC and DOCX files to PDF with fonts, tables and images kept in place. Free, online, no sign-up, no watermark, no install.",
     "image": "/og/word-to-pdf.png",
     "type": "website",
     "jsonld": [
@@ -7982,7 +7982,7 @@ export default {
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "url": "https://doctrim.com/word-to-pdf",
-        "description": "Convert Word documents to PDF",
+        "description": "Convert DOC and DOCX files to PDF with fonts, tables and images kept in place. Free, online, no sign-up, no watermark, no install.",
         "offers": {
           "@type": "Offer",
           "price": "0",

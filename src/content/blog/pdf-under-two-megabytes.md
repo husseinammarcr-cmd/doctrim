@@ -1,5 +1,6 @@
 ---
 title: "The 2 MB upload limit: getting a PDF under it without wrecking it"
+seoTitle: "Getting a PDF under 2 MB without wrecking it"
 description: "Every portal has a size cap and no guidance beyond it. Here is the order of fixes that actually works — and the ones that quietly destroy your document."
 date: "2026-12-07"
 category: "How-to"

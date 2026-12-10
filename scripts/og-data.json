@@ -4,163 +4,163 @@
     {
       "slug": "pdf-to-word",
       "name": "PDF to Word",
-      "desc": "Convert PDFs to editable Word documents",
+      "desc": "Turn a PDF into an editable Word document with the original layout, tables and headings intact. Free, no sign-up, no watermark added.",
       "color": "#2B8FE3"
     },
     {
       "slug": "merge-pdf",
       "name": "Merge PDF",
-      "desc": "Combine multiple PDFs into one unified document",
+      "desc": "Combine several PDFs into one document, drag pages into the order you want and download it. Free, no sign-up, nothing uploaded.",
       "color": "#8B48FE"
     },
     {
       "slug": "jpg-to-pdf",
       "name": "JPG to PDF",
-      "desc": "Transform JPG, PNG, BMP, GIF, and TIFF images to PDF",
+      "desc": "Turn JPG, PNG, TIFF, BMP or GIF images into one PDF. Set page size, orientation and margins so the result prints cleanly.",
       "color": "#FF8E00"
     },
     {
       "slug": "sign-pdf",
       "name": "Sign PDF",
-      "desc": "Create an electronic signature and sign your documents",
+      "desc": "Draw, type or upload a signature and place it on any page. Sign contracts and forms in the browser — no account, no watermark.",
       "color": "#CA41FC"
     },
     {
       "slug": "edit-pdf",
       "name": "Edit PDF",
-      "desc": "A full PDF editor: rewrite existing text, add text, images, shapes and signatures, highlight or redact, then download. Text rewrites run on our server; everything else stays in your browser.",
+      "desc": "Rewrite existing text, add text boxes, images, shapes or signatures, and redact anything sensitive — then download the edited PDF.",
       "color": "#00C0FF"
     },
     {
       "slug": "compress-pdf",
       "name": "Compress PDF",
-      "desc": "Reduce the size of your PDF without losing quality",
+      "desc": "Shrink a PDF without turning pages into images: text stays selectable, links keep working, and the smaller file is what you download.",
       "color": "#FF5400"
     },
     {
       "slug": "pdf-to-jpg",
       "name": "PDF to JPG",
-      "desc": "Convert each PDF page into a JPG image",
+      "desc": "Export every PDF page as a JPG at the resolution you pick, then download them one at a time or all together in a zip.",
       "color": "#FF8E00"
     },
     {
       "slug": "pdf-to-png",
       "name": "PDF to PNG",
-      "desc": "Convert each PDF page into a PNG image",
+      "desc": "Convert PDF pages to lossless PNG images: sharp text, flat backgrounds, and a zip with every page. Free, no sign-up, no watermark.",
       "color": "#FF8E00"
     },
     {
       "slug": "pdf-to-excel",
       "name": "PDF to Excel",
-      "desc": "Extract tables from PDFs into Excel spreadsheets",
+      "desc": "Pull tables out of a PDF into a real Excel workbook with rows and columns you can sort and edit. Free, no sign-up, no watermark.",
       "color": "#00D267"
     },
     {
       "slug": "pdf-to-ppt",
       "name": "PDF to PPT",
-      "desc": "Turn PDF pages into PowerPoint slides",
+      "desc": "Turn each PDF page into a PowerPoint slide you can present or edit. Page order and aspect ratio are kept. Free, no account needed.",
       "color": "#FF8E00"
     },
     {
       "slug": "pdf-ocr",
       "name": "PDF OCR",
-      "desc": "Make scanned PDFs searchable and selectable",
+      "desc": "Make a scanned PDF searchable: OCR reads the page image and adds a real text layer in English and Arabic, so copying and search work.",
       "color": "#FF5400"
     },
     {
       "slug": "word-to-pdf",
       "name": "Word to PDF",
-      "desc": "Convert Word documents to PDF",
+      "desc": "Convert DOC and DOCX files to PDF with fonts, tables and images kept in place. Free, online, no sign-up, no watermark, no install.",
       "color": "#2B8FE3"
     },
     {
       "slug": "excel-to-pdf",
       "name": "Excel to PDF",
-      "desc": "Convert Excel spreadsheets to PDF",
+      "desc": "Convert XLS and XLSX spreadsheets to PDF with the sheet layout preserved. Set the print area in Excel first for clean pages.",
       "color": "#00D267"
     },
     {
       "slug": "ppt-to-pdf",
       "name": "PPT to PDF",
-      "desc": "Convert PowerPoint presentations to PDF",
+      "desc": "Convert PPT and PPTX presentations to PDF with slides in order, ready to send or print. Free, online, no sign-up, no watermark.",
       "color": "#FF8E00"
     },
     {
       "slug": "png-to-pdf",
       "name": "PNG to PDF",
-      "desc": "Convert PNG images to a PDF document",
+      "desc": "Combine PNG images into one PDF, one page per image, with the page size and orientation you choose. Free, no sign-up, no watermark.",
       "color": "#FF8E00"
     },
     {
       "slug": "split-pdf",
       "name": "Split PDF",
-      "desc": "Extract pages or split a PDF into separate files",
+      "desc": "Split a PDF into separate files by page range, or pull out just the pages you need as a new document. Free, in your browser, no upload.",
       "color": "#8B48FE"
     },
     {
       "slug": "rotate-pdf",
       "name": "Rotate PDF",
-      "desc": "Rotate PDF pages 90°, 180° or 270°",
+      "desc": "Rotate all pages or only the sideways ones by 90°, 180° or 270°, and save the new orientation permanently. Free, no sign-up.",
       "color": "#8B48FE"
     },
     {
       "slug": "organize-pdf",
       "name": "Organize PDF",
-      "desc": "Reorder, rotate and delete pages visually",
+      "desc": "Reorder, rotate and delete pages on a visual grid of thumbnails, then save the new page order. Free, in your browser, no upload.",
       "color": "#8B48FE"
     },
     {
       "slug": "delete-pdf-pages",
       "name": "Delete PDF Pages",
-      "desc": "Remove unwanted pages from a PDF",
+      "desc": "Remove the pages you do not need from a PDF and keep the rest in order. Free, in your browser — the file never leaves your device.",
       "color": "#8B48FE"
     },
     {
       "slug": "extract-pdf-pages",
       "name": "Extract PDF Pages",
-      "desc": "Pull selected pages into a new PDF",
+      "desc": "Pull selected pages out of a PDF into a new document while the original stays untouched. Free, in your browser, no sign-up.",
       "color": "#8B48FE"
     },
     {
       "slug": "watermark-pdf",
       "name": "Watermark PDF",
-      "desc": "Stamp text over your PDF pages",
+      "desc": "Stamp text or an image across every page — diagonal, tiled or centred — with the opacity and size you choose. Free, no sign-up.",
       "color": "#00C0FF"
     },
     {
       "slug": "number-pages",
       "name": "Number Pages",
-      "desc": "Add page numbers to a PDF",
+      "desc": "Add page numbers to a PDF in the corner or centre you pick, starting from any number. Free, in your browser, no sign-up required.",
       "color": "#00D267"
     },
     {
       "slug": "crop-pdf",
       "name": "Crop PDF",
-      "desc": "Trim unwanted margins from your PDF pages",
+      "desc": "Trim white margins and crop every page to the same box, with a live preview before you download. Free, in your browser, no upload.",
       "color": "#00D267"
     },
     {
       "slug": "pdf-reader",
       "name": "PDF Reader",
-      "desc": "Read and view your PDF in the browser",
+      "desc": "Open a PDF in a clean reader with page thumbnails, zoom and search — no plugins, no account. Everything stays on your device.",
       "color": "#00D267"
     },
     {
       "slug": "protect-pdf",
       "name": "Protect PDF",
-      "desc": "Add a password and encrypt your PDF",
+      "desc": "Add a password so a PDF only opens for the people you give it to. Encrypted on our server and deleted right after the download.",
       "color": "#FF46FB"
     },
     {
       "slug": "unlock-pdf",
       "name": "Unlock PDF",
-      "desc": "Remove a password from a PDF",
+      "desc": "Remove the password from a PDF you own so it opens without a prompt. Runs on our server; the file is deleted right after.",
       "color": "#FF46FB"
     },
     {
       "slug": "flatten-pdf",
       "name": "Flatten PDF",
-      "desc": "Merge layers and annotations into one",
+      "desc": "Flatten form fields and annotations into the page content so a filled PDF cannot be edited back. Free, no sign-up, no watermark.",
       "color": "#FF46FB"
     }
   ],
@@ -250,7 +250,7 @@
     {
       "key": "help",
       "title": "Help Center",
-      "desc": "Answers to common questions about DocTrim: how tools work, which ones use our server, where your files are processed, file limits, privacy and analytics, troubleshooting, and how the site stays free."
+      "desc": "Answers to common questions about DocTrim: how the tools work, which ones use our server, file limits, privacy, analytics and how the site stays free."
     },
     {
       "key": "contact",
@@ -260,7 +260,7 @@
     {
       "key": "privacy",
       "title": "Privacy Policy",
-      "desc": "How DocTrim handles your files and data: browser-side processing, short-lived server jobs, first-party analytics without cookies, and the cookies used by advertising."
+      "desc": "How DocTrim handles your files: browser-side processing, short-lived server jobs, cookieless first-party analytics, and the cookies advertising uses."
     },
     {
       "key": "terms",

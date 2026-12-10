@@ -29,5 +29,9 @@ export const API_BASE = IS_LOCAL && ENV_BASE ? ENV_BASE : ''
 
 export function serverConfigured(): boolean {
   // Every deployed build has the /api proxy; a local preview needs VITE_API_URL.
-  return !IS_LOCAL || ENV_BASE.length > 0
+  // A production build counts even when it is served from 127.0.0.1, because
+  // scripts/prerender.py renders the production bundle on localhost — without
+  // this the prerendered HTML for every server tool said "this tool is on the
+  // way", which is what Google indexed.
+  return !IS_LOCAL || ENV_BASE.length > 0 || Boolean(import.meta.env.PROD)
 }

@@ -1,5 +1,6 @@
 ---
 title: "Why your PDF is 40 MB — and what compression actually removes"
+seoTitle: "Why your PDF is 40 MB — and what compression removes"
 description: "A PDF's size is almost never the words. It is the images, the fonts and the way the file was saved. Here is how to shrink one without turning your document into a photo."
 date: "2026-11-09"
 category: "Guides"

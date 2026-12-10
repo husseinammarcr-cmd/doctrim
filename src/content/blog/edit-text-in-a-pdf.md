@@ -1,5 +1,6 @@
 ---
 title: "Editing text inside a PDF: what actually changes (and what doesn't)"
+seoTitle: "Editing text in a PDF: what really changes"
 description: "A PDF is a page description, not a paragraph. Here is what happens when you retype a line in a PDF editor, and the cases where a clean edit is not possible."
 date: "2026-11-20"
 category: "How-to"

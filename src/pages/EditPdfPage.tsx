@@ -7,6 +7,7 @@ import EditEditor from '../components/tool/EditEditor'
 import { getTool } from '../lib/tools'
 import { fileToBytes } from '../lib/pdf/engine'
 import { usePageMeta } from '../lib/usePageMeta'
+import { toolSeo } from '../lib/toolSeo'
 import NotFound from './NotFound'
 import { useI18n } from '../i18n'
 
@@ -16,14 +17,8 @@ export default function EditPdfPage() {
   const [file, setFile] = useState<File | null>(null)
   const [bytes, setBytes] = useState<Uint8Array | null>(null)
 
-  usePageMeta(
-    isAr
-      ? 'تعديل PDF — أعد كتابة النص، أضف أي شيء، وقّع واحجب | DocTrim'
-      : 'Edit PDF — rewrite text, add anything, sign and redact | DocTrim',
-    isAr
-      ? 'محرر PDF كامل: أعد كتابة النص الموجود، وأضف نصاً وصوراً وأشكالاً وتوقيعات، ولوّن أو احجب، ثم نزّل الملف. إعادة كتابة النص تتم على سيرفرنا ليُحذف النص القديم فعلياً، وبقية التعديلات داخل متصفحك.'
-      : 'A full PDF editor: rewrite text in place, add text, images, shapes and signatures, highlight or redact, then download. Rewriting existing text runs on our server so the old words are truly replaced; everything else stays in your browser.',
-  )
+  const seo = toolSeo('edit-pdf', isAr ? 'ar' : 'en')
+  usePageMeta(seo.title, seo.description)
 
   if (!tool) return <NotFound />
 

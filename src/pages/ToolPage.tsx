@@ -10,6 +10,7 @@ import SignaturePad from '../components/tool/SignaturePad'
 import CropEditor, { type CropMarginsMm } from '../components/tool/CropEditor'
 import { getTool, type Tool } from '../lib/tools'
 import { usePageMeta } from '../lib/usePageMeta'
+import { toolSeo } from '../lib/toolSeo'
 import { serverConfigured } from '../lib/api'
 import ServerToolRunner from '../components/tool/ServerToolRunner'
 import EditPdfPage from './EditPdfPage'
@@ -70,16 +71,20 @@ export default function ToolPage() {
   const tool = getTool(slug || '')
   const { isAr, t, toolName, toolDesc } = useI18n()
 
-  // EditPdfPage owns a richer title/description for /edit-pdf.
+  // Titles and descriptions come from src/content/tool-seo.json, the same file
+  // scripts/gen-meta.mjs writes into the edge metadata map — the short `desc`
+  // field is card copy, not a search result. EditPdfPage sets its own.
+  const seo = tool ? toolSeo(tool.slug, isAr ? 'ar' : 'en') : undefined
   usePageMeta(
     !tool
       ? 'Page not found — DocTrim'
       : tool.slug === 'edit-pdf'
         ? ''
-        : isAr
-          ? `${toolName(tool)} — أداة PDF مجانية أونلاين | DocTrim`
-          : `${tool.name} — Free Online PDF Tool | DocTrim`,
-    tool && tool.slug !== 'edit-pdf' ? (isAr ? toolDesc(tool) : tool.desc) : undefined
+        : seo?.title ??
+          (isAr ? `${toolName(tool)} — أداة PDF مجانية أونلاين | DocTrim` : `${tool.name} — Free Online PDF Tool | DocTrim`),
+    tool && tool.slug !== 'edit-pdf'
+      ? seo?.description ?? (isAr ? toolDesc(tool) : tool.desc)
+      : undefined
   )
 
   if (!tool) return <NotFound />

@@ -1,5 +1,6 @@
 ---
 title: "Merging PDFs: page order, mixed page sizes, and what quietly gets lost"
+seoTitle: "Merging PDFs: what quietly gets lost"
 description: "Combining files looks trivial and usually is — until bookmarks, form fields or a password get in the way. What a merge keeps, what it drops, and how to check the result."
 date: "2026-11-03"
 category: "How-to"

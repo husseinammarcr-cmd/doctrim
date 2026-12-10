@@ -1,5 +1,6 @@
 ---
 title: "When the form wants five files, not one: splitting a PDF properly"
+seoTitle: "Splitting a PDF when a form wants five files"
 description: "Applying for a job, a visa or a university place usually means one attachment per document. Splitting a bundle is easy — doing it without losing the text layer, the page numbers or the signature is not."
 date: "2026-12-07"
 category: "How-to"

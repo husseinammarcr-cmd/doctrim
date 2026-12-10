@@ -3,16 +3,19 @@
  *
  *   ADSENSE_PUB=pub-1234567890123456 SITE_URL=https://example.com npm run ads
  *
- * With no ADSENSE_PUB nothing is written — a placeholder ads.txt is worse than
- * none, because it tells buyers this domain is not authorised.
+ * The publisher ID is committed as the default because the build runs on
+ * Cloudflare Pages with no environment variables: without it every deploy
+ * deleted ads.txt from dist and the live site lost its AdSense authorisation.
+ * Nothing is ever deleted here — an existing ads.txt stays published unless a
+ * different publisher ID is supplied.
  */
-import { writeFile, mkdir, rm } from 'node:fs/promises'
+import { writeFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const SITE = (process.env.SITE_URL || 'https://doctrim.com').replace(/\/$/, '')
-const raw = (process.env.ADSENSE_PUB || '').trim().replace(/^ca-/, '')
+const raw = (process.env.ADSENSE_PUB || 'pub-2521379140148689').trim().replace(/^ca-/, '')
 const pub = /^pub-\d{10,}$/.test(raw) ? raw : ''
 
 for (const dir of ['public', 'dist']) {
@@ -23,7 +26,8 @@ for (const dir of ['public', 'dist']) {
       `google.com, ${pub}, DIRECT, f08c47fec0942fa0\n`,
     )
   }
-  if (!pub) await rm(path.join(root, dir, 'ads.txt'), { force: true })
+  // No `rm` here: a deploy without the variable used to delete the file that
+  // was already published, which silently de-authorised every seller.
   await writeFile(path.join(root, dir, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
 }
 console.log(pub ? `ads.txt written for ${pub}` : 'ads.txt skipped (no ADSENSE_PUB)')

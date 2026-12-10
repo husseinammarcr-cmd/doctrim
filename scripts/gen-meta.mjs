@@ -56,6 +56,7 @@ for (const file of (await readdir(blogDir)).sort()) {
   posts.push({
     slug: file.replace(/\.md$/, ''),
     title: grab('title'),
+    seoTitle: grab('seoTitle'),
     description: grab('description'),
     date: grab('date'),
     category: grab('category'),
@@ -74,6 +75,7 @@ try {
     postsAr.push({
       slug: file.replace(/\.md$/, ''),
       title: grab('title'),
+      seoTitle: grab('seoTitle'),
       description: grab('description'),
       date: grab('date'),
       category: grab('category'),
@@ -88,6 +90,11 @@ postsAr.sort((a, b) => (a.date < b.date ? 1 : -1))
 // The long-form blocks that the app renders under each tool (src/lib/toolCopy.ts).
 // They live in JSON so this script can turn the FAQ into FAQPage JSON-LD
 // without duplicating a single sentence.
+// Hand-written titles and descriptions for tool pages, kept separate from the
+// short in-app `desc` field: a card needs eight words, a search result needs a
+// full sentence of 120-155 characters. Same file feeds the runtime <head>.
+const TOOL_SEO = JSON.parse(await readFile(path.join(root, 'src/content/tool-seo.json'), 'utf8'))
+
 const copyDir = path.join(root, 'src/content/tool-copy')
 const COPY = { en: {}, ar: {} }
 for (const lang of ['en', 'ar']) {
@@ -149,7 +156,7 @@ const STATIC_PAGES = [
     path: '/help',
     title: 'Help Center — DocTrim',
     description:
-      'Answers to common questions about DocTrim: how tools work, which ones use our server, where your files are processed, file limits, privacy and analytics, troubleshooting, and how the site stays free.',
+      'Answers to common questions about DocTrim: how the tools work, which ones use our server, file limits, privacy, analytics and how the site stays free.',
   },
   {
     key: 'contact',
@@ -163,7 +170,7 @@ const STATIC_PAGES = [
     path: '/privacy',
     title: 'Privacy Policy — DocTrim',
     description:
-      'How DocTrim handles your files and data: browser-side processing, short-lived server jobs, first-party analytics without cookies, and the cookies used by advertising.',
+      'How DocTrim handles your files: browser-side processing, short-lived server jobs, cookieless first-party analytics, and the cookies advertising uses.',
   },
   {
     key: 'terms',
@@ -186,11 +193,11 @@ const ORG = {
   ],
 }
 
-const toolTitle = (t) => (t.slug === 'edit-pdf' ? 'Edit PDF — rewrite text, add anything, sign and redact | DocTrim' : `${t.name} — Free Online PDF Tool | DocTrim`)
-const toolDesc = (t) =>
-  t.slug === 'edit-pdf'
-    ? 'A full PDF editor: rewrite existing text, add text, images, shapes and signatures, highlight or redact, then download. Text rewrites run on our server; everything else stays in your browser.'
-    : t.desc
+const toolTitle = (t, lang = 'en') =>
+  TOOL_SEO[t.slug]?.[lang]?.title ??
+  (lang === 'ar' ? `${arName(t.slug)} — أداة PDF مجانية أونلاين | DocTrim` : `${t.name} — Free Online PDF Tool | DocTrim`)
+const toolDesc = (t, lang = 'en') =>
+  TOOL_SEO[t.slug]?.[lang]?.description ?? (lang === 'ar' ? arDesc(t.slug) : t.desc)
 
 const meta = {}
 
@@ -281,11 +288,22 @@ for (const t of tools) {
   }
 }
 
-// blog posts
+// Search results cut a title around 60 characters and a description around
+// 158, so long headlines lose their own ending — the part that carries the
+// specific promise. Add the brand only when it still fits, and clamp the
+// description on a word boundary instead of mid-word.
+const clamp = (s = '', max = 158) => {
+  if (s.length <= max) return s
+  const cut = s.slice(0, max)
+  const brk = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf(' '), cut.lastIndexOf('، '))
+  return `${(brk > max * 0.6 ? cut.slice(0, brk) : cut).replace(/[\s,،;:—-]+$/, '')}…`
+}
+const postTitle = (title) => (title.length + 12 <= 60 ? `${title} — DocTrim` : title)
+
 for (const p of posts) {
   meta[`blog/${p.slug}`] = {
-    title: `${p.title} — DocTrim Blog`,
-    description: p.description,
+    title: postTitle(p.seoTitle ?? p.title),
+    description: clamp(p.description),
     image: `/og/blog-${p.slug}.png`,
     type: 'article',
     published: p.date,
@@ -403,8 +421,8 @@ for (const p of AR_STATIC) {
 
 for (const t of tools) {
   meta[`ar/${t.slug}`] = {
-    title: `${arName(t.slug)} — أداة PDF مجانية أونلاين | DocTrim`,
-    description: arDesc(t.slug),
+    title: toolTitle(t, 'ar'),
+    description: toolDesc(t, 'ar'),
     image: `/og/ar-${t.slug}.png`,
     type: 'website',
     locale: 'ar_AR',
@@ -440,8 +458,8 @@ for (const t of tools) {
 // Arabic blog posts
 for (const p of postsAr) {
   meta[`ar/blog/${p.slug}`] = {
-    title: `${p.title} — مدونة DocTrim`,
-    description: p.description,
+    title: (p.seoTitle ?? p.title).length + 14 <= 60 ? `${p.seoTitle ?? p.title} — مدونة DocTrim` : (p.seoTitle ?? p.title),
+    description: clamp(p.description),
     image: `/og/ar-blog-${p.slug}.png`,
     type: 'article',
     published: p.date,
