@@ -1,166 +1,244 @@
 {
   "pdf-to-word": {
-    "intro": "PDF to Word rebuilds an editable document from the text inside your PDF. The file is opened on our server, its text and images are extracted in reading order, and the result is written as a .docx you can open in Word, Pages, LibreOffice or Google Docs.",
+    "intro": "PDF to Word converts a PDF into an editable .docx, so you can change wording, restyle headings or reuse paragraphs that arrived as a locked document. The conversion reconstructs the page structure — text frames, paragraphs, columns, tables and images — and writes them into a real Word file, not a box of floating shapes. It works best on PDFs that were exported from Word or another editor, because those still contain real text and a consistent layout; a scanned page has no text at all, so the converter can only see an image and the result will be empty or nearly empty. This tool runs on the DocTrim server, which means the file is uploaded, converted and then deleted immediately.",
     "how": [
-      "Drop the PDF. It is uploaded to the conversion server, processed there, and deleted when the job finishes.",
-      "Conversion starts immediately: text runs become paragraphs, images are carried over, and the layout is rebuilt as simply as possible.",
-      "Download the .docx and fix what matters — spacing, fonts, paragraph breaks — in your own editor."
+      "Add the PDF. Conversions run on the DocTrim server because the reconstruction needs a full text-layout engine, and each file is deleted as soon as the .docx is ready.",
+      "Choose a PDF that contains real text — select a line in your reader before uploading: if you can highlight it, the converter has something to work with; if you cannot, the document is a scan.",
+      "Wait for the conversion. Most documents finish in a few seconds to a minute; a large, table-heavy report can take longer, and the tool tells you when the queue is busy.",
+      "Download the .docx and open it in Word, LibreOffice or Google Docs. Expect the body text to be editable and the overall flow to resemble the original, with tables and images placed approximately rather than pixel-perfectly.",
+      "Fix what always needs fixing: reapply your own styles, check table cell padding, and replace any substituted font. Conversion preserves content, not design intent.",
+      "If the PDF was a scan, run OCR first. The OCR tool writes a searchable text layer onto the pages, and converting that result produces a usable .docx."
     ],
     "good": [
-      "A contract or report you received as a PDF and need to edit.",
-      "Copy from a document where selecting all the text is a fight.",
-      "Turning a text-based PDF into a base you can restyle.",
-      "Extracting the wording of a form to build your own version."
+      "Updating a document you received as a PDF — a contract clause, a policy paragraph, a price list — without retyping it.",
+      "Reusing paragraphs from a report or an old proposal inside a new document.",
+      "Extracting tables from a digitally created PDF to work on their numbers in Word or Excel.",
+      "Rebuilding a document whose original source file was lost, when the PDF has a proper text layer.",
+      "Translating or re-editing a text-heavy manual where layout fidelity matters less than editable content.",
+      "Preparing a draft for someone who needs to track changes in Word, starting from a PDF-only source."
     ],
-    "limits": "This is a text conversion, not a layout clone. Multi-column pages, tables with merged cells, footnotes and floating text boxes rarely survive intact, and exact fonts are replaced by whatever your editor has. If the PDF is a scan — page images with no text layer — the Word file will contain those images, not editable text; run PDF OCR first, then convert. Check any legal or financial document against the original page by page.",
+    "limits": "The honest limitation is the source. Scanned PDFs contain no text, so conversion alone returns an empty document — OCR comes first, and OCR of poor scans will contain recognition errors. Complex layouts suffer: multi-column pages, text over images, footnotes, rotated tables and Word-generated fields come out approximately right, not exactly. Fonts that are embedded in the PDF but absent on your machine are substituted, which changes line breaks and can push content onto extra pages. Very large files are capped at 50 MB and conversions have a working time limit, so a 900-page manual should be split first. As with any automated conversion, check numbers and legal wording before you rely on them.",
     "faq": [
       {
-        "q": "Will the layout be identical?",
-        "a": "No. Word and PDF describe pages differently; expect the words in the right order with simpler formatting. Anything that was positioned by coordinates — headers, sidebars, overlapping text — is rebuilt as best it can be."
+        "q": "Why is my .docx empty?",
+        "a": "Because the PDF is a scan. A scanned page is an image; there is no text for the converter to lift. Run the PDF through OCR first to add a text layer, then convert. You can confirm this yourself by trying to select a line of text in any PDF reader — if nothing highlights, it is a scan."
       },
       {
-        "q": "Why is my Word file full of pictures?",
-        "a": "Because the PDF is a scan. There is no text to extract, so the pages are embedded as images. Run PDF OCR on the file first to create a real text layer."
+        "q": "Will the layout be exactly the same?",
+        "a": "No, and no converter can promise that. Word is a flowing document format while a PDF is a fixed page description; the goal is editable text in roughly the right structure. Expect paragraphs, headings and tables to be recognisable, with spacing and page breaks that need a quick tidy."
       },
       {
-        "q": "Are Arabic documents supported?",
-        "a": "Yes. Text is extracted with its characters intact and the right-to-left direction is preserved; complex Arabic ligatures may change font when you edit, which is an editor issue, not lost text."
+        "q": "Are tables converted properly?",
+        "a": "Simple tables usually arrive as real Word tables with editable cells. Tables with merged cells, wide rows split across pages, or cells containing images often need manual repair. If the numbers matter, check them — and for analysis, converting to Excel is often the better route."
       },
       {
-        "q": "What happens to my file on your server?",
-        "a": "It is converted in a short-lived job and deleted when the job ends; nothing is kept, indexed or reviewed by a person."
+        "q": "Why do some characters look wrong?",
+        "a": "Because the PDF embedded a font that is not available where the .docx is opened, so Word substitutes it. This changes glyph shapes, spacing and sometimes line length. Installing the original font, or restyling the document, resolves it."
+      },
+      {
+        "q": "Is my file kept on the server?",
+        "a": "No. The file is uploaded, converted, and deleted as soon as the download is ready. There is no library, no history and no copy kept for later."
+      },
+      {
+        "q": "Is there a size limit?",
+        "a": "Yes — 50 MB per file. A long, image-heavy PDF can hit that quickly. Split the document into chapters, convert them one at a time, then merge the .docx files in Word."
+      },
+      {
+        "q": "Can I convert several PDFs at once?",
+        "a": "One at a time is the reliable path. Conversions are heavy and the server queues them; uploading ten files at once makes every one of them slower and risks hitting the working time limit."
+      },
+      {
+        "q": "What about a PDF with a password?",
+        "a": "That has to be unlocked first. The converter cannot open an encrypted document, so remove the password with Unlock PDF, then convert."
       }
     ]
   },
   "pdf-to-excel": {
-    "intro": "PDF to Excel pulls tabular data out of a PDF and writes it as a spreadsheet: rows stay rows, columns stay columns, and numbers arrive as numbers you can sum instead of text you have to retype.",
+    "intro": "PDF to Excel pulls tables out of a PDF and writes them into a real .xlsx workbook, so you can total a column, sort a list or filter rows instead of retyping numbers. The converter runs a table detector over each page, finds the grid of columns and rows, and rebuilds it as worksheet cells with the header row in the first row and numbers as numbers rather than text. Each detected table gets its own sheet, named after the page and the table on it, and any page where nothing tabular is found is written out as plain text on its own sheet so you still get the content back. It is the right tool for bank statements, invoices, price lists, timetables and reports that were exported or scanned into PDF, not for a document where the numbers are part of flowing paragraphs.",
     "how": [
-      "Drop a PDF that contains a table — a bank statement, a price list, an inventory export.",
-      "The server reads the page geometry, groups text by row and column, and writes the result into a .xlsx workbook.",
-      "Open it and check the edges: merged headers, wrapped cells and multi-line addresses are where extraction usually slips."
+      "Add a PDF with visible table structure. Digital PDFs — exported from Excel, Word or an accounting system — give the cleanest result because the cells still carry real text and rulings.",
+      "Wait for the detector. It examines each page, finds horizontal and vertical rules or implied column gaps, and pulls out rows. A 40-page statement usually takes less than a minute.",
+      "Download the .xlsx and open it. You get one sheet per table, named like 'P4 T2' (page 4, second table on it), plus a 'Page N' sheet with plain text for pages that had no table.",
+      "Check the header row and the totals column first — those are where a misread column boundary shows up. If a column is shifted, the page's table probably has merged cells or a missing rule.",
+      "If the conversion looks scrambled, the PDF is likely a scan with no real text. Run OCR first to give the pages a text layer, then convert again."
     ],
     "good": [
-      "A statement you need to analyse rather than read.",
-      "A supplier price list you want to sort and compare.",
-      "A printed table from a report, destined for a spreadsheet model.",
-      "Data trapped in a PDF someone sent instead of a sheet."
+      "Turning a bank statement into a spreadsheet you can sort by date and total at the end.",
+      "Extracting an invoice or a price list into columns you can edit for a quote.",
+      "Getting last year's tables back out of a report that only exists as a PDF.",
+      "Converting a timetable, a schedule or a form's data grid into something filterable.",
+      "Pulling several tables out of a long appendix without retyping any of it.",
+      "Moving numbers out of a PDF you received into a model that already exists in Excel."
     ],
-    "limits": "Extraction depends on geometry, not on understanding. A ruled table with aligned columns comes out well; a PDF that flows text in paragraphs produces approximate columns that need cleaning. Scanned tables need OCR first. Nothing is invented to fill gaps — where a cell is empty in the PDF it stays empty, which is safer than a guessed value but means you must check totals.",
+    "limits": "The detector needs structure it can see. A table drawn as an image, a scan without a text layer, or a two-page table split across a page break will come out wrong or partial — OCR first, and expect to stitch split tables by hand. Merged cells are flattened: a category label that visually spans three rows becomes one value in one row, and the rest are empty. Numbers with thousands separators, currency symbols or Arabic-Indic digits may arrive as text rather than as numbers until you reformat the column. Very large statements are capped by the 50 MB upload limit, and a heavily paginated report is better split into chapters first.",
     "faq": [
       {
-        "q": "Are formulas preserved?",
-        "a": "No. A PDF stores results, not formulas, so cells contain values. Anything calculated has to be rebuilt in the spreadsheet."
+        "q": "Why is my table coming out as a single column?",
+        "a": "Because the page has no vertical rules or consistent column gaps for the detector to follow — common with PDFs exported from a word processor. The rows come through, but the cell boundaries have to be inferred, and that inference often fails. Try a page where the original table had visible borders; if it is a scan, OCR first."
       },
       {
-        "q": "Why is the output messy on some files?",
-        "a": "Because the PDF has no table structure — only text placed at coordinates. The tool infers columns from position; pages designed as prose or with overlapping columns confuse that guess."
+        "q": "Why do the numbers land as text?",
+        "a": "The PDF stored them as text, including the separator or currency symbol, and the converter keeps what it finds. Excel then treats the cell as a string. Select the column and use Data → Text to Columns, or convert with a number format, to get real numbers you can sum."
       },
       {
-        "q": "Can it handle scanned statements?",
-        "a": "Only after OCR. Run PDF OCR with the document language first, then convert the text version."
+        "q": "Can it handle multi-page tables?",
+        "a": "Each page is treated separately, so a table that continues onto the next page becomes two tables on two sheets. Copy the second onto the end of the first and delete the repeated header row — that is the fastest reliable fix."
       },
       {
-        "q": "Is my data uploaded?",
-        "a": "Yes, for this tool — the conversion runs on our server. The upload is deleted when the job ends."
+        "q": "What if a page has no table at all?",
+        "a": "You still get that page's text on a sheet named after the page number, so the content is not lost. It is written as lines of text rather than cells, which is the honest representation of a paragraph."
+      },
+      {
+        "q": "Is merging with a scanned statement going to work?",
+        "a": "Only after OCR. A scan has no text layer, so the table detector has nothing to read. Run OCR with the right language, then convert — accuracy depends on how straight and clean the scan was."
+      },
+      {
+        "q": "Does the file stay on your servers?",
+        "a": "It is uploaded, converted and deleted as soon as the workbook is ready. Nothing is kept, and there is no history of what you converted."
+      },
+      {
+        "q": "Is there a page or size limit?",
+        "a": "The upload cap is 50 MB. There is no hard page count, but detection time grows with pages, and very long statements are easier to handle one month or one chapter at a time."
       }
     ]
   },
   "pdf-to-ppt": {
-    "intro": "PDF to PowerPoint turns each page into a slide, so a deck that only exists as a PDF can be edited again. Text arrives as text, images as images, and you get a .pptx to open in PowerPoint, Keynote, LibreOffice or Google Slides.",
+    "intro": "PDF to PPT turns a PDF into a PowerPoint deck where every page becomes a full-bleed slide, sized to match the original page instead of being squeezed into a default 4:3 frame. It is the tool for two jobs: presenting a PDF that was designed as slides — a pitch deck, a training pack, a set of exported keynote pages — or putting pages you already have in front of an audience without asking anyone to install a PDF reader. Each slide holds the page as a crisp image at presentation resolution, the deck keeps the original page order, and the slide dimensions come from the first page so nothing is letterboxed.",
     "how": [
-      "Drop the PDF — page one becomes slide one, and so on through the file.",
-      "The server rebuilds each page into slide objects: text boxes for text, pictures for images.",
-      "Download the .pptx and fix the details: font substitution and spacing are the two things to check first."
+      "Add the PDF you want as slides. Check the first page first: the whole deck takes its slide size and aspect from page 1, so if the cover is A4 portrait and the rest is 16:9 landscape, the result will be portrait.",
+      "Wait for the render. Every page is drawn at presentation resolution and embedded, which is slower than a text conversion but keeps the design intact.",
+      "Download the .pptx and open it in PowerPoint, Keynote or Google Slides. Slides are full-bleed images, in the original order, at the aspect ratio of page 1.",
+      "If you need to edit text on the slides, this is the wrong output — the page is an image. Use PDF to Word to get editable text, or ask for the original deck.",
+      "For presenting, set the slide size in your app if you want 16:9 and the source was A4; the image will be centred with bars rather than stretched."
     ],
     "good": [
-      "A presentation someone sent as PDF that you must edit for your own use.",
-      "Slides exported years ago, where the original file is gone.",
-      "Turning a PDF report into a starting deck you will restyle.",
-      "Pulling diagrams out of a PDF into slides one by one."
+      "Presenting an exported deck or a report that only exists as a PDF.",
+      "Getting a training pack into PowerPoint so it can be shown from a laptop without a PDF reader.",
+      "Keeping a designed layout — typography, charts, photos — exactly as it was, with no reflow.",
+      "Turning a set of A4 pages into a slide-per-page handout for a meeting.",
+      "Archiving a presentation in a format that still opens years later.",
+      "Adding slides from a PDF into an existing deck you are building."
     ],
-    "limits": "Animations, transitions, speaker notes and embedded video do not exist in a PDF, so they cannot come back. Positioning is approximate: text that sat exactly on a photo may shift a few points, and fonts missing from the machine that converted are replaced. Complex gradients and transparent shapes may flatten. Treat the result as a starting point, not a copy.",
+    "limits": "The output is a deck of images, not editable slides: text cannot be selected, restyled or spell-checked, and file size grows with page count because every page is a picture. Tables and charts are pictures too. A 300-page cap protects the server, so long reports must be split. If page 1 is a different shape from the rest, every slide inherits that shape. Very high-detail pages are compressed to keep the deck openable, which can soften small print when projected. And anything relying on PDF interactivity — links, form fields, embedded video — does not survive.",
     "faq": [
       {
-        "q": "Will my animations survive?",
-        "a": "No. A PDF is a finished page, not a timeline — there is nothing to recover. You re-add motion in PowerPoint."
+        "q": "Can I edit the text on the slides?",
+        "a": "No — each slide is an image of the page, so there is no editable text layer. That is the trade-off for keeping the design exactly as designed. If you need to change wording, convert to Word instead, or rebuild the deck from the source file."
       },
       {
-        "q": "Why did the fonts change?",
-        "a": "The original font may not be installed on the conversion server, so a close substitute is used. Set your own fonts once the deck is open."
+        "q": "Why are my slides portrait?",
+        "a": "Because the deck takes its size from page 1. If the first page is A4 portrait, every slide is portrait, even if the remaining pages are landscape. Reorder or crop the first page, or set the slide size manually in PowerPoint after converting."
       },
       {
-        "q": "Is text editable or just a picture of text?",
-        "a": "Text on the page stays text, so you can edit it. Scanned pages are images — run OCR first if the PDF was a scan."
+        "q": "My deck is huge — why?",
+        "a": "Every page is embedded as an image at presentation resolution, so a 60-page photo-heavy PDF becomes a 60-image deck. Compress the PDF first, or split the deck into sections if you need to email it."
       },
       {
-        "q": "How are multi-page PDFs handled?",
-        "a": "One slide per page, in order. A 40-page PDF produces a 40-slide deck; delete what you do not need afterwards."
+        "q": "What is the page limit?",
+        "a": "300 pages per file. Beyond that the conversion is refused rather than left to time out, so split the document into parts and convert each one."
+      },
+      {
+        "q": "Do links and form fields survive?",
+        "a": "No. The page becomes a picture, so clickable links and fillable fields are gone. If the PDF must stay interactive, present the PDF itself."
+      },
+      {
+        "q": "Does the aspect ratio get distorted?",
+        "a": "No. The slide size is computed from the page, so the image fills it without stretching. When you change the slide size in PowerPoint afterwards, the image is centred instead of being rescaled unevenly."
       }
     ]
   },
   "pdf-ocr": {
-    "intro": "OCR reads the pictures of words in a scanned PDF and writes a real text layer underneath them. The page looks identical, but searching, selecting and copying start working — which is what makes an archive of scans useful instead of just stored.",
+    "intro": "OCR makes a scanned PDF searchable by writing a real text layer onto its pages, so the words can be selected, copied, searched and read by a screen reader. Scans and phone photos have no text — they are pictures of text — which is why a scanned document fails to search, why PDF to Word returns an empty file, and why forms cannot be parsed. This tool runs OCRmyPDF with Arabic and English recognition, straightens skewed pages, rotates pages that were captured sideways, and keeps the original page image underneath so the document still looks exactly like the scan it came from.",
     "how": [
-      "Drop the scanned PDF and pick the document language — Arabic + English is the safe default for mixed files.",
-      "Tesseract recognises the text on every page and adds it to the page as an invisible layer, keeping the original image exactly as it was.",
-      "Download the searchable PDF and test it: Ctrl+F for a word you can see on the page."
+      "Add the scanned PDF or a photo-based PDF. Each page is upsampled to 300 dpi before recognition, which matters because low-resolution phone captures OCR far better when enlarged.",
+      "Pick the language of the text. Arabic and English are both enabled by default and English is always included, so mixed documents work without fiddling; a page of pure Arabic still benefits from the pair.",
+      "Wait for recognition. It is the heaviest tool here: expect a few seconds per page for clean scans and much longer for poor ones.",
+      "Download the result — the same pages, the same look, plus a text layer. Open it and try selecting a line, or search for a word you know is on the page.",
+      "Check the words that matter to you — names, numbers, dates, legal terms. OCR output is a recognition, not a transcription, and errors cluster around handwriting, stamps and low contrast.",
+      "If the text converts badly, the fix is upstream: rescan at 300 dpi, in greyscale, with the page flat and evenly lit."
     ],
     "good": [
-      "Old contracts and certificates that are scans, needed in a searchable archive.",
-      "A book chapter photographed or scanned, where you want to quote sentences.",
-      "Arabic documents, where the language pack recognises connected script rather than guessing Latin letters.",
-      "Files destined for PDF to Word or PDF to Excel, which need real text to work on."
+      "Making an old scanned contract or certificate searchable and copyable.",
+      "Preparing a scanned document for PDF to Word, so the conversion has text to work with.",
+      "Turning photographed receipts or forms into files you can search for an amount or a name.",
+      "Making a scanned report accessible to a screen reader.",
+      "Building a searchable archive out of years of paper correspondence.",
+      "Fixing a PDF that was scanned sideways or at an angle — deskew and rotation run automatically."
     ],
-    "limits": "Recognition is not understanding: accuracy depends on scan quality, and small print, stamps, handwriting and tables still cause errors. Arabic OCR is harder than Latin — expect mistakes in diacritics and numbers, and always proofread names and amounts. The text layer is searchable, not editable; to change the wording use the edit tool. Very large files take a while, and OCR is a server job here, so the file is uploaded and deleted when it finishes.",
+    "limits": "OCR recognises characters, it does not understand them: Arabic ligatures, handwritten notes, stamps, tables with tight cells and low-contrast scans all produce errors, and no amount of post-processing fully fixes a bad source. Pages that already contain text are skipped rather than re-recognised, which is deliberate — it prevents overwriting a good text layer. Very long documents are slow because every page is rendered and analysed, and the 50 MB upload cap applies. If the page image is unusable, the text layer cannot be good; the honest answer is to rescan rather than to OCR harder.",
     "faq": [
       {
-        "q": "Will the page look different afterwards?",
-        "a": "No. The image stays in place and the recognised text is placed invisibly behind it, so nothing visible changes — only search and selection start working."
+        "q": "Will the document look different afterwards?",
+        "a": "No. The page image is kept and the text layer is placed behind it, so the document looks identical — the difference is that you can now select and search the text."
       },
       {
-        "q": "How accurate is Arabic OCR?",
-        "a": "Good on clean printed text, weaker on handwriting, low-resolution scans and decorative fonts. Arabic packs also confuse similar letter forms and digits; verify every number you plan to rely on."
+        "q": "Why is my Arabic text coming out wrong?",
+        "a": "Because recognition of connected Arabic script is harder than Latin text: letters change shape by position, dots are small, and many scans are low-resolution. Upscaling, straightening and a clean greyscale scan improve it a lot; handwriting and stamps remain unreliable."
       },
       {
-        "q": "Should I use OCR or PDF to Word?",
-        "a": "OCR makes the PDF searchable and keeps it a PDF. PDF to Word gives you an editable document. For a scanned file, OCR first, then convert the searchable version."
+        "q": "Why is it slow?",
+        "a": "Each page is rendered at 300 dpi, deskewed, analysed and rewritten. A 30-page scan can take a minute or more, and a poor-quality 200-page scan much longer. That is the cost of doing recognition properly."
       },
       {
-        "q": "What resolution should the scan be?",
-        "a": "300 dpi is the sweet spot. Below 200 dpi small text dissolves; far above 300 dpi adds time without accuracy."
+        "q": "Can I search the text after OCR?",
+        "a": "Yes — that is the point. Open the PDF and use the reader's search, or try selecting a line. If selection gives nothing, the recognition produced no usable text on that page."
+      },
+      {
+        "q": "Does it add a text layer to pages that already have one?",
+        "a": "No. Pages with real text are skipped, which protects the original text from being replaced by a worse recognition. That also means a mixed document (some digital pages, some scans) is handled correctly."
+      },
+      {
+        "q": "What languages are supported?",
+        "a": "Arabic and English are enabled by default, and English is always included so mixed documents do not lose their Latin text. Other languages are not offered in this tool; if you need one, the file has to be processed elsewhere."
+      },
+      {
+        "q": "Is my scan kept on the server?",
+        "a": "It is uploaded for the conversion and deleted straight after the result is ready. Nothing is stored or reviewed."
       }
     ]
   },
   "word-to-pdf": {
-    "intro": "Word to PDF converts a .docx into a PDF that opens the same way everywhere: no font substitution surprises on the reader's machine, no reflowed tables, no \"this document was created in a trial version\" banner.",
+    "intro": "Word to PDF converts a .docx into a PDF that looks the same on every machine, which is what you want the moment a document leaves your computer: an invoice a client will open, a CV going into an application system, a report that must not reflow, a signed contract. The conversion runs in LibreOffice on the DocTrim server — the same engine that opens Word files without a Microsoft licence — so tables, images, headers, footers and page breaks are laid out properly rather than approximated. Files are deleted as soon as the PDF is ready.",
     "how": [
-      "Drop the .docx file.",
-      "The server opens it in a real office engine, lays out the pages, and writes a PDF with the fonts embedded.",
-      "Download and check the page breaks — they are the one thing that can move between Word and a different renderer."
+      "Add the .docx file. Both .docx and .doc are accepted; the conversion engine is LibreOffice, so documents produced by Word, Google Docs and LibreOffice all work.",
+      "Wait for the conversion. It usually takes a few seconds; a document with many high-resolution images takes longer because they are embedded at full quality.",
+      "Download the PDF and compare it with the original at the places that usually move: a page break near a table, a header with a logo, a footer with page numbers, and any text in a font you installed yourself.",
+      "If a font is missing on the server, the PDF will use a substitute and lines can wrap differently. The robust fix is to embed the font in the .docx before uploading, or to use fonts that ship with Office.",
+      "Keep the .docx as your editable master and send the PDF — that is the whole reason the format exists."
     ],
     "good": [
-      "Sending a CV where you control exactly how it looks.",
-      "A contract or letter that must not reflow on the recipient's phone.",
-      "Coursework or a report with a fixed page count.",
-      "Any document going to a printer or a government portal that demands PDF."
+      "Sending a CV, a proposal or an invoice that must look identical on the recipient's machine.",
+      "Submitting a document to a portal that accepts PDF only.",
+      "Locking a report's layout so nobody's Word version can reflow it.",
+      "Producing a PDF from a Google Docs export without opening Word at all.",
+      "Creating a printable copy of a contract before it is signed.",
+      "Converting a batch of documents one by one into a consistent, archive-friendly format."
     ],
-    "limits": "The conversion is only as faithful as the fonts available on the server. A document set in a font that is not installed there gets a substitute, and lines can then break differently, pushing content to a new page. Tracked changes appear as accepted, comments disappear, and interactive fields are flattened. Check the last page before you send: overflow is the classic failure.",
+    "limits": "LibreOffice is very good but it is not Word: complex constructs — tracked changes with comments in the margin, content controls, SmartArt, embedded Excel objects, some field codes and unusual text frames — can render differently or lose detail. Fonts installed only on your machine are substituted, which shifts line breaks. Arabic and other right-to-left scripts convert correctly only when the document uses a font the server has. Files are capped at 50 MB, and a document with hundreds of high-resolution images may take long enough to hit the working time limit.",
     "faq": [
       {
-        "q": "Why did my page breaks change?",
-        "a": "Because the substitute font has slightly different character widths. Open the PDF, compare the page count, and adjust spacing in the source if a page overflowed."
+        "q": "Why did my layout shift?",
+        "a": "Almost always a font. The server does not have the font you used, so it substitutes one with different letter widths and the line breaks move. Embedding the font in the .docx, or choosing a font that exists on both sides, fixes it."
       },
       {
-        "q": "Are comments and tracked changes included?",
-        "a": "No. What gets converted is the document as it would print: changes accepted, comments not printed, fields flattened."
+        "q": "Do comments and tracked changes appear in the PDF?",
+        "a": "Comments normally do not print, and tracked changes appear according to the document's own setting — usually as the final text if changes were accepted, or with markup if not. Decide in Word before converting rather than after."
       },
       {
-        "q": "Can I convert .doc or .odt files?",
-        "a": "The uploader accepts .docx. If your file is older .doc or .odt, save it as .docx first — that also gives you a chance to fix the layout."
+        "q": "Does it keep hyperlinks?",
+        "a": "Ordinary web links inside the text are preserved as clickable links. Internal bookmarks and cross-references may convert as plain text, so check anything that has to navigate within the document."
       },
       {
-        "q": "Is my document uploaded?",
-        "a": "Yes, this conversion runs on the server because office formats need a real layout engine. The file is deleted when the job ends."
+        "q": "Is my document kept?",
+        "a": "No. It is uploaded, converted and deleted as soon as the PDF is ready; there is no copy kept and no history."
+      },
+      {
+        "q": "What about .doc files from old Word versions?",
+        "a": "They are accepted — LibreOffice reads the legacy format — but they are more likely to contain constructs that render slightly differently, especially old-style text boxes and frames."
+      },
+      {
+        "q": "Can I convert several documents at once?",
+        "a": "One at a time is the reliable path: each conversion starts its own office process, and running several in parallel makes them all slower. For a batch, convert them in sequence."
       }
     ]
   }

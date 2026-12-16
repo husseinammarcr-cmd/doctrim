@@ -1,133 +1,208 @@
 {
   "compress-pdf": {
-    "intro": "DocTrim compresses the conservative way: your file is parsed and rebuilt — objects repacked into compressed streams, unused resources dropped, duplicate images stored once, the cross-reference table rebuilt — instead of being flattened into pictures. Text stays text, links stay links, and form fields keep working.",
+    "intro": "Compress PDF shrinks a PDF so it fits where the original would not: mail servers that cap attachments at 10 or 25 MB, government portals that reject anything above a fixed limit, university submission systems, and chat apps that silently compress or refuse large files. Everything runs in your browser — the file is read on your device, rebuilt on your device, and never uploaded, so there is no queue and no copy of your document on a server. Three levels are offered because compression is a trade-off, not a switch: one level only repacks the PDF's internal structure, the other two re-encode the page images and can make text unselectable. Read the level descriptions below before choosing, and keep your original file until you have opened the result and checked it.",
     "how": [
-      "Drop a PDF into the box. Nothing is uploaded: the file is read in your browser, which is also why compression keeps working offline.",
-      "Choose the Basic level, which keeps text and vectors intact and re-saves the document as tightly as it can without touching what is on the page.",
-      "Download the result. DocTrim keeps whichever file is smaller, the original or the rebuilt one, so a compression can never inflate your document."
+      "Pick the level that matches the problem you are solving. Basic rebuilds the file's internal structure without touching a single image or glyph, so text stays selectable, links stay clickable and nothing looks different. Recommended and Strong instead render every page to a JPEG and re-embed it, which is what produces the large savings on scanned or photo-heavy documents.",
+      "Drop the PDF on the page or choose it from your device. Parsing happens locally; nothing is sent anywhere, so the tool works with the network switched off after the page has loaded.",
+      "Wait for the rebuild. A 200-page text PDF usually finishes in a couple of seconds; a 200-page scanned PDF has to render every page, so expect noticeably longer, especially on a phone.",
+      "The tool always keeps the smallest of three candidates — your original, the structurally rebuilt file and the rasterized file — so compression can never make the file bigger than what you gave it.",
+      "Download, then open the result and check the two things that matter for your destination: the page count and whether you can still select text. If either is wrong, go back and use Basic.",
+      "If the file is still too large, the honest next step is to reduce the source: scan at 200 dpi greyscale instead of 600 dpi colour, or split the document and send the chapters separately."
     ],
     "good": [
-      "A report or contract that will not fit an upload form's 2 MB limit.",
-      "An email attachment that triggers the mail server's size warning.",
-      "A PDF exported from a design tool that embedded full-size images at print resolution.",
-      "A file that has been saved and re-saved by several editors, carrying orphaned objects and unused fonts."
+      "Hitting a hard upload limit — 2 MB, 5 MB, 10 MB or 25 MB — on a portal that will not accept your document otherwise.",
+      "Emailing a scanned contract, receipt or ID packet where the scan is 40 MB of 600 dpi colour images that nobody needs at that resolution.",
+      "Preparing a photo-heavy brochure or menu for a website download, where a rasterized page is perfectly acceptable.",
+      "Sending documents over mobile data and wanting to cut the transfer size before you start.",
+      "Archiving finished documents where the visual page matters but the text layer does not.",
+      "Cleaning up a PDF exported by an old tool that stores the same font or image five times over — Basic alone often cuts those files significantly."
     ],
-    "limits": "This is not a magic shrinker, and it is honest about that. A 20-page scan at 600 dpi is images, not text; Basic re-save will not turn it into a small file, and going further means lowering the resolution of those images, which is a different trade. A file that was already optimised by the producer that made it may shrink by almost nothing. If the cap is still out of reach, remove pages you do not need or split the document.",
+    "limits": "Compression cannot invent quality that is not there, and it cannot always help. A PDF that is already one efficient JPEG per page has almost nothing left to remove, and a file full of vector drawings or a single embedded font may shrink only a little. The two rasterizing levels are irreversible in a real sense: once a page becomes an image, its text layer, form fields, bookmarks, annotations and hyperlinks are gone, and OCR would be needed to get text back. They also soften photographs and can blur small print, which matters for anything a human has to read or a machine has to parse. Basic never damages the document but also rarely produces dramatic savings. Encrypted PDFs must be unlocked first, and very large files are limited by your device's memory rather than by us.",
     "faq": [
       {
-        "q": "Will the text stay selectable after compressing?",
-        "a": "Yes. Basic level never rasterises pages, so a PDF that had a real text layer still has one, and copy-paste, search and screen readers behave exactly as before."
+        "q": "Will compression make the text unselectable?",
+        "a": "With Recommended or Strong, yes on most files: those levels turn each page into an image, so the text layer disappears with it. Use Basic if the destination needs selectable text, search, form fields or accessible structure — for example a PDF you are submitting to a university, a court or an HR system."
       },
       {
-        "q": "Is my file uploaded to a server?",
-        "a": "No. Compression runs in your browser using the file you selected; nothing is sent anywhere, and closing the tab ends the session."
+        "q": "Why did my file only shrink a little?",
+        "a": "Because there was little to remove. Files that are already one compressed image per page, or that consist mostly of vector line art, have very few redundant objects. In that case the limit you are fighting is the image resolution itself, and the fix is to rescan or re-export at a lower resolution rather than to compress harder."
       },
       {
-        "q": "My file barely got smaller. Why?",
-        "a": "Usually because it is already compressed, or because its size comes from scanned images rather than structure. Check whether the text is selectable — if it is not, the pages are pictures and need a different fix."
+        "q": "Why is my PDF actually larger after compressing?",
+        "a": "It should not be — the tool compares the original, the repacked file and the rasterized file and always returns the smallest. If you see a larger file, you are probably looking at a different download, or the original was already smaller than any rebuild and was returned untouched."
       },
       {
-        "q": "Can compressing damage the document?",
-        "a": "Basic level rewrites container structure, not page content, so text, vectors and links survive. Still check the last page before you upload: a truncated scan arrives as a truncated scan."
+        "q": "Is Basic really lossless?",
+        "a": "It is lossless with respect to what you can see and select: no image is re-encoded and no text is re-rendered. It only changes how objects are stored inside the file, dropping unused entries and packing the rest into compressed object streams, so layout, fonts and quality are untouched."
+      },
+      {
+        "q": "Does it work on scanned documents?",
+        "a": "Yes, and that is where it saves the most. A scan is a stack of page images, so the rasterizing levels can re-encode them at a lower resolution and quality. Just remember the result stays an image — compressing a scan does not add a text layer. If you need searchable text, run OCR on the compressed file afterwards."
+      },
+      {
+        "q": "Can I compress a password-protected PDF?",
+        "a": "No. The tool has to open and rebuild the file, and it cannot do that without the password. Unlock it first, compress it, and re-protect it afterwards if the destination allows a password."
+      },
+      {
+        "q": "Is there a file size limit?",
+        "a": "Only your device's memory. Nothing is uploaded, so the practical ceiling is how much RAM the browser tab can hold — a few hundred megabytes on a desktop, much less on an older phone. If a very large file fails, close other tabs or use a desktop machine."
+      },
+      {
+        "q": "Where does my file go?",
+        "a": "Nowhere. The PDF is parsed and rewritten entirely inside the browser tab; there is no upload, no server-side copy and no log of the file. Closing the tab discards everything."
       }
     ]
   },
   "merge-pdf": {
-    "intro": "Merging joins several PDFs into one file, in the order you set, without re-encoding anything. Pages are copied as they are, so a small file stays small and a scanned document stays as sharp as it was scanned.",
+    "intro": "Merge PDF joins several PDFs into one document, in the order you choose, without changing anything inside them. It is the tool for the piles that arrive as separate files: ten scanned chapters that should be one report, three invoices that a finance department wants as a single attachment, a passport scan plus a bank statement plus a form for a visa application, or a set of signed pages that belongs in one file. Pages are copied, not re-rendered, so text stays selectable, images keep their original quality, and the merged file looks exactly like the sources — only the file size adds up. Everything happens in your browser; the documents are never uploaded.",
     "how": [
-      "Add two or more PDFs — drop them together or one at a time.",
-      "Put the files in order with the arrows, or drag the rows. The first file's first page becomes page 1.",
-      "Press Merge and download a single PDF. Every page keeps its own size and orientation."
+      "Add the PDFs you want to combine. You can drop several at once or add them one by one, and you can mix sources — a scan, a downloaded form and an exported report all merge fine as long as they are not password-protected.",
+      "Put them in the right order with the up and down arrows next to each file. Order is the whole point of the tool, so check the list before you press the button: the first file becomes page 1.",
+      "Press Merge. The tool opens each document, copies its pages into a new file and writes the result locally. Because pages are copied rather than rendered, nothing is re-compressed and the merged file's pages are byte-for-byte the pages you gave it.",
+      "Download the single PDF and open it at the seams — the end of the first document and the start of the second — to confirm the order is what you intended.",
+      "If one source is protected, unlock it first and then merge; a password-protected PDF cannot be read, so it cannot be included.",
+      "Delete the originals only after you have checked the result, since the merge does not keep a backup for you."
     ],
     "good": [
-      "Combining a cover letter, CV and certificates into one attachment for a job portal.",
-      "Joining monthly statements into a single file for an accountant.",
-      "Assembling a scanned bundle where each section was scanned separately.",
-      "Putting a signed page in front of the document it signs."
+      "Turning a stack of separately scanned chapters into one continuous document with a single page numbering.",
+      "Building an application packet — passport, proof of address, statement, signed form — that a portal or embassy expects as one file.",
+      "Combining invoices or receipts for an expense claim where the finance system accepts one attachment only.",
+      "Assembling a contract with its annexes and signature pages in the final order.",
+      "Joining reports exported one per department into a single board pack.",
+      "Putting a cover page, a table of contents and the body together after they were produced by different tools."
     ],
-    "limits": "A merge copies pages, so document-level extras do not travel: bookmarks and outlines from the source files are not carried over, and per-file metadata such as title and author is replaced by the merged file's. Page-level content — text, images, links and annotations — is preserved. A4 and Letter pages can sit in the same file, which is legal but looks wrong; convert page sizes first if the result will be printed.",
+    "limits": "Merging copies pages, so the result is exactly as large as its parts — it does not optimise anything. If the sum is too big for a portal, merge first and compress afterwards. Document-level features live outside the pages: bookmarks and outlines, form-field definitions, embedded attachments, digital signatures and page labels generally do not survive a merge, and a signed PDF that is merged loses the signature's validity. Interactive forms from two different files will not become one coherent form. Encrypted files must be unlocked first. Very large inputs are limited by the memory of your device, because all pages are held in the browser while the new file is written.",
     "faq": [
       {
         "q": "Does merging reduce quality?",
-        "a": "No. Pages are copied without re-encoding, so an image that was 150 dpi before the merge is 150 dpi after it."
+        "a": "No. Pages are copied into the new document without being re-rendered, so text, images and vector art keep the exact data they had in the source files. Nothing is re-compressed, which is also why the merged file is roughly the sum of the inputs."
       },
       {
-        "q": "Why did my bookmarks disappear?",
-        "a": "Outlines point at page destinations inside one document. When pages from several files become one, those destinations are rebuilt and the old navigation tree is dropped."
+        "q": "Can I merge only some pages of a file?",
+        "a": "Not directly — merge takes whole documents. Split the file first to keep the pages you want, then merge that result with the others. Splitting and merging both preserve quality, so the two-step route costs nothing but a minute."
       },
       {
-        "q": "Can I merge files with different page sizes?",
-        "a": "Yes. Each page keeps its own dimensions, so a Letter page and an A4 page can sit side by side. Print layouts look uneven; for a formal bundle convert first."
+        "q": "What happens to bookmarks and links after merging?",
+        "a": "Expect them to be dropped. Bookmarks, outlines and internal cross-references belong to the document rather than to individual pages, and a merge builds a new document. External hyperlinks that live inside a page's content usually survive, but verify anything critical in the result."
       },
       {
-        "q": "Is there a page limit?",
-        "a": "The practical limit is your device's memory, since everything runs in the browser. Ordinary documents of a few hundred pages merge in seconds."
+        "q": "Will my digital signature survive?",
+        "a": "No. A digital signature covers the exact bytes of the file it was applied to; copying those pages into a new file breaks that. If a signature must remain valid, do not merge that document afterwards — submit the signed file as it is."
+      },
+      {
+        "q": "Can I merge password-protected PDFs?",
+        "a": "Only after removing the password. The tool cannot open an encrypted file, so use Unlock PDF first, then merge. If the destination requires protection, apply Protect PDF to the merged result at the end."
+      },
+      {
+        "q": "Why is the merged file so large?",
+        "a": "Because merging does not throw anything away. Ten 3 MB scans make a 30 MB PDF, which is correct behaviour — the pages are the same pages. Compress the merged file if you need it smaller for an upload limit."
+      },
+      {
+        "q": "Can I merge image files and PDFs together?",
+        "a": "Use JPG to PDF for the images first, then merge that PDF with the others. Keeping the two steps separate means you decide the page size and margins for the images instead of inheriting whatever the PDF happened to use."
+      },
+      {
+        "q": "Is there a limit on how many files I can add?",
+        "a": "No fixed number; the limit is your device's memory. Each document is held open while the new one is written, so a hundred small files is usually fine and a handful of 300 MB files is not. Keep the tab in the foreground and close other heavy tabs if a merge fails."
       }
     ]
   },
   "split-pdf": {
-    "intro": "Splitting turns one PDF into several files by page ranges. It is a copy operation, not a conversion: the pages you extract keep their exact bytes, so text, images and vectors arrive unchanged and each part is usually smaller than the original bundle.",
+    "intro": "Split PDF cuts one document into several smaller ones — every page separately, a page range, or the single chapter you actually need to send. It is the counterpart to merging: where merge combines, split isolates, and the two solve most of the everyday problems around PDFs that are too big, too mixed or too revealing to send whole. Because pages are copied rather than re-rendered, quality is preserved exactly and the text stays selectable. A 60-page handbook split into 60 files is 60 files of the same fidelity as the original, just in smaller pieces. The work happens in your browser and the document is never uploaded.",
     "how": [
-      "Drop the PDF and look at the page count — ranges are written against it.",
-      "Type ranges such as 1, 3-5, 8 into the field; each range becomes its own file, and you get a zip when there is more than one.",
-      "Download and check each part opens at the page you expect."
+      "Add the PDF you want to cut and let the page thumbnails render, so you can see what you are extracting before you commit to a range.",
+      "Choose the mode. Every page produces one file per page, packaged together as a ZIP; custom ranges take something like 1-3, 7, 12-18 and write one file per range. Ranges count from 1, not from 0, and the order you type them is the order they come out.",
+      "Set the split points and confirm the preview shows the pages you mean — an off-by-one here is the most common mistake, especially with documents that start on a cover page.",
+      "Run the split. Pages are copied into new documents as they are, so there is no quality loss and no re-encoding; a 300-page file splits quickly even on a phone.",
+      "Download one file or the ZIP, and name the pieces for their destination. Splitting does not rename anything beyond numbering, so a range you extract as a chapter should be renamed before you send it.",
+      "Send only the part that is needed. That is the practical benefit: the recipient gets their chapter, not your full handbook, with no risk of revealing the pages you left out."
     ],
     "good": [
-      "An application form with one upload field per document.",
-      "Cutting a long report into chapters you can send separately.",
-      "Removing the appendices from a contract you are sending to a client.",
-      "Extracting a single signed page without touching the rest."
+      "Sending a single chapter or a single form out of a 200-page document without handing over the whole file.",
+      "Preparing one file per recipient from a shared document — a certificate per student, a page per invoice number.",
+      "Separating a scanned batch that was captured as one file, such as twenty receipts scanned in a single pass.",
+      "Removing a page you do not want to share by splitting it out and sending only the rest.",
+      "Breaking a large file into pieces small enough for a portal that caps uploads.",
+      "Creating separate exhibits for a filing where each document must stand alone and be named individually."
     ],
-    "limits": "Ranges are literal: 3-5 means pages 3, 4 and 5 of the file, not of the printed numbers on the page. Page numbering printed in the footer travels with the page, so a part cut from the middle still says \"page 12 of 24\". Digital signatures cover the whole file and stop validating once it is split; send signed documents whole.",
+    "limits": "Splitting copies pages, so the pieces together are as large as the original — it does not compress anything. If the goal is a smaller upload, split and then compress the piece you are sending. Document-level structure does not follow the pages: bookmarks, outlines, form definitions, page labels and signatures do not transfer to the extracted files, and a signed document that is split loses its signature validity. Ranges must be within the page count, and a mistyped range either fails or extracts the wrong pages, so check the preview. Encrypted PDFs have to be unlocked first, and very large documents are limited by your device's memory.",
     "faq": [
       {
-        "q": "Do the parts add up to the same total size?",
-        "a": "Usually slightly more, because each part carries its own copy of shared fonts and its own table of contents. Splitting is still the fastest way to get several files under a per-file cap."
+        "q": "What is the difference between splitting every page and using ranges?",
+        "a": "Splitting every page gives you one file per page in a ZIP, which is what you want for a scanned batch of receipts or certificates. Ranges give you one file per range — for example 1-12 as a chapter and 13-40 as an appendix — which is what you want when the document already has its own logical sections."
       },
       {
-        "q": "Will the text layer survive?",
-        "a": "Yes. Extraction copies pages, it does not render them, so searchable text stays searchable and scanned pages stay images."
+        "q": "Does splitting reduce the file size?",
+        "a": "Only in the sense that you are sending less. The extracted pages are identical to the originals, so the pieces together weigh the same as the whole document. To make a piece genuinely smaller, split it out and then run it through Compress PDF."
+      },
+      {
+        "q": "Can I extract just one page?",
+        "a": "Yes. Enter that page number as a single range. It is the fastest way to pull a signature page, a receipt or a single exhibit out of a long file."
+      },
+      {
+        "q": "Is the page numbering one-based?",
+        "a": "Yes — the first page is 1, matching what your PDF reader shows. If the document has an unnumbered cover, remember that the cover still counts as page 1."
+      },
+      {
+        "q": "What happens to bookmarks and forms when I split?",
+        "a": "They are dropped, because the extracted files are new documents built from pages. External links inside a page usually survive; internal cross-references and form fields generally do not. If a form must stay fillable, send the original file instead."
       },
       {
         "q": "Can I split a password-protected PDF?",
-        "a": "Only after unlocking it. Open the file where you know the password, save an unlocked copy, then split that."
+        "a": "Not directly. Unlock it first, split the pages you need, and re-apply protection to the pieces if the destination requires it."
       },
       {
-        "q": "What happens to a signed PDF?",
-        "a": "A digital signature covers the exact bytes of the original file. Any part extracted from it fails verification, so send the whole signed document instead."
+        "q": "Why does the ZIP contain files with numbers instead of names?",
+        "a": "Because the tool does not know what each page means. It names pieces by their page range so you can map them back to the original, and you rename the ones you keep before sending them."
+      },
+      {
+        "q": "Where are my files processed?",
+        "a": "In the browser tab. The split is done locally with no upload and no server-side copy, so the document never leaves your device."
       }
     ]
   },
   "extract-pdf-pages": {
-    "intro": "Extract pulls the pages you name out of a PDF and builds a new document from them, in the order you choose. It is the clean way to lift a certificate out of a 40-page bundle without carrying the other 39 pages around.",
+    "intro": "Extract PDF Pages copies the pages you choose out of a document into a new file, leaving the original untouched. It is the precise version of splitting: when you need pages 3 to 7 and 22, but not the 200 pages between them, extracting saves you from sending a chapter and a half by mistake. Pages are copied as they are — same text layer, same image quality, same fonts — so nothing is re-rendered and nothing degrades. Everything runs in your browser.",
     "how": [
-      "Add the PDF and wait for the page thumbnails.",
-      "Select the pages you want — click one by one, or type a range. Selection order becomes page order.",
-      "Press Extract and download the new PDF, which contains only those pages."
+      "Add the PDF and scan the thumbnails, so you can see where the section you need starts and ends.",
+      "Select the pages to keep — a range like 3-7, a scatter like 3, 9, 22, or a mix of both. Selection is what you keep, not what you remove.",
+      "Choose whether the result is one file with the selected pages or one file per page, which is useful for producing an exhibit per sheet.",
+      "Run the extraction and check the page count against what you intended: an off-by-one on the first page is the most common error here.",
+      "Download and rename the result for its destination. The extracted file keeps the original pages' numbering, so its internal numbers may not start at 1."
     ],
     "good": [
-      "Pulling one certificate or one signed page out of a large scan.",
-      "Keeping the pages that matter before archiving the rest.",
-      "Reordering a handful of pages into a short handout.",
-      "Sending a client two pages of a report instead of the whole thing."
+      "Sending only the signed pages of a contract, not the whole draft.",
+      "Pulling a single exhibit out of a court bundle.",
+      "Extracting the pages a form asks for from a long document.",
+      "Building a small pack of relevant pages to email instead of a 300-page file.",
+      "Taking one chapter or appendix out to reuse elsewhere.",
+      "Separating a few pages into a handout while the original stays complete."
     ],
-    "limits": "The extracted pages are copies, so anything that lives at document level stays behind: bookmarks, embedded attachments, form data that spans pages, and the original metadata. Page numbering printed on the page comes along, which often reveals that the page came from somewhere else — fine for an internal file, odd for a formal one.",
+    "limits": "Extraction copies pages, so document-level structure is left behind: bookmarks, outlines, form-field definitions, page labels and signatures do not transfer, and a signed document that is rebuilt loses its signature validity. The selected pages keep the numbers printed inside them, so an extracted range starting at page 40 will still say 40. It does not compress: the extracted pages weigh what they weighed. Encrypted files must be unlocked first, and very large documents are limited by your device's memory.",
     "faq": [
       {
-        "q": "Is extraction lossless?",
-        "a": "Yes. Pages are copied byte for byte; nothing is re-encoded, so images keep their compression and text stays selectable."
+        "q": "Is extraction different from splitting?",
+        "a": "Same mechanics, different intent. Split is aimed at cutting a document into pieces (every page, or fixed ranges); extract is aimed at picking exactly the pages you need, in the order you pick them, wherever they are."
       },
       {
-        "q": "Can I extract pages in a different order?",
-        "a": "Yes. The order you select is the order in the new file, so page 9 can become page 1 without editing the original."
+        "q": "Can I pick pages out of order?",
+        "a": "Yes, and the order you type them is the order they appear in the output — selecting 7 then 3 produces page 7 first. That is useful for putting a cover sheet in front of a section."
       },
       {
-        "q": "Why is the new file smaller than the original?",
-        "a": "Because it no longer includes the pages you left out or the resources only they used. Fonts shared with the extracted pages are still embedded."
+        "q": "Does quality change?",
+        "a": "No. Pages are copied, not rendered, so text, images and vectors keep their exact data. The extracted file is a subset of the original, not a re-export."
       },
       {
-        "q": "Does this work on scanned PDFs?",
-        "a": "Yes, with one caveat: a scanned page stays an image, so the extracted file is still a picture of a page — text is not magically recognised."
+        "q": "Why are the page numbers odd?",
+        "a": "Because the numbers printed on the pages are part of their content. Extract pages 40 to 45 and the new file's first sheet still reads 40. Renumber with the page-numbering tool if the new document needs its own sequence."
+      },
+      {
+        "q": "Can I extract from a password-protected PDF?",
+        "a": "After unlocking it. The tool cannot read an encrypted file, so remove the password first and re-protect the extracted result if needed."
+      },
+      {
+        "q": "Where are my pages processed?",
+        "a": "In the browser. Nothing is uploaded, and the extracted file is written on your device."
       }
     ]
   }

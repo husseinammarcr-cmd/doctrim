@@ -5,12 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/gen-sitemap.mjs && node scripts/gen-meta.mjs && node scripts/gen-ads.mjs",
+    "build": "tsc -b && vite build && node scripts/check-links.mjs && node scripts/gen-sitemap.mjs && node scripts/gen-meta.mjs && node scripts/gen-ads.mjs",
     "meta": "node scripts/gen-meta.mjs",
     "og": "python3 scripts/gen_og.py",
     "preview": "vite preview",
     "ads": "node scripts/gen-ads.mjs",
-    "prerender": "python3 scripts/prerender.py",
+    "prerender": "bash scripts/prerender.sh",
     "build:full": "npm run build && npm run prerender && npm run build"
   },
   "dependencies": {

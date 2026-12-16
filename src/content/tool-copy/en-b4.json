@@ -1,133 +1,181 @@
 {
   "rotate-pdf": {
-    "intro": "Rotation changes the viewing direction stored in the file, so a page scanned sideways opens upright for everyone — not just for you. It writes a rotation value into each page's dictionary instead of re-rendering the page, so nothing is re-compressed and the file size barely moves.",
+    "intro": "Rotate PDF fixes pages that display sideways or upside down — the single most common defect in scanned documents, because scanners and phone cameras record the page as it lay on the platen. Rotation here changes the page's orientation properly rather than tilting the content: the page box is rebuilt so every viewer shows it upright, printing comes out right, and text stays selectable. You can rotate all pages at once or just the ones that are wrong, and because it runs in the browser the document is never uploaded.",
     "how": [
-      "Load the PDF and pick a direction: quarter turn right, quarter turn left, or half turn.",
-      "Apply to all pages, or select the pages that were fed the wrong way in the scanner.",
-      "Save and reopen the file: the correction now travels with the document."
+      "Add the PDF and look at the thumbnails to see which pages are wrong — usually all of them, sometimes just a scanned insert.",
+      "Choose the angle: 90° clockwise for a page that reads bottom-to-top, 90° counter-clockwise for one that reads top-to-bottom, 180° for an upside-down page.",
+      "Pick the scope: apply to every page, or select only the pages that need it. Mixed orientation in one document is normal and supported.",
+      "Apply and check the preview. Rotation is applied to the page definition, so content, fonts and links are untouched — only the orientation changes.",
+      "Download and confirm in a second viewer, ideally the one the recipient will use, because a few PDF viewers cache the old orientation."
     ],
     "good": [
-      "A stack of pages scanned upside down.",
-      "A landscape table trapped in a portrait document.",
-      "A phone photo printed to PDF with the wrong orientation metadata.",
-      "Mixed pages where two are sideways and the rest are fine."
+      "Fixing a scan where every page landed sideways because it went through the feeder the wrong way.",
+      "Straightening a single upside-down page inserted from a phone photo.",
+      "Making a document print upright instead of rotated on paper.",
+      "Preparing a batch of scans for OCR, which recognises text far better on upright pages.",
+      "Normalising mixed orientation in a merged document.",
+      "Correcting a page that a mobile scanner app saved with the wrong orientation flag."
     ],
-    "limits": "Rotation is not resizing. A page turned 90° still has the same paper size; viewers and printers honour that, but a page that was printed too small stays too small. And if the viewer ignores rotation values — rare but real in old software — the page will look unchanged there, which is the one case where re-rendering is genuinely needed.",
+    "limits": "Rotation fixes orientation, not angle: a page scanned at 3° of skew stays slightly crooked, and the fix for that is OCR (which deskews) or a proper scan. Rotating does not change page size, so a landscape A4 rotated to portrait keeps its dimensions and may then need cropping or scaling to print correctly. The change is permanent once you download, so keep the original until you are satisfied. Encrypted PDFs must be unlocked first, and very large files are limited by your device's memory.",
     "faq": [
       {
-        "q": "Does rotating lose quality?",
-        "a": "No. Only the rotation flag changes; the content stream and embedded images are untouched."
-      },
-      {
-        "q": "Will it stay rotated after I email it?",
-        "a": "Yes. The rotation is stored in the page itself, so modern viewers and printers apply it automatically."
+        "q": "Does rotating reduce quality?",
+        "a": "No. Rotation changes the page's orientation flag and coordinate system; the text, images and vector content are untouched and nothing is re-rendered."
       },
       {
         "q": "Can I rotate only some pages?",
-        "a": "Yes. Select the pages that need it and apply the turn to the selection; the rest keep their current orientation."
+        "a": "Yes. Select just the pages that are wrong and apply the rotation to those, leaving the rest as they are. Mixed orientation in one document is fine."
       },
       {
-        "q": "Why does my scanned page look correct in one app and rotated in another?",
-        "a": "Because some scanners write rotation into metadata that not every app reads. Rewriting the page's rotation value removes that ambiguity."
+        "q": "Why is my page still landscape after rotating?",
+        "a": "Because rotation changes orientation, not the page's dimensions. A landscape A4 rotated to portrait becomes a tall page with a rotated view of the same content. If you need it to fill a portrait sheet, crop or scale afterwards."
+      },
+      {
+        "q": "Will it fix a page that is slightly tilted?",
+        "a": "No — that is skew rather than rotation, and this tool only does 90° steps. Running OCR on the document deskews the pages as part of recognition, which is the practical fix for crooked scans."
+      },
+      {
+        "q": "Can I rotate a password-protected PDF?",
+        "a": "Not until it is unlocked. Remove the password first, rotate, and re-protect afterwards if needed."
+      },
+      {
+        "q": "Is the file uploaded?",
+        "a": "No. The pages are rewritten in the browser and the file never leaves your device."
       }
     ]
   },
   "organize-pdf": {
-    "intro": "Organize is the page-level editor: drag pages into a new order, throw out what does not belong, and save a document whose sequence is what you intend. The pages themselves are copied, never re-rendered, so this costs no quality at all.",
+    "intro": "Organize PDF lets you reorder pages by dragging thumbnails — the fastest way to fix a document whose pages arrived in the wrong sequence. Scans come out backwards when a feeder pulls a stack the wrong way, exported reports put the appendix before the conclusion, and merged files often need a cover moved to the front. Instead of splitting, merging and re-joining, you drag the pages into the order you want and download one document. Pages are copied in their new order without re-rendering, so text stays selectable and quality is unchanged, and everything happens in your browser.",
     "how": [
-      "Load the PDF and wait for the thumbnails to fill in.",
-      "Drag pages into place, or use the arrow controls to move a page up or down.",
-      "Save and download a new file with the new order; the original on your disk is untouched."
+      "Add the PDF. Thumbnails render as you scroll, so even a long document is easy to scan through.",
+      "Drag pages into the order you want, or use the controls to move a page to the front or the back. The number beside each thumbnail shows where it will land.",
+      "Select a range when you need to move a block — a chapter of twenty pages is easier to reposition as a group than one page at a time.",
+      "Download the document and check the first three pages and the last page: they are where an ordering mistake usually shows.",
+      "Keep the original until you have confirmed the new order; the output is a new file, but that does not protect you from reordering the wrong document."
     ],
     "good": [
-      "Putting a signed page back in front of the document.",
-      "Reversing a scan that came out back to front.",
-      "Moving an annex to the end where it belongs.",
-      "Assembling a short pack out of a long report before sending it."
+      "Reversing a scan that came out of the feeder back to front.",
+      "Moving a cover page, a table of contents or a signature page into the right place.",
+      "Fixing the order of chapters after merging files from several sources.",
+      "Putting an appendix at the end instead of where the export dropped it.",
+      "Arranging scans of a form so the pages follow the paper's sequence.",
+      "Reordering pages before printing a booklet where the sequence matters."
     ],
-    "limits": "Reordering breaks any navigation that assumed the old sequence — bookmarks, internal links and printed cross-references such as \"see page 14\" now point at the wrong place, because the text on the page cannot follow the page to its new position. It also breaks digital signatures, which cover the exact page order of the signed file.",
+    "limits": "Reordering copies pages into a new document, so document-level structure does not follow: bookmarks, outlines, form-field definitions and page labels are dropped, and a digitally signed PDF loses signature validity once its pages are rebuilt. Anything anchored to a page — annotations, links inside the page — normally travels with the page, but internal cross-references do not. It does not delete pages; for that use Delete Pages. Encrypted files must be unlocked first, and very large documents are limited by the memory of your browser.",
     "faq": [
       {
-        "q": "Does reordering change the file size?",
-        "a": "Barely. Pages are copied and the page tree is rewritten; no image or font is re-encoded."
+        "q": "Does reordering change the page numbers printed on the pages?",
+        "a": "No. The numbers printed inside the page content are part of the design and stay where they are. Only the physical order changes, so a page that says 12 can end up as the third sheet."
       },
       {
-        "q": "What happens to my bookmarks?",
-        "a": "Destinations that point to a page follow it where the engine supports it, but printed references and internal links in the text do not. If the document is navigated by its own index, regenerate that index."
+        "q": "What happens to bookmarks after reordering?",
+        "a": "They are dropped, because the new file is built from pages. If navigation matters, rebuild the bookmarks in a PDF editor after reordering."
       },
       {
-        "q": "Can I reverse the whole document?",
-        "a": "Yes — drag page one to the end, or use the arrow controls repeatedly. For long files, splitting and re-merging in reverse order is faster."
+        "q": "Can I reorder and delete in one step?",
+        "a": "Use Delete Pages first to remove what you do not want, then Organize to arrange the rest. Doing them in that order keeps the thumbnail list short and the result predictable."
       },
       {
-        "q": "Is my file uploaded?",
-        "a": "No. Thumbnails and the rebuilt file are produced in your browser."
+        "q": "How do I move a whole chapter?",
+        "a": "Select the page range, then drag the group. Moving twenty pages as a block is exact and fast; moving them one at a time is where ordering mistakes happen."
+      },
+      {
+        "q": "Is the file uploaded?",
+        "a": "No. Pages are reordered and rewritten in the browser; the document never leaves your device."
+      },
+      {
+        "q": "Why did my bookmarks disappear?",
+        "a": "Because the tool builds a new document out of pages, and bookmarks belong to the document rather than to a page. That is the same trade-off merging makes."
       }
     ]
   },
   "delete-pdf-pages": {
-    "intro": "Removing pages is the most common PDF edit there is: drop the cover sheet, the fax header, the blank back side of a scan, the appendix nobody reads. In DocTrim it is a genuine removal — the pages are cut from the document, not hidden.",
+    "intro": "Delete PDF Pages removes pages you do not want to send or keep — a blank scan, a misplaced appendix, an internal cover sheet, a signature page from the wrong signer. The remaining pages keep their exact content and quality, because they are copied rather than re-rendered, and the page numbering inside the document is untouched. It is the fastest way to turn a 40-page file into the 12 pages the recipient actually needs, without splitting and merging as a workaround. The work happens in the browser and the document is never uploaded.",
     "how": [
-      "Add the PDF and check the thumbnails against the pages you want to keep.",
-      "Select the pages to remove, then confirm the count of what will remain.",
-      "Save and download. The result is a new, shorter file; the original stays as it was."
+      "Add the PDF and review the thumbnails. Deleting is much easier when you can see the whole document at once.",
+      "Select the pages to remove. Blank pages at the end, a duplicate cover, an internal memo — select them all in one pass.",
+      "Apply and check the page count before downloading. Deleting one page too many is the common mistake, and the original is the only backup.",
+      "Download the result under a new name if you want to keep the original obviously distinct — for example with 'public' appended.",
+      "Open the file and confirm the places where deletion shifts content: the page after the removed one, and the end of the document."
     ],
     "good": [
-      "Dropping blank pages a duplex scanner added.",
-      "Removing a cover sheet or a fax banner before filing.",
-      "Cutting confidential pages before sharing a report.",
-      "Trimming advertisements and disclaimers from a downloaded statement."
+      "Removing blank pages that a scanner added at the end of a document.",
+      "Dropping an internal page before sending a report to a client.",
+      "Cutting an appendix or an outdated section out of a long file.",
+      "Removing a duplicate page created by a bad merge.",
+      "Cleaning up a scan where one page was captured twice.",
+      "Reducing a document to the pages a form actually asks for."
     ],
-    "limits": "Deletion is irreversible in the output: once the file is saved, those pages are gone, so keep the original. Page numbering printed on the remaining pages does not renumber itself — you will have a document that starts at page 3. Form fields and bookmarks that pointed at removed pages are dropped with them.",
+    "limits": "Deleting pages rebuilds the document, so document-level structure goes with it: bookmarks, outlines, form definitions, page labels and digital signatures do not survive. If a page you delete is referenced by an internal link or a table of contents, the reference breaks and the reader lands nowhere. The printed page numbers inside the remaining pages are unchanged, so a document with pages removed will show gaps in its own numbering. Encrypted PDFs must be unlocked first, and very large files are limited by your device's memory. There is no undo after download.",
     "faq": [
       {
-        "q": "Can I get the pages back?",
-        "a": "From this output, no. The tool writes a new file without them, so keep the original if the pages might be needed later."
+        "q": "Can I undo after deleting?",
+        "a": "Not from the tool — the original file on your device is the only copy. That is why the download is a new file: keep it beside the original until you are sure, then discard whichever you do not need."
       },
       {
-        "q": "Does deleting pages reduce quality of what remains?",
-        "a": "No. Remaining pages are copied as they are; the file simply no longer contains the ones you removed."
+        "q": "Do the printed page numbers update?",
+        "a": "No. The numbers inside the page content are part of the design. Remove page 5 and the sheets will read 1 to 4 then 6, which is normal for a rebuilt PDF but worth checking if the document is referenced by page number."
       },
       {
-        "q": "What about the printed page numbers?",
-        "a": "They stay as printed. If the document needs continuous numbering, run it through the numbering tool afterwards."
+        "q": "What happens to bookmarks and links?",
+        "a": "Bookmarks are dropped with the rebuild. Links inside a remaining page keep pointing where they did, but a link that targeted a deleted page becomes dead."
       },
       {
-        "q": "Can I delete a page from a signed document?",
-        "a": "You can, but the signature will no longer validate — it covers the original page set. Ask for a fresh copy if the signature matters."
+        "q": "Can I delete a range at once?",
+        "a": "Yes — select the first and last page of the range and remove them together. Deleting a whole appended section in one action is the usual case."
+      },
+      {
+        "q": "Will it make the file smaller?",
+        "a": "Yes, generally in proportion to what you removed, because whole pages disappear. Images or fonts used only by the deleted pages may still be referenced elsewhere, so the saving is not always exactly one page's worth."
+      },
+      {
+        "q": "Is my document uploaded?",
+        "a": "No. Pages are copied in the browser and the file is written locally; nothing is sent to a server."
       }
     ]
   },
   "crop-pdf": {
-    "intro": "Cropping trims the margins of every page, which is the fix for scans with wide white borders, exports with printer marks around the edge, and slides that carry a generous frame. DocTrim sets a crop box rather than deleting content, so the page looks trimmed while the file stays intact.",
+    "intro": "Crop PDF trims the margins around a page so the content fills the sheet instead of floating in white space. Scans come back with wide grey borders from the platen, exports add printer margins nobody asked for, and slides saved as PDF carry letterbox bars on every page. Cropping sets a new page box, so the page itself becomes smaller and the content scales with it in most viewers and printers, while text and vectors stay sharp because nothing is re-rendered. The same crop applies to every page, which is what you want for a consistent scan and the wrong tool for pages with different layouts.",
     "how": [
-      "Load the PDF and look at the preview with its margin handles.",
-      "Set the margins in millimetres — equal on all sides, or per side — and watch the crop frame move.",
-      "Apply to all pages and export. The visible area shrinks; the rest is clipped, not erased."
+      "Add the PDF and look at the first page. The margin is usually obvious: grey scanner edges, a black band, or a large white border.",
+      "Set the crop by dragging the handles on the preview, or type the margins in millimetres for an exact value across a scanned set.",
+      "Check a page in the middle of the document too, not just the first — if the scanner shifted the paper, one crop will cut into the content on some pages.",
+      "Apply the crop to the document and download. The page box is rewritten, so the visible page becomes the cropped area.",
+      "Open the result and confirm nothing important is cut: a page number or a signature line in the margin is easy to lose this way."
     ],
     "good": [
-      "A scan with a two-centimetre white border on every side.",
-      "A print-to-PDF file with crop marks and a slug line.",
-      "A slide export that carries the presentation's empty frame.",
-      "A document printed to the wrong paper size with content stranded in one corner."
+      "Trimming the grey platen border off a batch of scans.",
+      "Removing letterbox bars from slides that were exported as PDF pages.",
+      "Cutting printer's white margins so a page fills an e-reader or a slide properly.",
+      "Cropping to a consistent size before sending a document to a printer.",
+      "Removing a scan's black edge where the lid was open.",
+      "Tightening a page so text is larger when viewed on a phone."
     ],
-    "limits": "Cropping hides, it does not delete: the clipped area is still in the file, which means file size does not drop and a determined reader can widen the crop box again. For a scan where the goal is a smaller file, crop first and compress afterwards. Cropping also cannot fix content that was cut off when the page was scanned.",
+    "limits": "The same crop is applied to every page, so a document whose margins vary — some pages landscape, some with a header image, a scan where the paper shifted — can lose content on the pages that differ. Cropping does not delete the trimmed pixels in a cryptographic sense; the page box defines what is visible, and some tools can still reveal content outside it, so never crop to hide information. It also does not change resolution: the remaining area is not upscaled, so a heavily cropped scan prints smaller. Encrypted files must be unlocked first, and very large documents are limited by your device's memory.",
     "faq": [
       {
-        "q": "Does cropping remove the hidden content?",
-        "a": "Not permanently. A crop box changes what is displayed and printed; the underlying page objects remain, so file size stays similar."
+        "q": "Does cropping reduce the file size?",
+        "a": "Barely. Cropping changes the page box, not the data inside the page, so the images and fonts are still there. If size matters, crop first and then compress, which is when the removed area actually stops costing bytes."
       },
       {
-        "q": "Can I crop different amounts per page?",
-        "a": "The margin settings apply to all pages, which matches the common case of a uniform scan. For one odd page, extract it, crop it, and merge it back."
+        "q": "Can I crop different pages differently?",
+        "a": "Not in this tool — one crop applies to all pages. For a mixed document, split it into consistent sections, crop each section, and merge them back."
       },
       {
-        "q": "Will cropping affect printing?",
-        "a": "The printed page is what the crop box shows. A printer set to fit the page will scale the cropped area up to the paper."
+        "q": "Is cropping safe for hiding information?",
+        "a": "No. Cropping hides content visually but leaves it in the file, and many tools can show what is outside the page box. To remove information you must delete or redact the content itself, which this tool does not do."
       },
       {
-        "q": "Is my file uploaded?",
-        "a": "No. Preview, frame and export all run in your browser."
+        "q": "Will the text still be selectable after cropping?",
+        "a": "Yes. Cropping does not touch the content stream, so text, links and vectors remain intact — only the visible page area changes."
+      },
+      {
+        "q": "Why did some pages lose content?",
+        "a": "Because the crop is identical on every page while the content position was not. Scanners shift paper by a few millimetres between pages, and a tight crop will eventually cut into the text. Leave a little margin, or crop a section at a time."
+      },
+      {
+        "q": "Is my document uploaded?",
+        "a": "No. Cropping happens in the browser and the file is written on your device."
       }
     ]
   }

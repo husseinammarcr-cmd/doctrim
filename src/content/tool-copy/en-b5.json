@@ -1,34 +1,47 @@
 {
   "number-pages": {
-    "intro": "Numbering writes a page number onto every page, starting from whatever number you set. It is the last step after splitting, deleting or reordering, because those operations leave the original printed numbering pointing at the wrong pages — and a document that starts at page 3 looks like a mistake.",
+    "intro": "Number Pages adds page numbers to a PDF that has none — a scan, a pack assembled from several documents, a contract whose pages are referenced by number. You choose where the number sits, what it looks like and which number the first page gets, which matters when the cover is unnumbered and the body should start at 1. Numbers are drawn into the page content, so they print and cannot be switched off, and the original page size and content are untouched. It runs in the browser, so the document stays on your device.",
     "how": [
-      "Load the PDF. The number of pages in the file becomes the range that will be stamped.",
-      "Choose a position — bottom centre, bottom right or top centre — pick a font size, and set the number the first page should carry.",
-      "Apply and export. Each page receives its number drawn into the page content, so it prints and travels with the file."
+      "Add the PDF and decide the numbering scheme: does the cover count as page 1, or should numbering start after it?",
+      "Set the start number — 1 for a document that begins with its content, or the number after the cover when the cover is a separate sheet.",
+      "Choose the position: bottom centre is conventional for documents, bottom right for reports, and top right when the page has a footer that would collide.",
+      "Pick the format — plain, 'Page N', or 'N of M' — and keep it monotonous; mixed formats across a document read as a mistake.",
+      "Apply, then check the first page, a middle page and the last: confirm the sequence is continuous and that numbers do not overlap a footer, a logo or a signature line.",
+      "Download and use the resulting document as your reference copy, since anyone citing 'page 12' will now be citing this file."
     ],
     "good": [
-      "A split document that needs its own numbering from 1.",
-      "A merged bundle where the parts were numbered separately.",
-      "A scan with no numbering at all that will be filed and referenced.",
-      "Starting a new section at a specific number, such as 101 for an appendix."
+      "Numbering a scanned document that came out with no page numbers at all.",
+      "Making a compiled pack citable, so 'see page 7' means something to the recipient.",
+      "Adding numbers after removing pages, when the original printed numbers no longer run continuously.",
+      "Numbering a contract or an agreement that will be signed and referenced page by page.",
+      "Preparing a document for printing and binding, where every sheet needs an identifier.",
+      "Adding 'N of M' to a submission so a reviewer knows nothing is missing."
     ],
-    "limits": "The number is drawn, not linked: it is plain text on the page, so if you later reorder or delete pages the numbering does not update — run the tool again on the result. Existing printed numbers are not removed, so a document that already numbers itself will show two numbers unless you crop the old footer or cover it. Digits are Latin (1, 2, 3), not Arabic-Indic, which matters for formal Arabic documents.",
+    "limits": "Numbers are drawn on top of the page, so they take the space they take: if a footer is already full, the number will overlap it, and there is no automatic margin detection. The font is a standard one and cannot be matched to the document's own typeface. Numbering does not change the numbers already printed inside the pages, so a document whose pages say '12' can now also carry '3' from this tool — pick one scheme, not both. Very large documents are limited by the browser's memory, and encrypted files must be unlocked first.",
     "faq": [
       {
-        "q": "Can I write \"1 of 20\" instead of just the number?",
-        "a": "The tool writes the page number alone. For a total, add it before export in a single pass or place it with the text tool, since a total must equal the final page count."
+        "q": "Can I skip the cover page?",
+        "a": "Yes. Set the start number so the first page of the body is 1, and the cover carries no number, or number the cover separately by exporting it alone."
       },
       {
-        "q": "Why does my document show two numbers now?",
-        "a": "Because the original numbering was part of the page content and this tool adds another. Crop away the old footer first, or use the edit tool to blank the old number."
+        "q": "Will the numbers be selectable?",
+        "a": "They are drawn as text into the page content, so they can be selected and searched like ordinary text in most viewers. They are not form fields, so they cannot be removed once exported."
       },
       {
-        "q": "Can I start at a number other than 1?",
-        "a": "Yes. Set the starting value and every following page continues from it, so an appendix can begin at 101 while the report ends at 100."
+        "q": "Can I use a custom format like 'Page 3 of 40'?",
+        "a": "A plain or 'N of M' style is offered. When you need the document's own wording, apply the numbers with the editor as a text box instead — though doing that for many pages is what this tool exists to avoid."
       },
       {
-        "q": "Does numbering work on Arabic pages?",
-        "a": "Numbers are placed independently of the text direction, so they land where you choose; the digits themselves stay Latin."
+        "q": "Do the numbers match the PDF viewer's page count?",
+        "a": "Only if you number every page from 1. If you skip the cover, page 2 of the file will say 1, which is normal for documents where the cover is unnumbered but worth remembering when someone cites a page."
+      },
+      {
+        "q": "Can I add numbers to only some pages?",
+        "a": "Not in this tool — it numbers every page. If a section must stay unnumbered, split that section out, number the rest, and merge back."
+      },
+      {
+        "q": "Is my document uploaded?",
+        "a": "No. The numbers are drawn in the browser and the file is saved on your device."
       }
     ]
   }
